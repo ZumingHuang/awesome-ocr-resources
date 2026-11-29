@@ -348,13 +348,14 @@
 | [Nikhilesh2026/SIH_OCR_MODEL](https://huggingface.co/Nikhilesh2026/SIH_OCR_MODEL) | 2026-10-31 | text-recognition | candidate | — |
 | [Netra-Lab/Netra-OCR](https://huggingface.co/Netra-Lab/Netra-OCR) | 2026-10-31 | text-recognition | candidate | — |
 | [Metausermac13/nemotron-ocr-v2](https://huggingface.co/Metausermac13/nemotron-ocr-v2) | 2026-10-31 | document-layout-analysis, text-recognition | candidate | — |
+| [inviolus/InviolusOCR](https://huggingface.co/inviolus/InviolusOCR) | 2026-10-31 | text-recognition | candidate | Full-int8 CNN-CTC recognizer for a single cropped line of printed Turkish text, sized for microcontrollers (ESP32-P4). Three TFLite sizes (598, 298 and 171 KB). Replaces inviolus/erdem-ocr-tr-tinyml. |
 | [azammd88807/Xiaomi-OCR-0](https://huggingface.co/azammd88807/Xiaomi-OCR-0) | 2026-10-31 | text-recognition | candidate | — |
 | [argus-ai/xiaomi-ocr-0-q8](https://huggingface.co/argus-ai/xiaomi-ocr-0-q8) | 2026-10-31 | text-recognition | candidate | — |
 | [weareapexcreators/MiniCPM-OCR-1.0-LocalAI](https://huggingface.co/weareapexcreators/MiniCPM-OCR-1.0-LocalAI) | 2026-10-30 | text-recognition | candidate | — |
 | [SandLogicTechnologies/MiniCPM-OCR-Jev-GGUF](https://huggingface.co/SandLogicTechnologies/MiniCPM-OCR-Jev-GGUF) | 2026-10-30 | text-recognition | candidate | — |
 | [NostraEmpire/mirror-minicpm-ocr-1.0](https://huggingface.co/NostraEmpire/mirror-minicpm-ocr-1.0) | 2026-10-30 | formula-recognition, text-recognition | candidate | — |
 | [muscgab/manga-ocr-ar-experimental](https://huggingface.co/muscgab/manga-ocr-ar-experimental) | 2026-10-30 | text-recognition | candidate | — |
-| [inviolus/erdem-ocr-tr-tinyml](https://huggingface.co/inviolus/erdem-ocr-tr-tinyml) | 2026-10-30 | text-recognition | candidate | — |
+| [inviolus/erdem-ocr-tr-tinyml](https://huggingface.co/inviolus/erdem-ocr-tr-tinyml) | 2026-10-30 | text-recognition | candidate | Earlier CNN + BiLSTM + CTC Turkish line OCR for microcontrollers. Its int8 file loses most of the float model's accuracy; superseded by inviolus/InviolusOCR. |
 | [huggingface-mic/tibetan-ocr-mic](https://huggingface.co/huggingface-mic/tibetan-ocr-mic) | 2026-10-30 | text-recognition | candidate | — |
 | [holooo/Xiaomi-OCR-0-Q2_K-GGUF](https://huggingface.co/holooo/Xiaomi-OCR-0-Q2_K-GGUF) | 2026-10-30 | text-recognition | candidate | — |
 | [geyi-net/kuzushiji-classical-archive-ocr](https://huggingface.co/geyi-net/kuzushiji-classical-archive-ocr) | 2026-10-30 | text-recognition | candidate | — |
