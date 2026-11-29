@@ -4,11 +4,13 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [WORKSCORENORTH1999/greenshot-pro](https://github.com/WORKSCORENORTH1999/greenshot-pro) | 2026-11-28 | other | candidate | Greenshot Pro for Windows 10/11. Captures screenshots of windows, regions and full pages, then annotates, crops and exports them to files, clipboard or the cloud for bug reports, documentation and tutorials. |
 | [CentralPaladin/acrobat2026Build](https://github.com/CentralPaladin/acrobat2026Build) | 2026-11-27 | text-recognition | candidate | — |
 | [Atrophys/acrobat-pro-ranomar-pdf-workspace](https://github.com/Atrophys/acrobat-pro-ranomar-pdf-workspace) | 2026-11-27 | text-recognition | candidate | Acrobat Pro Ranomar Pdf Workspace structures document review, editing, and export workflows. |
 | [arthuryeti/advnt-screen-parser](https://github.com/arthuryeti/advnt-screen-parser) | 2026-11-26 | text-recognition | candidate | CPU-fast iOS screen parser: 47-class YOLOv11s ONNX UI icon detector (~30ms CPU) + RapidOCR + geometric UI element tree |
 | [123zhaozheng/SlideForge](https://github.com/123zhaozheng/SlideForge) | 2026-11-26 | other | candidate | Turn documents, ideas, or flat AI slides into 100% native editable PowerPoint (.pptx) decks via multi-batch AI component sheets + OOXML layered reconstruction. |
 | [Sensrey/windows-computer-use-pro](https://github.com/Sensrey/windows-computer-use-pro) | 2026-11-25 | text-recognition | candidate | High-precision, zero-lockout Windows desktop automation MCP server & Agent Skill kit (Enhanced Windows-MCP v3.1: 3ms Win32 inventory, zero-mouse isolated STA UIA, Win11 word-level zh-Hans OCR, 0%-occlusion outer ruler, atomic private clipboard) |
+| [sdk-flux-commit143/evernote-pro-2024](https://github.com/sdk-flux-commit143/evernote-pro-2024) | 2026-11-25 | text-recognition | candidate | Evernote Pro 2024: cross-platform note-taking workspace for Windows 10/11, with web clipping, OCR document search, task and calendar integration, and notebook sharing for research writing and project teams. |
 | [Kutius/koma](https://github.com/Kutius/koma) | 2026-11-25 | text-recognition | candidate | 一帧清光，恰如其分。轻量、美观的 Windows 原生 QQ 风格截屏与标注工具（Pure Go + Direct3D 11） |
 | [YHD-yhd-coder/nl2tex](https://github.com/YHD-yhd-coder/nl2tex) | 2026-11-24 | formula-recognition, text-recognition | candidate | 把中文/英文描述或截图转成可编译的 LaTeX：KaTeX 编译校验、多候选解读、MathML/Word 导出。自带 API Key，本地运行。 |
 | [flow3rdown/VenusOCR](https://github.com/flow3rdown/VenusOCR) | 2026-11-24 | document-parsing, text-recognition | candidate | VenusOCR 2.0: Towards Efficient and Effective Document Parsing |

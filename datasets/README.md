@@ -4,6 +4,24 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [ntrThanh05/vietnamese-license-plate-ocr-244](https://huggingface.co/datasets/ntrThanh05/vietnamese-license-plate-ocr-244) | 2026-11-29 | text-recognition | candidate | 
+	
+		
+	
+	
+		Vietnamese License Plate OCR (244 images)
+	
+
+This dataset contains 244 cropped license plate images in JPG format and 244 matching Pascal VOC XML annotations. Each XML file has the same basename as its image. The <object><name> field contains the transcribed plate text; <bndbox> gives the plate bounding box in pixel coordinates.
+
+	
+		
+	
+	
+		Access
+	
+
+This public dataset requires a Hugging Face access request. The owner reviews requests manually before files can be downloaded. In… See the full description on the dataset page: https://huggingface.co/datasets/ntrThanh05/vietnamese-license-plate-ocr-244. |
 | [Pitaya1219/spark-vision-ocr-ja-en](https://huggingface.co/datasets/Pitaya1219/spark-vision-ocr-ja-en) | 2026-11-28 | text-recognition | candidate | 
 	
 		
@@ -48,6 +66,36 @@ The reference_v1 configuration is a separate historical test set of 574 crops.
 It overlaps the current data and must never be added to training or used as an independent held-out test.
 Each row embeds the original crop bytes, exact text, sample ID, company/document, page,
 orientation, dimensions… See the full description on the dataset page: https://huggingface.co/datasets/datpq91/bctc-ocr-v1.0.3_2. |
+| [Bdgle-stari/document-ocr-sensor-fusion](https://huggingface.co/datasets/Bdgle-stari/document-ocr-sensor-fusion) | 2026-11-28 | text-recognition | candidate | 
+	
+		
+	
+	
+		Document OCR Sensor Fusion Data Notes
+	
+
+
+	
+		
+	
+	
+		Dataset summary
+	
+
+This data card accompanies a lightweight Document OCR loader for Sensor Fusion metadata. It is meant for pipeline inspection, source adaptation, and reproducible split preparation.
+
+	
+		
+	
+	
+		Included material
+	
+
+
+prepare.py — loading, cleaning, and split preparation code.
+dataset_infos.json — schema and split metadata.
+metadata_sample.jsonl — small, human-readable records for checking the schema.
+README.md —… See the full description on the dataset page: https://huggingface.co/datasets/Bdgle-stari/document-ocr-sensor-fusion. |
 | [shbaydadaev/ocr-chg-fa-dataset](https://huggingface.co/datasets/shbaydadaev/ocr-chg-fa-dataset) | 2026-11-27 | text-recognition | candidate | 
 	
 		
@@ -93,6 +141,22 @@ This repository contains a preparation pipeline and a small metadata sample for 
 
 build_dataset.py — loading, cleaning, and split preparation code.
 dataset_infos.json — schema and split metadata.… See the full description on the dataset page: https://huggingface.co/datasets/nicolemoore/document-ocr-pointcloud-text. |
+| [Mizanex/ocr-chg-fa-dataset](https://huggingface.co/datasets/Mizanex/ocr-chg-fa-dataset) | 2026-11-27 | text-recognition | candidate | 
+	
+		
+	
+	
+		Chagatai and Persian whole-page OCR dataset
+	
+
+This repository preserves the data snapshot used by the
+OCR-chg-fa project: a balanced prepared
+dataset, the larger source split manifests, and cached original manuscript
+annotations. It supports page-image transcription into JSON with text,
+language, and script.
+The prepared dataset contains 4,334 page images across 3,423 training,
+583 validation, and 328 test records. Chagatai is labeled chg, Persian fa,
+and the script Arab. The… See the full description on the dataset page: https://huggingface.co/datasets/Mizanex/ocr-chg-fa-dataset. |
 | [gyf111/degradation-aware-routing-ocr-results](https://huggingface.co/datasets/gyf111/degradation-aware-routing-ocr-results) | 2026-11-27 | text-recognition | candidate | 
 	
 		
