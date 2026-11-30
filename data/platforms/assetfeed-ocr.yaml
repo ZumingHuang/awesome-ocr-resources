@@ -1,0 +1,38 @@
+schema_version: 1
+id: platform:assetfeed:assetfeed-ocr-v1
+kind: platform
+name: AssetFeed OCR
+released_at:
+  value: unknown
+  precision: unknown
+added_at: 2026-11-30
+last_verified_at: 2026-11-30
+summary: >-
+  Hosted OCR model served through an OpenAI-style chat completions API. Images are sent as http(s)
+  URLs or base64 data URLs (up to 8 images, 15 MB each; png, jpeg, webp, gif) and the response
+  contains the text found in them. Non-streaming. Requires an API key; free accounts get 100
+  credits a month.
+tasks:
+  - text-recognition
+modalities: []
+languages: []
+links:
+  canonical: https://assetfeed.com/models/ocr
+  homepage: https://assetfeed.com/models
+  documentation: https://assetfeed.com/models/ocr/api
+license:
+  name: NOASSERTION
+provenance:
+  canonical_source: https://assetfeed.com/models/ocr
+  discovered_via: project-authorized-self-submission
+  discovered_at: 2026-11-30
+  source_metadata:
+    evidence: https://assetfeed.com/models/ocr/api
+    disclosure: Submitted by a person who works on AssetFeed; no API calls were made with keys.
+curation:
+  status: candidate
+provider: AssetFeed
+regions:
+  - Global
+delivery_modes:
+  - api
