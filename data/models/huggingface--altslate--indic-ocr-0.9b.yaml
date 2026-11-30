@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:altslate/indic-ocr-0.9b
+kind: model
+name: altslate/indic-ocr-0.9b
+released_at:
+  value: '2026-11-28'
+  precision: day
+added_at: '2026-11-30'
+last_verified_at: '2026-11-30'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/altslate/indic-ocr-0.9b
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/altslate/indic-ocr-0.9b
+  discovered_via: huggingface
+  discovered_at: '2026-11-30'
+  source_id: altslate/indic-ocr-0.9b
+  source_metadata:
+    repository_id: altslate/indic-ocr-0.9b
+    downloads: 58
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: altslate
+repository_id: altslate/indic-ocr-0.9b
+deployment: []

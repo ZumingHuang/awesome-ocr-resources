@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:foliokestrel/swedish-newspaper-page-ocr
+kind: dataset
+name: foliokestrel/swedish-newspaper-page-ocr
+released_at:
+  value: '2026-11-30'
+  precision: day
+added_at: '2026-11-30'
+last_verified_at: '2026-11-30'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tSearchable Swedish newspaper pages, 1871–1906\n\t\n\nSearch 56,695 machine-detected\
+  \ lines on 64 original scans from 26 Swedish newspaper titles. Every line has its native page coordinates\
+  \ and two machine readings. The original JPEGs are included individually, so a search result can take\
+  \ you straight to the printed text. A separate set of 780 source-transcribed regions measures how much\
+  \ each reader recovered when it saw the complete page. Source collection\n\n\t\n\t\t\n\t\n\t\n\t\tFind\
+  \ a line and… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/swedish-newspaper-page-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/foliokestrel/swedish-newspaper-page-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/foliokestrel/swedish-newspaper-page-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-11-30'
+  source_id: foliokestrel/swedish-newspaper-page-ocr
+  source_metadata:
+    repository_id: foliokestrel/swedish-newspaper-page-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: foliokestrel
+repository_id: foliokestrel/swedish-newspaper-page-ocr
+usage: []
+annotations: []
+access: unknown

@@ -12,15 +12,16 @@
 
 | 分类 | 数量 | 说明 |
 | --- | ---: | --- |
-| [论文](papers/README.md) | 369 | OCR、文档解析、版面分析和文档理解研究 |
-| [模型](models/README.md) | 1326 | 具有模型卡、权重、API 或正式发布页的模型 |
-| [数据集](datasets/README.md) | 582 | 训练、预训练和评测数据集 |
+| [论文](papers/README.md) | 371 | OCR、文档解析、版面分析和文档理解研究 |
+| [模型](models/README.md) | 1349 | 具有模型卡、权重、API 或正式发布页的模型 |
+| [数据集](datasets/README.md) | 588 | 训练、预训练和评测数据集 |
 | [代码](codes/README.md) | 238 | 著名 OCR 与 Document AI 项目 |
 | [Skills](skills/README.md) | 315 | 可安装、可复用的 OCR/文档 Agent Skills |
 | [平台](platforms/README.md) | 2 | 国内外 OCR 平台、服务及介绍 |
 
 ## 最近更新
 
+- [2026-11-30](updates/2026/2026-11-30.md)
 - [2026-11-28](updates/2026/2026-11-28.md)
 - [2026-11-25](updates/2026/2026-11-25.md)
 - [2026-11-23](updates/2026/2026-11-23.md)
@@ -30,7 +31,6 @@
 - [2026-11-17](updates/2026/2026-11-17.md)
 - [2026-11-16](updates/2026/2026-11-16.md)
 - [2026-11-15](updates/2026/2026-11-15.md)
-- [2026-11-14](updates/2026/2026-11-14.md)
 
 ## 维护方式
 

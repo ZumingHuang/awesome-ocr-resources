@@ -1,0 +1,39 @@
+schema_version: 1
+id: model:huggingface:wasi-master/pp-ocrv5-mobile-mnn
+kind: model
+name: wasi-master/pp-ocrv5-mobile-mnn
+released_at:
+  value: '2026-11-29'
+  precision: day
+added_at: '2026-11-30'
+last_verified_at: '2026-11-30'
+summary: ''
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/wasi-master/pp-ocrv5-mobile-mnn
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/wasi-master/pp-ocrv5-mobile-mnn
+  discovered_via: huggingface
+  discovered_at: '2026-11-30'
+  source_id: wasi-master/pp-ocrv5-mobile-mnn
+  source_metadata:
+    repository_id: wasi-master/pp-ocrv5-mobile-mnn
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: wasi-master
+repository_id: wasi-master/pp-ocrv5-mobile-mnn
+deployment: []

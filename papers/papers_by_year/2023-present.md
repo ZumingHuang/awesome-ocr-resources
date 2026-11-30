@@ -245,6 +245,10 @@ Islam Mesabah, Ali Elhosary, Priyabanta Sandulu, Darko Obradovic, Sebastian J. V
 Robin Hollifeldt, Tianru Zhang, Jessica Ström, Ekta Vats
 \[handwriting-recognition\]\[text-recognition\]
 
+**Granite Embedding Vision R2**
+Parul Awasthy, Yahan Yang, Aashka Trivedi, Ken Barker, Yushu Yang, Martin Franz, Yulong Li, Bhavani Iyer, Todd Ward, Radu Florian
+\[document-layout-analysis\]\[text-recognition\]
+
 **Handwritten Text Recognition Lives in the High-Pixel Variance Subspace**
 Carlos Garrido-Munoz, Jorge Calvo-Zaragoza
 \[handwriting-recognition\]\[text-recognition\]
@@ -400,6 +404,10 @@ Isam Abdullah Balghari, Muhammad Sabieh Anwar
 **PolyOCR-Venus: Unified OCR Foundation Models for Text-Centric Visual Intelligence**
 GuangJian Team, Kaili Huang, Yongshuo Zhang, Bingtao Fu, Changjiang Jiang, Chenfan Qu, Chenfeng Zhang, Fangming Cui, Gaoyang Zhang, Jiangwei Xie, Jianshu Li, Jing Huang, Jingwen Bai, Mingqi Fang, Tao Fang, Weihong Zhang, Wenbo Du, Xiongfei Bai, Xuekang Zhu, Yinan Xia, Zhenming Wang, Jian Liu, Jingjing Liu, Xiang Qi, Weiqiang Wang
 \[text-recognition\]
+
+**PromitoLipi: A versatile offline dataset of handwritten Bangla words and paragraphs**
+Faias Satter, Noor Masrur, Sk. Md. Masudul Ahsan
+\[handwriting-recognition\]\[text-recognition\]
 
 **RankShift: Evaluating Ranking Instability Across Benchmark Dimensions in Document Parsing**
 Halimat Afolabi, Daeyoung Lee
