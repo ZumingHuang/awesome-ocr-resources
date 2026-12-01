@@ -1,0 +1,56 @@
+schema_version: 1
+id: paper:arxiv:2611.36635
+kind: paper
+name: 'PromitoLipi: A versatile offline dataset of handwritten Bangla words and paragraphs'
+released_at:
+  value: '2026-11-26'
+  precision: day
+added_at: '2026-11-30'
+last_verified_at: '2026-11-30'
+summary: 'PromitoLipi is a publicly available offline dataset of handwritten Bangla, organized around
+  two stages of optical character recognition: locating words on a page and recognizing the characters
+  within them. PromitoLipi1.1 contains 80 single-page handwritten paragraphs with 7,231 words. To our
+  knowledge, it is the first public Bangla handwriting dataset in which both paper and ink colors were
+  deliberately varied. Pages were written using different pens and pencils and captured with scanners
+  and smartphone cameras, preserving shadows, background elements, and writing corrections. These variations
+  support research on binarization and word segmentation. PromitoLipi2.1 contains 9,830 binarized images
+  of words, non-word character combinations, numerals, and isolated characters, with 24,050 manually annotated
+  bounding boxes across 88 visual classes, including 17 selected conjuncts. Its non-word examples support
+  recognition evaluation beyond a fixed vocabulary of valid Bangla words. The author-collected handwriting
+  in both datasets comes from 53 writers; it makes up approximately 70% of PromitoLipi2.1, and the remainder
+  was derived from CMATERdb. This article describes the collection, preparation, and annotation procedures,
+  summarizes results from earlier studies, and discusses reuse limitations. The data are available through
+  Mendeley Data, Version 3, at doi:10.17632/fnw59h7y89.3.'
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2611.36635
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2611.36635
+  discovered_via: arxiv
+  discovered_at: '2026-11-30'
+  source_id: '2611.36635'
+  source_metadata:
+    arxiv_id: '2611.36635'
+    doi: null
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Faias Satter
+- Noor Masrur
+- Sk. Md. Masudul Ahsan
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2611.36635'

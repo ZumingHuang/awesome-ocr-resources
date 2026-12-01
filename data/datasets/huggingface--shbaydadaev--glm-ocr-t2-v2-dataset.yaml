@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:shbaydadaev/glm-ocr-t2-v2-dataset
+kind: dataset
+name: shbaydadaev/glm-ocr-t2-v2-dataset
+released_at:
+  value: '2026-11-29'
+  precision: day
+added_at: '2026-11-30'
+last_verified_at: '2026-11-30'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tGLM-OCR T2 whole-page OCR dataset\n\t\n\nThis is the prepared ocr_t2_recognition_v1\
+  \ dataset used to train and evaluate GLM-OCR T2 v2. It contains whole-page images and diplomatic Chaghatay\
+  \ (chg) and Persian (fa) text. It was derived from Qwen3.8-27B OCR whole-page v2 r4.\n\n\t\n\t\t\nSplit\n\
+  Chaghatay\nPersian\nTotal\n\n\n\t\t\nTrain\n1,369\n2,054\n3,423\n\n\nValidation\n233\n349\n582\n\n\n\
+  Test\n131\n196\n327\n\n\nTotal\n1,733\n2,599\n4,332\n\n\n\t\n\nThe train.json, validation.json, and\
+  \ test.json files use the ShareGPT format… See the full description on the dataset page: https://huggingface.co/datasets/shbaydadaev/glm-ocr-t2-v2-dataset."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/shbaydadaev/glm-ocr-t2-v2-dataset
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/shbaydadaev/glm-ocr-t2-v2-dataset
+  discovered_via: huggingface
+  discovered_at: '2026-11-30'
+  source_id: shbaydadaev/glm-ocr-t2-v2-dataset
+  source_metadata:
+    repository_id: shbaydadaev/glm-ocr-t2-v2-dataset
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: shbaydadaev
+repository_id: shbaydadaev/glm-ocr-t2-v2-dataset
+usage: []
+annotations: []
+access: unknown

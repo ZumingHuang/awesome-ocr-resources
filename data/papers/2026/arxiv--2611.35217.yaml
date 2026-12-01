@@ -1,0 +1,61 @@
+schema_version: 1
+id: paper:arxiv:2611.35217
+kind: paper
+name: Granite Embedding Vision R2
+released_at:
+  value: '2026-11-25'
+  precision: day
+added_at: '2026-11-30'
+last_verified_at: '2026-11-30'
+summary: We introduce granite-embedding-748m-vision-r2, a 748M-parameter multilingual embedding model
+  that makes visual document retrieval practical at enterprise scale. It retrieves page images directly
+  from text queries without OCR or layout analysis, producing both single-vector embeddings for fast search
+  and compact multi-vector embeddings for accurate late interaction in one forward pass. Across eight
+  visual document retrieval benchmarks, it averages 0.721 nDCG while encoding about 35 pages per second
+  on one NVIDIA H200 GPU- faster than all 20 comparison models in our evaluation, placing it on the speed-quality
+  Pareto front. The only evaluated model under 1B parameters with higher retrieval quality runs at half
+  its speed and stores roughly 1,500 vectors per page, compared with about 600 for ours. The model also
+  matches the text-only granite-embedding-311m-multilingual-r2 on multilingual text retrieval and can
+  query existing text indexes built with it, allowing visual retrieval to complement established text
+  collections. Trained on data reviewed through IBM's data governance process, it is released under the
+  Apache 2.0 license.
+tasks:
+- document-layout-analysis
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2611.35217
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2611.35217
+  discovered_via: arxiv
+  discovered_at: '2026-11-30'
+  source_id: '2611.35217'
+  source_metadata:
+    arxiv_id: '2611.35217'
+    doi: null
+    query: all:"layout analysis"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Parul Awasthy
+- Yahan Yang
+- Aashka Trivedi
+- Ken Barker
+- Yushu Yang
+- Martin Franz
+- Yulong Li
+- Bhavani Iyer
+- Todd Ward
+- Radu Florian
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2611.35217'

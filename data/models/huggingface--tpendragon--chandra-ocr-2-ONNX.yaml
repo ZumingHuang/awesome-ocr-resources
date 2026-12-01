@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:tpendragon/chandra-ocr-2-ONNX
+kind: model
+name: tpendragon/chandra-ocr-2-ONNX
+released_at:
+  value: '2026-11-29'
+  precision: day
+added_at: '2026-11-30'
+last_verified_at: '2026-11-30'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/tpendragon/chandra-ocr-2-ONNX
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/tpendragon/chandra-ocr-2-ONNX
+  discovered_via: huggingface
+  discovered_at: '2026-11-30'
+  source_id: tpendragon/chandra-ocr-2-ONNX
+  source_metadata:
+    repository_id: tpendragon/chandra-ocr-2-ONNX
+    downloads: 24
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: tpendragon
+repository_id: tpendragon/chandra-ocr-2-ONNX
+deployment: []
