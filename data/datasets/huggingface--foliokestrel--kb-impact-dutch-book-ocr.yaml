@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:foliokestrel/kb-impact-dutch-book-ocr
+kind: dataset
+name: foliokestrel/kb-impact-dutch-book-ocr
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tRead lines and paragraphs from early Dutch books\n\t\n\nThis dataset\
+  \ pairs grayscale book scans with transcriptions from the KB's IMPACT collection. Use training_lines\
+  \ to train a printed-line reader. Use evaluation_regions to measure single-line and paragraph recognition\
+  \ on different catalogue titles. The paragraph images include everything inside the original source\
+  \ polygon, including passages where a line detector can miss or merge lines.\nfrom datasets import load_dataset\n\
+  \nrepo =… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-book-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-book-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-book-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-01'
+  source_id: foliokestrel/kb-impact-dutch-book-ocr
+  source_metadata:
+    repository_id: foliokestrel/kb-impact-dutch-book-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: foliokestrel
+repository_id: foliokestrel/kb-impact-dutch-book-ocr
+usage: []
+annotations: []
+access: unknown

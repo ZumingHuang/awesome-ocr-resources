@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:hyperbots-inc/ocr-benchmark-open-models
+kind: dataset
+name: hyperbots-inc/ocr-benchmark-open-models
+released_at:
+  value: '2026-11-27'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tHyperbots open OCR benchmark: outputs and scores\n\t\n\nThe raw outputs,\
+  \ scoring code and scores behind our write-up on 15 open OCR models, run on eight synthetic test sets\
+  \ built around the places where OCR breaks on finance documents: fine print, rotated and margin text,\
+  \ vendor names inside logos, handwriting, stamps, degraded scans, dense pages and layout parsing.\n\
+  Everything here is enough to check or extend the numbers: every model's output for every page, the scorer,\
+  \ and a script… See the full description on the dataset page: https://huggingface.co/datasets/hyperbots-inc/ocr-benchmark-open-models."
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/hyperbots-inc/ocr-benchmark-open-models
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/hyperbots-inc/ocr-benchmark-open-models
+  discovered_via: huggingface
+  discovered_at: '2026-12-01'
+  source_id: hyperbots-inc/ocr-benchmark-open-models
+  source_metadata:
+    repository_id: hyperbots-inc/ocr-benchmark-open-models
+    downloads: 5
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: hyperbots-inc
+repository_id: hyperbots-inc/ocr-benchmark-open-models
+usage: []
+annotations: []
+access: unknown

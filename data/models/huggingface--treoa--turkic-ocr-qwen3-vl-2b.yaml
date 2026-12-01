@@ -1,0 +1,39 @@
+schema_version: 1
+id: model:huggingface:treoa/turkic-ocr-qwen3-vl-2b
+kind: model
+name: treoa/turkic-ocr-qwen3-vl-2b
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: ''
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/treoa/turkic-ocr-qwen3-vl-2b
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/treoa/turkic-ocr-qwen3-vl-2b
+  discovered_via: huggingface
+  discovered_at: '2026-12-01'
+  source_id: treoa/turkic-ocr-qwen3-vl-2b
+  source_metadata:
+    repository_id: treoa/turkic-ocr-qwen3-vl-2b
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: treoa
+repository_id: treoa/turkic-ocr-qwen3-vl-2b
+deployment: []

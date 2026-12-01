@@ -1,0 +1,57 @@
+schema_version: 1
+id: paper:arxiv:2611.39900
+kind: paper
+name: 'PRISM: Pan-Script Table Structure Recognition by Invariant Spatial Modeling'
+released_at:
+  value: '2026-11-29'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: 'Table Structure Recognition (TSR) is a fundamental task in document intelligence, underpinning
+  downstream applications such as Table Reconstruction (TR) and Complex Table Reasoning (CTR). Existing
+  TSR methods are largely English-centric and often rely on script-specific textual cues, limiting their
+  generalization to non-Latin languages. We present PRISM, a decoupled multilingual TSR pipeline that
+  integrates physical and logical structures to generate faithful table reconstructions, enabling robust
+  multilingual TR and CTR. At its core, PRISM employs SPECTRUM, a script-agnostic Physical TSR model.
+  SPECTRUM learns geometry-centric representations through masking-based augmentation and substantially
+  improves cross-script generalization without requiring multilingual supervision. We demonstrate that
+  the improved TSR achieved by PRISM consistently translates to downstream gains in both TR and CTR. To
+  facilitate comprehensive evaluation, we introduce two first-of-their-kind multilingual benchmarks: CUSTARD
+  (1,215 TSR-annotated tables in 12 non-Latin languages) and TRIFLE (364 diverse non-Latin tables for
+  TR and CTR). Extensive experiments show that PRISM improves multilingual TSR by 4.9 p.p., yielding downstream
+  gains of 3.5 p.p. in TR and 2.8 p.p. in CTR while maintaining competitive performance on standard English
+  benchmarks. We release our code, models, and benchmark at https://github.com/JahanviRajputTIH/PRISM.git.'
+tasks:
+- table-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2611.39900
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2611.39900
+  discovered_via: arxiv
+  discovered_at: '2026-12-01'
+  source_id: '2611.39900'
+  source_metadata:
+    arxiv_id: '2611.39900'
+    doi: null
+    query: all:"table structure recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Jahanvi Rajput
+- Dhruv Kudale
+- Nitin Singh Patel
+- Saikiran Kasturi
+- Ganesh Ramakrishnan
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2611.39900'

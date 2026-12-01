@@ -1,0 +1,57 @@
+schema_version: 1
+id: paper:arxiv:2611.39207
+kind: paper
+name: 'Toryx Stratum: Evidence Selection for Local Multi-Document QA'
+released_at:
+  value: '2026-11-29'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: 'Multi-document question answering requires finding the relevant evidence and then using it to
+  produce an answer. We evaluate Toryx Stratum (STRATUM), an evidence-selection layer coupled to Toryx-Glimmer,
+  an adapted 30-billion-parameter open-weight large language model (LLM). The central question is whether
+  a selected subset of evidence can improve answer accuracy when all required evidence is already present
+  in the larger context. We test this with a control that keeps the answering model and the questions
+  fixed and changes only the evidence supplied. The control uses development questions that also informed
+  configuration choices, so its results are not held out. Supplying only STRATUM''s selected passages
+  (up to ten of roughly 35 to 45 candidates per question) instead of the full candidate set raised exact
+  match (EM) on all three development sets: by 6.0 points on HotpotQA, 3.0 on 2WikiMultiHopQA and 9.0
+  on MuSiQue. The paired 95% intervals exclude zero for HotpotQA 1.5, 11.0 and MuSiQue 3.0, 15.0 but not
+  for 2WikiMultiHopQA -1.0, 7.5. On 300 held-out questions per benchmark, STRATUM plus Toryx-Glimmer was
+  competitive with five frontier cloud models on HotpotQA and 2Wiki but trailed on MuSiQue. It scored
+  69.0%, 86.3% and 55.0% EM, respectively, using roughly one-fifth to one-third as many answering-model
+  input tokens as the cloud models. Coverage diagnostics identify a remaining difficulty with longer evidence
+  chains. Answers cite passage identifiers; an exact answer that cites every gold passage is produced
+  on 66.0%, 85.7% and 43.7% of the held-out questions.'
+tasks:
+- document-vqa
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2611.39207
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2611.39207
+  discovered_via: arxiv
+  discovered_at: '2026-12-01'
+  source_id: '2611.39207'
+  source_metadata:
+    arxiv_id: '2611.39207'
+    doi: null
+    query: all:"document question answering"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Luis M. Sánchez
+- Kosrow Dehnad
+- Marcelo Siero
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2611.39207'

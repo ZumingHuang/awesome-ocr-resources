@@ -1,0 +1,39 @@
+schema_version: 1
+id: skill:github:0xSero/video-edit:skill-md
+kind: skill
+name: 0xSero/video-edit / SKILL.md
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: OCR or document workflow declared in SKILL.md.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/0xSero/video-edit/blob/c84f0088adc4bf894b2f3472b276d8bdb4efc329/SKILL.md
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/0xSero/video-edit/blob/c84f0088adc4bf894b2f3472b276d8bdb4efc329/SKILL.md
+  discovered_via: github
+  discovered_at: '2026-12-01'
+  source_id: 0xSero/video-edit:SKILL.md
+  source_metadata:
+    repository: 0xSero/video-edit
+    manifest_path: SKILL.md
+    ecosystem: agent-skills
+    query: OCR filename:SKILL.md
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+ecosystem: agent-skills
+repository: 0xSero/video-edit
+manifest_path: SKILL.md
+capabilities: {}

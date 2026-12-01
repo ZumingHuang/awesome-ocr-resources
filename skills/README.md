@@ -4,6 +4,9 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [magnus919/agent-skills / llamaindex/SKILL.md](https://github.com/magnus919/agent-skills/blob/88e8841c278b24a3070773c76ea4d591b5e034ed/llamaindex/SKILL.md) | 2026-12-01 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
+| [langbot-app/LangBot / src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md](https://github.com/langbot-app/LangBot/blob/c6022ebd9dce7e5d5f39b6de398c70a4db899130/src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md) | 2026-12-01 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
+| [0xSero/video-edit / SKILL.md](https://github.com/0xSero/video-edit/blob/c84f0088adc4bf894b2f3472b276d8bdb4efc329/SKILL.md) | 2026-12-01 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [hookdeck/webhook-skills / skills/reducto-webhooks/SKILL.md](https://github.com/hookdeck/webhook-skills/blob/ac7294970071541ff6c3a59bb36cda9ac734075c/skills/reducto-webhooks/SKILL.md) | 2026-11-28 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [databricks/databricks-agent-skills / skills/databricks-pipelines/SKILL.md](https://github.com/databricks/databricks-agent-skills/blob/f17757a709f51d4b6e12aaf80ee3d0db7ca6799c/skills/databricks-pipelines/SKILL.md) | 2026-11-28 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [akillness/jeo-skills / .agent-skills/hwp/SKILL.md](https://github.com/akillness/jeo-skills/blob/f55a53cdcfb4d5c3d72496d044c1bbfb4d491494/.agent-skills/hwp/SKILL.md) | 2026-11-28 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |

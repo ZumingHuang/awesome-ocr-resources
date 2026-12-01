@@ -4,12 +4,37 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [ukrbublik/subtitle-tap-pp-ocrv6-small](https://huggingface.co/ukrbublik/subtitle-tap-pp-ocrv6-small) | 2026-12-01 | text-recognition | candidate | — |
+| [treoa/turkic-ocr-qwen3-vl-2b-latin](https://huggingface.co/treoa/turkic-ocr-qwen3-vl-2b-latin) | 2026-12-01 | handwriting-recognition, text-recognition | candidate | — |
+| [treoa/turkic-ocr-qwen3-vl-2b](https://huggingface.co/treoa/turkic-ocr-qwen3-vl-2b) | 2026-12-01 | handwriting-recognition, text-recognition | candidate | — |
+| [treoa/turkic-ocr-ppocrv6-medium](https://huggingface.co/treoa/turkic-ocr-ppocrv6-medium) | 2026-12-01 | handwriting-recognition, text-recognition | candidate | — |
+| [treoa/turkic-ocr-paddleocr-vl-1.6-latin](https://huggingface.co/treoa/turkic-ocr-paddleocr-vl-1.6-latin) | 2026-12-01 | handwriting-recognition, text-recognition | candidate | — |
+| [treoa/turkic-ocr-paddleocr-vl-1.6](https://huggingface.co/treoa/turkic-ocr-paddleocr-vl-1.6) | 2026-12-01 | handwriting-recognition, text-recognition | candidate | — |
+| [rifkiadiyat/Xiaomi-OCR-0-mmproj-GGUF](https://huggingface.co/rifkiadiyat/Xiaomi-OCR-0-mmproj-GGUF) | 2026-12-01 | text-recognition | candidate | — |
+| [ntdat8324/ViSceT5-9aafc6b-vitextvqa-base-ocr6-bs8x2-lr5e-5](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-vitextvqa-base-ocr6-bs8x2-lr5e-5) | 2026-12-01 | document-vqa, text-recognition | candidate | — |
+| [nde-dilan/basaa-ocr-catmus-adaptation](https://huggingface.co/nde-dilan/basaa-ocr-catmus-adaptation) | 2026-12-01 | text-recognition | candidate | — |
+| [gong0907/captcha-ocr-ppocrv5-finetune](https://huggingface.co/gong0907/captcha-ocr-ppocrv5-finetune) | 2026-12-01 | text-recognition | candidate | — |
+| [gaber/Xiaomi-OCR-0-CPU-GGUF](https://huggingface.co/gaber/Xiaomi-OCR-0-CPU-GGUF) | 2026-12-01 | text-recognition | candidate | — |
+| [fwgpiyawudk/Qwen-SEA-LION-OCR-4B-mlx-8bit](https://huggingface.co/fwgpiyawudk/Qwen-SEA-LION-OCR-4B-mlx-8bit) | 2026-12-01 | text-recognition | candidate | — |
+| [fwgpiyawudk/OpenThai2.2-OCR-Markdown-MLX-8bit](https://huggingface.co/fwgpiyawudk/OpenThai2.2-OCR-Markdown-MLX-8bit) | 2026-12-01 | text-recognition | candidate | — |
+| [fwgpiyawudk/MiniCPM-OCR-1.0-mlx-8bit](https://huggingface.co/fwgpiyawudk/MiniCPM-OCR-1.0-mlx-8bit) | 2026-12-01 | text-recognition | candidate | — |
+| [foliokestrel/folio-finland-swedish-newspaper-ocr](https://huggingface.co/foliokestrel/folio-finland-swedish-newspaper-ocr) | 2026-12-01 | text-recognition | candidate | — |
+| [foliokestrel/folio-dutch-newspaper-ocr](https://huggingface.co/foliokestrel/folio-dutch-newspaper-ocr) | 2026-12-01 | text-recognition | candidate | — |
+| [foliokestrel/folio-dutch-book-ocr](https://huggingface.co/foliokestrel/folio-dutch-book-ocr) | 2026-12-01 | text-recognition | candidate | — |
+| [foliokestrel/dutch-newspaper-ocr-hit-ranker](https://huggingface.co/foliokestrel/dutch-newspaper-ocr-hit-ranker) | 2026-12-01 | text-recognition | candidate | — |
+| [flatwhitejoseph/study-ocr-freeform](https://huggingface.co/flatwhitejoseph/study-ocr-freeform) | 2026-12-01 | text-recognition | candidate | — |
+| [chcaa/ocrqa-dk-unigram](https://huggingface.co/chcaa/ocrqa-dk-unigram) | 2026-12-01 | text-recognition | candidate | — |
+| [changh95/GLM-OCR](https://huggingface.co/changh95/GLM-OCR) | 2026-12-01 | text-recognition | candidate | — |
+| [Ashain/OCRia-1-W4A16-AutoRound-GPTQ](https://huggingface.co/Ashain/OCRia-1-W4A16-AutoRound-GPTQ) | 2026-12-01 | text-recognition | candidate | — |
 | [strangelab/manga-ocr-base-fp16-safetensors](https://huggingface.co/strangelab/manga-ocr-base-fp16-safetensors) | 2026-11-30 | text-recognition | candidate | — |
+| [Scientist42/chandra-ocr-2-mtp-dpace-v3](https://huggingface.co/Scientist42/chandra-ocr-2-mtp-dpace-v3) | 2026-11-30 | text-recognition | candidate | — |
 | [Scientist42/chandra-ocr-2-mmflash-dpace-v3](https://huggingface.co/Scientist42/chandra-ocr-2-mmflash-dpace-v3) | 2026-11-30 | text-recognition | candidate | — |
 | [islamsidratul/jonaki-bangla-ocr-v3](https://huggingface.co/islamsidratul/jonaki-bangla-ocr-v3) | 2026-11-30 | text-recognition | candidate | — |
+| [hironow/manga-ocr-base-ONNX](https://huggingface.co/hironow/manga-ocr-base-ONNX) | 2026-11-30 | text-recognition | candidate | — |
 | [foliokestrel/folio-swedish-newspaper-ocr](https://huggingface.co/foliokestrel/folio-swedish-newspaper-ocr) | 2026-11-30 | text-recognition | candidate | — |
 | [foliokestrel/folio-sbb-print-ocr](https://huggingface.co/foliokestrel/folio-sbb-print-ocr) | 2026-11-30 | text-recognition | candidate | — |
 | [foliokestrel/folio-finnish-newspaper-ocr](https://huggingface.co/foliokestrel/folio-finnish-newspaper-ocr) | 2026-11-30 | text-recognition | candidate | — |
+| [ethanhan12/burmese_line_level_ocr](https://huggingface.co/ethanhan12/burmese_line_level_ocr) | 2026-11-30 | handwriting-recognition, text-recognition | candidate | — |
 | [wasi-master/pp-ocrv5-mobile-mnn](https://huggingface.co/wasi-master/pp-ocrv5-mobile-mnn) | 2026-11-29 | handwriting-recognition, text-recognition | candidate | — |
 | [tpendragon/ocr-runner-page-models](https://huggingface.co/tpendragon/ocr-runner-page-models) | 2026-11-29 | text-recognition | candidate | — |
 | [tpendragon/chandra-ocr-2-ONNX](https://huggingface.co/tpendragon/chandra-ocr-2-ONNX) | 2026-11-29 | text-recognition | candidate | — |
@@ -22,6 +47,7 @@
 | [haotruong-hitlab/pp-ocrv6-small-onnx](https://huggingface.co/haotruong-hitlab/pp-ocrv6-small-onnx) | 2026-11-29 | text-recognition | candidate | — |
 | [dlsxj101/peridoc-ocr-npu](https://huggingface.co/dlsxj101/peridoc-ocr-npu) | 2026-11-29 | text-recognition | candidate | — |
 | [delvek/versalit-snn-ocr](https://huggingface.co/delvek/versalit-snn-ocr) | 2026-11-29 | text-recognition | candidate | — |
+| [davanstrien/ocr-decision-0.8b](https://huggingface.co/davanstrien/ocr-decision-0.8b) | 2026-11-29 | handwriting-recognition, text-recognition | candidate | — |
 | [anusoft/OpenThai2.2-OCR-Markdown-20261127-mlx-rocm-pascal](https://huggingface.co/anusoft/OpenThai2.2-OCR-Markdown-20261127-mlx-rocm-pascal) | 2026-11-29 | text-recognition | candidate | — |
 | [valentinenzeakor/flySeek-OCR-2](https://huggingface.co/valentinenzeakor/flySeek-OCR-2) | 2026-11-28 | text-recognition | candidate | — |
 | [Singlate/Singlate-OCR-KoEnJa-ScanDocument](https://huggingface.co/Singlate/Singlate-OCR-KoEnJa-ScanDocument) | 2026-11-28 | text-recognition | candidate | — |
@@ -59,6 +85,8 @@
 | [Vishva007/OCRia-1-W4A16-LLM-Compressor](https://huggingface.co/Vishva007/OCRia-1-W4A16-LLM-Compressor) | 2026-11-26 | text-recognition | candidate | — |
 | [Vishva007/OCRia-1-W4A16-GPTQ](https://huggingface.co/Vishva007/OCRia-1-W4A16-GPTQ) | 2026-11-26 | text-recognition | candidate | — |
 | [Vishva007/OCRia-1-W4A16-AutoRound](https://huggingface.co/Vishva007/OCRia-1-W4A16-AutoRound) | 2026-11-26 | text-recognition | candidate | — |
+| [treoa/turkic-ocr-page-pipeline](https://huggingface.co/treoa/turkic-ocr-page-pipeline) | 2026-11-26 | handwriting-recognition, text-recognition | candidate | — |
+| [treoa/turkic-ocr-code](https://huggingface.co/treoa/turkic-ocr-code) | 2026-11-26 | handwriting-recognition, text-recognition | candidate | — |
 | [huggingface-mic-temp/GLM-OCR-vllm-mic](https://huggingface.co/huggingface-mic-temp/GLM-OCR-vllm-mic) | 2026-11-26 | text-recognition | candidate | — |
 | [frameleaf/TH__PP-OCRv5_mobile](https://huggingface.co/frameleaf/TH__PP-OCRv5_mobile) | 2026-11-26 | text-recognition | candidate | — |
 | [frameleaf/PP-OCRv6_tiny](https://huggingface.co/frameleaf/PP-OCRv6_tiny) | 2026-11-26 | text-recognition | candidate | — |
