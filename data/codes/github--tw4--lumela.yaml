@@ -16,12 +16,12 @@ modalities:
 languages:
 - unspecified
 links:
-  canonical: https://github.com/tw4/lumela
+  canonical: https://github.com/mert-turkoglu/lumela
 license:
   name: NOASSERTION
 relations: []
 provenance:
-  canonical_source: https://github.com/tw4/lumela
+  canonical_source: https://github.com/mert-turkoglu/lumela
   discovered_via: github
   discovered_at: '2026-11-13'
   source_id: R_kgDOVpWtMA
