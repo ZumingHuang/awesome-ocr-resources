@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:gong0907/captcha-ocr-finetune-data
+kind: dataset
+name: gong0907/captcha-ocr-finetune-data
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tCAPTCHA OCR fine-tuning data\n\t\n\nThis dataset repository contains\
+  \ the image and label files used for CAPTCHA OCR fine-tuning experiments.\n\n\t\n\t\t\n\t\n\t\n\t\t\
+  Contents\n\t\n\nThe files are organized under data/. Image files are paired with text label files according\
+  \ to the source experiment layout. A font file used by the synthetic-data pipeline is included where\
+  \ applicable.\nOne reviewed-data manifest used in the reported experiments contained 247 training samples,\
+  \ 22 validation samples, and 59… See the full description on the dataset page: https://huggingface.co/datasets/gong0907/captcha-ocr-finetune-data."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/gong0907/captcha-ocr-finetune-data
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/gong0907/captcha-ocr-finetune-data
+  discovered_via: huggingface
+  discovered_at: '2026-12-01'
+  source_id: gong0907/captcha-ocr-finetune-data
+  source_metadata:
+    repository_id: gong0907/captcha-ocr-finetune-data
+    downloads: 49
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: gong0907
+repository_id: gong0907/captcha-ocr-finetune-data
+usage: []
+annotations: []
+access: unknown

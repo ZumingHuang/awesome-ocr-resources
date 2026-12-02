@@ -1,0 +1,40 @@
+schema_version: 1
+id: dataset:huggingface:yagmurtuncer/turkish-scene-text-ocr
+kind: dataset
+name: yagmurtuncer/turkish-scene-text-ocr
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/yagmurtuncer/turkish-scene-text-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/yagmurtuncer/turkish-scene-text-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-01'
+  source_id: yagmurtuncer/turkish-scene-text-ocr
+  source_metadata:
+    repository_id: yagmurtuncer/turkish-scene-text-ocr
+    downloads: 1
+    likes: 0
+    query: scene text
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: yagmurtuncer
+repository_id: yagmurtuncer/turkish-scene-text-ocr
+usage: []
+annotations: []
+access: unknown

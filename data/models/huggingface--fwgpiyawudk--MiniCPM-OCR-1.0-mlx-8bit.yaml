@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:fwgpiyawudk/MiniCPM-OCR-1.0-mlx-8bit
+kind: model
+name: fwgpiyawudk/MiniCPM-OCR-1.0-mlx-8bit
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/fwgpiyawudk/MiniCPM-OCR-1.0-mlx-8bit
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/fwgpiyawudk/MiniCPM-OCR-1.0-mlx-8bit
+  discovered_via: huggingface
+  discovered_at: '2026-12-01'
+  source_id: fwgpiyawudk/MiniCPM-OCR-1.0-mlx-8bit
+  source_metadata:
+    repository_id: fwgpiyawudk/MiniCPM-OCR-1.0-mlx-8bit
+    downloads: 4
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: fwgpiyawudk
+repository_id: fwgpiyawudk/MiniCPM-OCR-1.0-mlx-8bit
+deployment: []

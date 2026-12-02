@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:sdk-flux-commit143/evernote-pro-2024
+kind: code
+name: sdk-flux-commit143/evernote-pro-2024
+released_at:
+  value: '2026-11-25'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: 'Evernote Pro 2024: cross-platform note-taking workspace for Windows 10/11, with web clipping,
+  OCR document search, task and calendar integration, and notebook sharing for research writing and project
+  teams.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/sdk-flux-commit143/evernote-pro-2024
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/sdk-flux-commit143/evernote-pro-2024
+  discovered_via: github
+  discovered_at: '2026-12-01'
+  source_id: R_kgDOV8Da6A
+  source_metadata:
+    repository: sdk-flux-commit143/evernote-pro-2024
+    stars: 230
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: sdk-flux-commit143/evernote-pro-2024
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

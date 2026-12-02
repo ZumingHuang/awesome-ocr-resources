@@ -4,6 +4,91 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [yagmurtuncer/turkish-scene-text-ocr](https://huggingface.co/datasets/yagmurtuncer/turkish-scene-text-ocr) | 2026-12-01 | text-recognition | candidate | — |
+| [tuan234681/printed-handwritten-ocr](https://huggingface.co/datasets/tuan234681/printed-handwritten-ocr) | 2026-12-01 | handwriting-recognition, text-recognition | candidate | — |
+| [MarcoPerson/bnl-historical-newspaper-ocr](https://huggingface.co/datasets/MarcoPerson/bnl-historical-newspaper-ocr) | 2026-12-01 | text-recognition | candidate | 
+	
+		
+	
+	
+		BnL Historical Newspaper OCR Datasets (Lines & Paragraphs)
+	
+
+Open OCR ground-truth datasets derived from the digitized historical newspapers of the Bibliothèque nationale du
+Luxembourg (BnL), in Antiqua and Fraktur type, at line and paragraph level. They support the
+experiments of the ICDAR 2026 paper A Benchmark of State-Space Models vs. Transformers and BiLSTM-Based Models for
+Historical Newspaper OCR.
+This is a copy of the Zenodo record, which is the reference:… See the full description on the dataset page: https://huggingface.co/datasets/MarcoPerson/bnl-historical-newspaper-ocr. |
+| [LinerAI/Academic-OCR](https://huggingface.co/datasets/LinerAI/Academic-OCR) | 2026-12-01 | formula-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		Academic-OCR
+	
+
+Academic-OCR is a sample of 1,000 open-license academic papers parsed into layout blocks and Markdown with PaddleOCR-VL.
+
+
+	
+		
+	
+	
+		Quick Start
+	
+
+from datasets import load_dataset
+
+ds = load_dataset("LinerAI/Academic-OCR", split="train")
+paper = ds[0]
+
+print(paper["title"], paper["license"], paper["doi"])
+print(paper["markdown"][:1000])
+
+# Tables (HTML) and display formulas (LaTeX) of the paper
+tables = [b["text"] for b in paper["layout_blocks"] if b["label"] ==… See the full description on the dataset page: https://huggingface.co/datasets/LinerAI/Academic-OCR. |
+| [JustANormalTinkerer/hayai-ocr-reports](https://huggingface.co/datasets/JustANormalTinkerer/hayai-ocr-reports) | 2026-12-01 | text-recognition | candidate | — |
+| [gong0907/captcha-ocr-finetune-data](https://huggingface.co/datasets/gong0907/captcha-ocr-finetune-data) | 2026-12-01 | text-recognition | candidate | 
+	
+		
+	
+	
+		CAPTCHA OCR fine-tuning data
+	
+
+This dataset repository contains the image and label files used for CAPTCHA OCR fine-tuning experiments.
+
+	
+		
+	
+	
+		Contents
+	
+
+The files are organized under data/. Image files are paired with text label files according to the source experiment layout. A font file used by the synthetic-data pipeline is included where applicable.
+One reviewed-data manifest used in the reported experiments contained 247 training samples, 22 validation samples, and 59… See the full description on the dataset page: https://huggingface.co/datasets/gong0907/captcha-ocr-finetune-data. |
+| [foliokestrel/kb-impact-dutch-newspaper-ocr-lines](https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-newspaper-ocr-lines) | 2026-12-01 | text-recognition | candidate | 
+	
+		
+	
+	
+		Read a line from a historical Dutch newspaper
+	
+
+Train or evaluate a printed-line recognizer on 3,137 grayscale newspaper crops from the KB's IMPACT ground truth. Each crop has a manually corrected source transcription, a separate searchable transcription and a polygon locating the print on the original page. The source spans the seventeenth through nineteenth centuries. Headings, advertisements, signatures, dates and short notices occur frequently. The sample also includes text in… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-newspaper-ocr-lines. |
+| [foliokestrel/kb-impact-dutch-book-ocr](https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-book-ocr) | 2026-12-01 | text-recognition | candidate | 
+	
+		
+	
+	
+		Read lines and paragraphs from early Dutch books
+	
+
+This dataset pairs grayscale book scans with transcriptions from the KB's IMPACT collection. Use training_lines to train a printed-line reader. Use evaluation_regions to measure single-line and paragraph recognition on different catalogue titles. The paragraph images include everything inside the original source polygon, including passages where a line detector can miss or merge lines.
+from datasets import load_dataset
+
+repo =… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-book-ocr. |
+| [Asmadiya100/surya-ocr-2-docvqa-sft](https://huggingface.co/datasets/Asmadiya100/surya-ocr-2-docvqa-sft) | 2026-12-01 | document-vqa, text-recognition | candidate | — |
 | [foliokestrel/swedish-newspaper-page-ocr](https://huggingface.co/datasets/foliokestrel/swedish-newspaper-page-ocr) | 2026-11-30 | text-recognition | candidate | 
 	
 		
@@ -19,6 +104,7 @@ Search 56,695 machine-detected lines on 64 original scans from 26 Swedish newspa
 	
 	
 		Find a line and… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/swedish-newspaper-page-ocr. |
+| [DatarrX/MyDoc-OCR](https://huggingface.co/datasets/DatarrX/MyDoc-OCR) | 2026-11-30 | text-recognition | candidate | — |
 | [shbaydadaev/glm-ocr-t2-v2-dataset](https://huggingface.co/datasets/shbaydadaev/glm-ocr-t2-v2-dataset) | 2026-11-29 | text-recognition | candidate | 
 	
 		
@@ -236,6 +322,16 @@ language, and script.
 The prepared dataset contains 4,334 page images across 3,423 training,
 583 validation, and 328 test records. Chagatai is labeled chg, Persian fa,
 and the script Arab. The… See the full description on the dataset page: https://huggingface.co/datasets/Mizanex/ocr-chg-fa-dataset. |
+| [hyperbots-inc/ocr-benchmark-open-models](https://huggingface.co/datasets/hyperbots-inc/ocr-benchmark-open-models) | 2026-11-27 | handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		Hyperbots open OCR benchmark: outputs and scores
+	
+
+The raw outputs, scoring code and scores behind our write-up on 15 open OCR models, run on eight synthetic test sets built around the places where OCR breaks on finance documents: fine print, rotated and margin text, vendor names inside logos, handwriting, stamps, degraded scans, dense pages and layout parsing.
+Everything here is enough to check or extend the numbers: every model's output for every page, the scorer, and a script… See the full description on the dataset page: https://huggingface.co/datasets/hyperbots-inc/ocr-benchmark-open-models. |
 | [gyf111/degradation-aware-routing-ocr-results](https://huggingface.co/datasets/gyf111/degradation-aware-routing-ocr-results) | 2026-11-27 | text-recognition | candidate | 
 	
 		

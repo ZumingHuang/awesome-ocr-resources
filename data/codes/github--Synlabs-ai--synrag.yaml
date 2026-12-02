@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:Synlabs-ai/synrag
+kind: code
+name: Synlabs-ai/synrag
+released_at:
+  value: '2026-11-26'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: 'CPU-native search and context for AI agents: hybrid retrieval, own multilingual embedding model,
+  document parsing, compact cited LLM context, MCP. One 3 MB binary, no GPU.'
+tasks:
+- document-parsing
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Synlabs-ai/synrag
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Synlabs-ai/synrag
+  discovered_via: github
+  discovered_at: '2026-12-01'
+  source_id: R_kgDOV9CEgA
+  source_metadata:
+    repository: Synlabs-ai/synrag
+    stars: 10
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Synlabs-ai/synrag
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active

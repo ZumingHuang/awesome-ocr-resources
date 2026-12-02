@@ -1,0 +1,39 @@
+schema_version: 1
+id: skill:github:langbot-app/LangBot:src-langbot-pkg-api-http-service-assistant-skill-catalog-langbot-plugin-dev-skil
+kind: skill
+name: langbot-app/LangBot / src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: OCR or document workflow declared in SKILL.md.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/langbot-app/LangBot/blob/c6022ebd9dce7e5d5f39b6de398c70a4db899130/src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/langbot-app/LangBot/blob/c6022ebd9dce7e5d5f39b6de398c70a4db899130/src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md
+  discovered_via: github
+  discovered_at: '2026-12-01'
+  source_id: langbot-app/LangBot:src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md
+  source_metadata:
+    repository: langbot-app/LangBot
+    manifest_path: src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md
+    ecosystem: agent-skills
+    query: '"document parsing" filename:SKILL.md'
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+ecosystem: agent-skills
+repository: langbot-app/LangBot
+manifest_path: src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md
+capabilities: {}

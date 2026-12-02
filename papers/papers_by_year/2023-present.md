@@ -405,6 +405,10 @@ Isam Abdullah Balghari, Muhammad Sabieh Anwar
 GuangJian Team, Kaili Huang, Yongshuo Zhang, Bingtao Fu, Changjiang Jiang, Chenfan Qu, Chenfeng Zhang, Fangming Cui, Gaoyang Zhang, Jiangwei Xie, Jianshu Li, Jing Huang, Jingwen Bai, Mingqi Fang, Tao Fang, Weihong Zhang, Wenbo Du, Xiongfei Bai, Xuekang Zhu, Yinan Xia, Zhenming Wang, Jian Liu, Jingjing Liu, Xiang Qi, Weiqiang Wang
 \[text-recognition\]
 
+**PRISM: Pan-Script Table Structure Recognition by Invariant Spatial Modeling**
+Jahanvi Rajput, Dhruv Kudale, Nitin Singh Patel, Saikiran Kasturi, Ganesh Ramakrishnan
+\[table-recognition\]
+
 **PromitoLipi: A versatile offline dataset of handwritten Bangla words and paragraphs**
 Faias Satter, Noor Masrur, Sk. Md. Masudul Ahsan
 \[handwriting-recognition\]\[text-recognition\]
@@ -480,6 +484,10 @@ Junru Zhu, Yixin Yang, Xiaoqing Ding, Ruoyu Qi
 **TongGuOCR: A Layout-Aware and Token-Augmented OCR MLLM for Chinese Historical Documents**
 Zhongheng Zhou, Yi Sun, Huiguo He, Yuyi Zhang, Peirong Zhang, Yulin Fang, Dezhi Peng, Minghui Liao, Lianwen Jin
 \[text-recognition\]
+
+**Toryx Stratum: Evidence Selection for Local Multi-Document QA**
+Luis M. Sánchez, Kosrow Dehnad, Marcelo Siero
+\[document-vqa\]
 
 **UniLipi: A Unified Multi-Script OCR for Historical Indic Manuscripts**
 Tathagata Ghosh, Sai Madhusudan Gunda, Simran Singh Sandral, Ravi Kiran Sarvadevabhatla

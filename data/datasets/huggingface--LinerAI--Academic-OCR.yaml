@@ -1,0 +1,47 @@
+schema_version: 1
+id: dataset:huggingface:LinerAI/Academic-OCR
+kind: dataset
+name: LinerAI/Academic-OCR
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-01'
+last_verified_at: '2026-12-01'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tAcademic-OCR\n\t\n\nAcademic-OCR is a sample of 1,000 open-license academic\
+  \ papers parsed into layout blocks and Markdown with PaddleOCR-VL.\n\n\n\t\n\t\t\n\t\n\t\n\t\tQuick\
+  \ Start\n\t\n\nfrom datasets import load_dataset\n\nds = load_dataset(\"LinerAI/Academic-OCR\", split=\"\
+  train\")\npaper = ds[0]\n\nprint(paper[\"title\"], paper[\"license\"], paper[\"doi\"])\nprint(paper[\"\
+  markdown\"][:1000])\n\n# Tables (HTML) and display formulas (LaTeX) of the paper\ntables = [b[\"text\"\
+  ] for b in paper[\"layout_blocks\"] if b[\"label\"] ==… See the full description on the dataset page:\
+  \ https://huggingface.co/datasets/LinerAI/Academic-OCR."
+tasks:
+- formula-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/LinerAI/Academic-OCR
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/LinerAI/Academic-OCR
+  discovered_via: huggingface
+  discovered_at: '2026-12-01'
+  source_id: LinerAI/Academic-OCR
+  source_metadata:
+    repository_id: LinerAI/Academic-OCR
+    downloads: 14
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: LinerAI
+repository_id: LinerAI/Academic-OCR
+usage: []
+annotations: []
+access: unknown
