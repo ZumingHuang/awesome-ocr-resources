@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:mormleapsovann/kscript-khmer-ocr
+kind: dataset
+name: mormleapsovann/kscript-khmer-ocr
+released_at:
+  value: '2026-12-02'
+  precision: day
+added_at: '2026-12-03'
+last_verified_at: '2026-12-03'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tKhmer Character OCR Dataset\n\t\n\nPublished dataset: mormleapsovann/kscript-khmer-ocr\n\
+  This dataset contains 12,800 labeled 64×64 PNG images for character-level Khmer OCR. It covers 32 Khmer\
+  \ characters with 400 images per character. Each example pairs one image with its UTF-8 text label.\n\
+  \n\t\n\t\t\n\t\n\t\n\t\tDataset structure\n\t\n\nThe source annotations in this project are in datasets/labels.csv\
+  \ with columns:\n\n\t\n\t\t\nColumn\nType\nDescription\n\n\n\t\t\nfilename\nstring\nImage filename under\
+  \ datasets/images/… See the full description on the dataset page: https://huggingface.co/datasets/mormleapsovann/kscript-khmer-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/mormleapsovann/kscript-khmer-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/mormleapsovann/kscript-khmer-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-03'
+  source_id: mormleapsovann/kscript-khmer-ocr
+  source_metadata:
+    repository_id: mormleapsovann/kscript-khmer-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: mormleapsovann
+repository_id: mormleapsovann/kscript-khmer-ocr
+usage: []
+annotations: []
+access: unknown

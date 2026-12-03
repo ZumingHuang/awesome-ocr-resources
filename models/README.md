@@ -4,6 +4,24 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [Uzhi-AI/Uzhi-OCR-v3-1.2B](https://huggingface.co/Uzhi-AI/Uzhi-OCR-v3-1.2B) | 2026-12-02 | text-recognition | candidate | — |
+| [tinylens/tiny-manga-ocr-small](https://huggingface.co/tinylens/tiny-manga-ocr-small) | 2026-12-02 | text-recognition | candidate | — |
+| [tinylens/tiny-manga-ocr-base](https://huggingface.co/tinylens/tiny-manga-ocr-base) | 2026-12-02 | text-recognition | candidate | — |
+| [OpenVINO/MiniCPM-OCR-1.0-int8-ov](https://huggingface.co/OpenVINO/MiniCPM-OCR-1.0-int8-ov) | 2026-12-02 | text-recognition | candidate | — |
+| [OpenVINO/MiniCPM-OCR-1.0-int4-ov](https://huggingface.co/OpenVINO/MiniCPM-OCR-1.0-int4-ov) | 2026-12-02 | text-recognition | candidate | — |
+| [OpenVINO/MiniCPM-OCR-1.0-fp16-ov](https://huggingface.co/OpenVINO/MiniCPM-OCR-1.0-fp16-ov) | 2026-12-02 | text-recognition | candidate | — |
+| [ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr4-bs8x2-lr5e-5](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr4-bs8x2-lr5e-5) | 2026-12-02 | text-recognition | candidate | — |
+| [nomeda-lab/nomeda-ocr](https://huggingface.co/nomeda-lab/nomeda-ocr) | 2026-12-02 | handwriting-recognition, text-recognition | candidate | — |
+| [nnopt-dev/MiniCPM-OCR-1.0-LiteRT](https://huggingface.co/nnopt-dev/MiniCPM-OCR-1.0-LiteRT) | 2026-12-02 | text-recognition | candidate | — |
+| [moonbox-dev/DeepSeek-OCR-2-TensorRT](https://huggingface.co/moonbox-dev/DeepSeek-OCR-2-TensorRT) | 2026-12-02 | text-recognition | candidate | — |
+| [Kervyn-AI/Kervyn-OCR-130M-Preview](https://huggingface.co/Kervyn-AI/Kervyn-OCR-130M-Preview) | 2026-12-02 | text-recognition | candidate | — |
+| [HoangHa/random-ocr](https://huggingface.co/HoangHa/random-ocr) | 2026-12-02 | text-recognition | candidate | — |
+| [GhentCDH/GLM-BelHisFirm-OCR-Tabular](https://huggingface.co/GhentCDH/GLM-BelHisFirm-OCR-Tabular) | 2026-12-02 | text-recognition | candidate | — |
+| [changh95/Unlimited-OCR-2](https://huggingface.co/changh95/Unlimited-OCR-2) | 2026-12-02 | text-recognition | candidate | — |
+| [changh95/schift-ocr-1-beta](https://huggingface.co/changh95/schift-ocr-1-beta) | 2026-12-02 | text-recognition | candidate | — |
+| [changh95/DeepSeek-OCR-2](https://huggingface.co/changh95/DeepSeek-OCR-2) | 2026-12-02 | text-recognition | candidate | — |
+| [changh95/DeepSeek-OCR](https://huggingface.co/changh95/DeepSeek-OCR) | 2026-12-02 | text-recognition | candidate | — |
+| [abeer5066/qwen3.5-0.8b-finetuned-bengali-ocr](https://huggingface.co/abeer5066/qwen3.5-0.8b-finetuned-bengali-ocr) | 2026-12-02 | text-recognition | candidate | — |
 | [ukrbublik/subtitle-tap-pp-ocrv6-small](https://huggingface.co/ukrbublik/subtitle-tap-pp-ocrv6-small) | 2026-12-01 | text-recognition | candidate | — |
 | [treoa/turkic-ocr-qwen3-vl-2b-latin](https://huggingface.co/treoa/turkic-ocr-qwen3-vl-2b-latin) | 2026-12-01 | handwriting-recognition, text-recognition | candidate | — |
 | [treoa/turkic-ocr-qwen3-vl-2b](https://huggingface.co/treoa/turkic-ocr-qwen3-vl-2b) | 2026-12-01 | handwriting-recognition, text-recognition | candidate | — |

@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:HoangHa/random-ocr
+kind: dataset
+name: HoangHa/random-ocr
+released_at:
+  value: '2026-12-02'
+  precision: day
+added_at: '2026-12-03'
+last_verified_at: '2026-12-03'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\trandom-ocr\n\t\n\nShowcase output of the meddies-ocr synthetic document\
+  \ pipeline: pixel-exact\ntarget_html labels (SyncTeX-derived bboxes) over diverse document genres,\n\
+  languages, and degradation styles. See LINK.md for the full source catalog.\n\n\t\n\t\t\n\t\n\t\n\t\t\
+  Layout\n\t\n\ndata/ holds one folder per sample (sample_NNN_<kind>/):\n\npage<N>.png — rendered page\
+  \ (may carry doc_augmentation degradations:\nskew, folds, glare, stains, stamps, … — see augmentations\
+  \ in the manifest)\ntarget.html /… See the full description on the dataset page: https://huggingface.co/datasets/HoangHa/random-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/HoangHa/random-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/HoangHa/random-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-03'
+  source_id: HoangHa/random-ocr
+  source_metadata:
+    repository_id: HoangHa/random-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: HoangHa
+repository_id: HoangHa/random-ocr
+usage: []
+annotations: []
+access: unknown

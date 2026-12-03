@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:tinylens/tiny-manga-ocr-small
+kind: model
+name: tinylens/tiny-manga-ocr-small
+released_at:
+  value: '2026-12-02'
+  precision: day
+added_at: '2026-12-03'
+last_verified_at: '2026-12-03'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/tinylens/tiny-manga-ocr-small
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/tinylens/tiny-manga-ocr-small
+  discovered_via: huggingface
+  discovered_at: '2026-12-03'
+  source_id: tinylens/tiny-manga-ocr-small
+  source_metadata:
+    repository_id: tinylens/tiny-manga-ocr-small
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: tinylens
+repository_id: tinylens/tiny-manga-ocr-small
+deployment: []
