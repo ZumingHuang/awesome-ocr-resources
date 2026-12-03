@@ -1,0 +1,40 @@
+schema_version: 1
+id: dataset:huggingface:muhammad0-0hreden/Misraj-DocOCR__GLM_OCR__t0_p1e-05_k1
+kind: dataset
+name: muhammad0-0hreden/Misraj-DocOCR__GLM_OCR__t0_p1e-05_k1
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-03'
+last_verified_at: '2026-12-03'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__GLM_OCR__t0_p1e-05_k1
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__GLM_OCR__t0_p1e-05_k1
+  discovered_via: huggingface
+  discovered_at: '2026-12-03'
+  source_id: muhammad0-0hreden/Misraj-DocOCR__GLM_OCR__t0_p1e-05_k1
+  source_metadata:
+    repository_id: muhammad0-0hreden/Misraj-DocOCR__GLM_OCR__t0_p1e-05_k1
+    downloads: 4
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: muhammad0-0hreden
+repository_id: muhammad0-0hreden/Misraj-DocOCR__GLM_OCR__t0_p1e-05_k1
+usage: []
+annotations: []
+access: unknown

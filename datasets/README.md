@@ -4,8 +4,104 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [Y7-Labs/hakili-catmus-ocr-samples](https://huggingface.co/datasets/Y7-Labs/hakili-catmus-ocr-samples) | 2026-12-02 | text-recognition | candidate | 
+	
+		
+	
+	
+		CATMuS archival OCR samples
+	
+
+Published as part of Hakili’s RS-001 evaluation.
+Five unchanged archival line crops and transcriptions selected from the upstream test splits. This subset validates a research workflow. It does not represent page-level or Burkinabè performance.
+Credit CATMuS and the original archives and transcription projects recorded in each metadata row. Consult the CATMuS Medieval and CATMuS Modern cards for contributor attribution and citations. Each row records… See the full description on the dataset page: https://huggingface.co/datasets/Y7-Labs/hakili-catmus-ocr-samples. |
+| [ProtonPrat/ocr-eval-sets](https://huggingface.co/datasets/ProtonPrat/ocr-eval-sets) | 2026-12-02 | text-recognition | candidate | 
+	
+		
+	
+	
+		OCR evaluation sets
+	
+
+Copies of public OCR test sets (scene text and documents), one uncompressed tar per set, so that an evaluation can be
+repeated on exactly the same files. The files are unchanged copies of the stated sources. Where a source also has
+training data, only the evaluation split is here. Each tar adds one file, <Set>/SOURCE.json, with the origin,
+revision, licence statement and file counts.
+
+	
+		
+	
+	
+		Access and licence
+	
+
+
+Access is given only for non-commercial… See the full description on the dataset page: https://huggingface.co/datasets/ProtonPrat/ocr-eval-sets. |
+| [mormleapsovann/kscript-khmer-ocr](https://huggingface.co/datasets/mormleapsovann/kscript-khmer-ocr) | 2026-12-02 | text-recognition | candidate | 
+	
+		
+	
+	
+		Khmer Character OCR Dataset
+	
+
+Published dataset: mormleapsovann/kscript-khmer-ocr
+This dataset contains 12,800 labeled 64×64 PNG images for character-level Khmer OCR. It covers 32 Khmer characters with 400 images per character. Each example pairs one image with its UTF-8 text label.
+
+	
+		
+	
+	
+		Dataset structure
+	
+
+The source annotations in this project are in datasets/labels.csv with columns:
+
+	
+		
+Column
+Type
+Description
+
+
+		
+filename
+string
+Image filename under datasets/images/… See the full description on the dataset page: https://huggingface.co/datasets/mormleapsovann/kscript-khmer-ocr. |
+| [HoangHa/random-ocr](https://huggingface.co/datasets/HoangHa/random-ocr) | 2026-12-02 | text-recognition | candidate | 
+	
+		
+	
+	
+		random-ocr
+	
+
+Showcase output of the meddies-ocr synthetic document pipeline: pixel-exact
+target_html labels (SyncTeX-derived bboxes) over diverse document genres,
+languages, and degradation styles. See LINK.md for the full source catalog.
+
+	
+		
+	
+	
+		Layout
+	
+
+data/ holds one folder per sample (sample_NNN_<kind>/):
+
+page<N>.png — rendered page (may carry doc_augmentation degradations:
+skew, folds, glare, stains, stamps, … — see augmentations in the manifest)
+target.html /… See the full description on the dataset page: https://huggingface.co/datasets/HoangHa/random-ocr. |
+| [freddyfanfan/ocr_test](https://huggingface.co/datasets/freddyfanfan/ocr_test) | 2026-12-02 | text-recognition | candidate | — |
+| [Asmadiya100/surya-ocr-2-docvqa-rlhf](https://huggingface.co/datasets/Asmadiya100/surya-ocr-2-docvqa-rlhf) | 2026-12-02 | document-vqa, text-recognition | candidate | — |
 | [yagmurtuncer/turkish-scene-text-ocr](https://huggingface.co/datasets/yagmurtuncer/turkish-scene-text-ocr) | 2026-12-01 | text-recognition | candidate | — |
 | [tuan234681/printed-handwritten-ocr](https://huggingface.co/datasets/tuan234681/printed-handwritten-ocr) | 2026-12-01 | handwriting-recognition, text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__Xiaomi_OCR_0__t0_p1_knone](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__Xiaomi_OCR_0__t0_p1_knone) | 2026-12-01 | text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__Unlimited_OCR__t0_p1_knone](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__Unlimited_OCR__t0_p1_knone) | 2026-12-01 | text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__jina_ocr_v1__t0_p1_knone](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__jina_ocr_v1__t0_p1_knone) | 2026-12-01 | text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__GLM_OCR__t0_p1e-05_k1](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__GLM_OCR__t0_p1e-05_k1) | 2026-12-01 | text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__FireRed_OCR__t0_p1_knone](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__FireRed_OCR__t0_p1_knone) | 2026-12-01 | text-recognition | candidate | — |
+| [muhammad0-0hreden/Misraj-DocOCR__DeepSeek_OCR_2__t0_p1_knone](https://huggingface.co/datasets/muhammad0-0hreden/Misraj-DocOCR__DeepSeek_OCR_2__t0_p1_knone) | 2026-12-01 | text-recognition | candidate | — |
 | [MarcoPerson/bnl-historical-newspaper-ocr](https://huggingface.co/datasets/MarcoPerson/bnl-historical-newspaper-ocr) | 2026-12-01 | text-recognition | candidate | 
 	
 		

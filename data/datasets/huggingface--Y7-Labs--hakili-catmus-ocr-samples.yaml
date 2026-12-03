@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:Y7-Labs/hakili-catmus-ocr-samples
+kind: dataset
+name: Y7-Labs/hakili-catmus-ocr-samples
+released_at:
+  value: '2026-12-02'
+  precision: day
+added_at: '2026-12-03'
+last_verified_at: '2026-12-03'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tCATMuS archival OCR samples\n\t\n\nPublished as part of Hakili’s RS-001\
+  \ evaluation.\nFive unchanged archival line crops and transcriptions selected from the upstream test\
+  \ splits. This subset validates a research workflow. It does not represent page-level or Burkinabè performance.\n\
+  Credit CATMuS and the original archives and transcription projects recorded in each metadata row. Consult\
+  \ the CATMuS Medieval and CATMuS Modern cards for contributor attribution and citations. Each row records…\
+  \ See the full description on the dataset page: https://huggingface.co/datasets/Y7-Labs/hakili-catmus-ocr-samples."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Y7-Labs/hakili-catmus-ocr-samples
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Y7-Labs/hakili-catmus-ocr-samples
+  discovered_via: huggingface
+  discovered_at: '2026-12-03'
+  source_id: Y7-Labs/hakili-catmus-ocr-samples
+  source_metadata:
+    repository_id: Y7-Labs/hakili-catmus-ocr-samples
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: Y7-Labs
+repository_id: Y7-Labs/hakili-catmus-ocr-samples
+usage: []
+annotations: []
+access: unknown

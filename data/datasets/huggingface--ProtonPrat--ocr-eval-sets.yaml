@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:ProtonPrat/ocr-eval-sets
+kind: dataset
+name: ProtonPrat/ocr-eval-sets
+released_at:
+  value: '2026-12-02'
+  precision: day
+added_at: '2026-12-03'
+last_verified_at: '2026-12-03'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tOCR evaluation sets\n\t\n\nCopies of public OCR test sets (scene text\
+  \ and documents), one uncompressed tar per set, so that an evaluation can be\nrepeated on exactly the\
+  \ same files. The files are unchanged copies of the stated sources. Where a source also has\ntraining\
+  \ data, only the evaluation split is here. Each tar adds one file, <Set>/SOURCE.json, with the origin,\n\
+  revision, licence statement and file counts.\n\n\t\n\t\t\n\t\n\t\n\t\tAccess and licence\n\t\n\n\nAccess\
+  \ is given only for non-commercial… See the full description on the dataset page: https://huggingface.co/datasets/ProtonPrat/ocr-eval-sets."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/ProtonPrat/ocr-eval-sets
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/ProtonPrat/ocr-eval-sets
+  discovered_via: huggingface
+  discovered_at: '2026-12-03'
+  source_id: ProtonPrat/ocr-eval-sets
+  source_metadata:
+    repository_id: ProtonPrat/ocr-eval-sets
+    downloads: 121
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: ProtonPrat
+repository_id: ProtonPrat/ocr-eval-sets
+usage: []
+annotations: []
+access: unknown

@@ -1,0 +1,54 @@
+schema_version: 1
+id: paper:arxiv:2612.02064
+kind: paper
+name: 'Select Sentences, Not Reasoning Chains: Efficient Evidence Completion via Selective Feedback Retrieval'
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-03'
+last_verified_at: '2026-12-03'
+summary: Multi-document question answering requires retrieving a complete set of supporting documents,
+  yet initial retrieval can return many relevant documents while missing a critical bridging piece, leaving
+  the evidence set incomplete. Simply retrieving more documents with the unchanged question rarely fills
+  this gap, as a missing document may share little overlap with the question. Existing dense pseudo-relevance
+  feedback (PRF) methods refine queries using retrieved passages for general relevance rather than missing
+  evidence, whereas large language model (LLM) agents guide iterative search but incur multi-second generation
+  latency. We propose Selective Feedback Retrieval (SFR), a lightweight two-pass framework over a frozen
+  encoder and document index. SFR selects a few informative sentences from first-pass results, encodes
+  them with the question, and applies a small query-vector adjustment for one supplemental search. Across
+  HotpotQA, 2WikiMultiHopQA, and MuSiQue on two dense encoders (BGE and MPNet), SFR improves evidence
+  completeness by 7.4 % to 25.1 % with BGE over one-pass retrieval. SFR (BGE) matches or exceeds Search-R1
+  in under 42 ms per query, running over 60x faster than LLM agents and 8 to 12x faster than EfficientRAG.
+  We will release our code for the community.
+tasks:
+- document-vqa
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.02064
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.02064
+  discovered_via: arxiv
+  discovered_at: '2026-12-03'
+  source_id: '2612.02064'
+  source_metadata:
+    arxiv_id: '2612.02064'
+    doi: null
+    query: all:"document question answering"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Huang Hui
+- Zhu Haotian
+- Velcin Julien
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.02064'

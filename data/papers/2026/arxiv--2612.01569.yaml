@@ -1,0 +1,59 @@
+schema_version: 1
+id: paper:arxiv:2612.01569
+kind: paper
+name: 'When Parsing Success Is a Failure: Evidence Attribution and Targeted Ablations in Scholarly PDFs'
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-03'
+last_verified_at: '2026-12-03'
+summary: A scholarly PDF pipeline assigns metadata and content-availability properties using observations
+  that may concern different objects, publication events or page regions. We examine the evidence required
+  for these assignments through cases encountered during validation, paired comparisons of extraction
+  checks and preprocessing policies, and a comparison with an established parser. In eight articles where
+  readable publisher material surrounds image-based body pages, native extraction, understood here as
+  reading text encoded in the file, satisfies document-wide quantity and surface-quality checks despite
+  omitting the article body. Directing the content check at the article pages withholds native acceptance
+  in all eight cases and flags none of eight comparison documents. Applying two retention policies to
+  the same eleven optical character recognition (OCR) responses then isolates a loss after recognition,
+  where conversion of the responses into text removes publication evidence, including a digital object
+  identifier (DOI) in a first-page header. Two differences in subsequent registry outcomes are reported
+  as observations from sequential live requests. In a comparison involving 69 PDFs, GROBID matches 23
+  printed titles exactly in a 24-document subset selected by input hash, compared with twelve matches
+  from a native layout heuristic, and original synthetic PDFs reproduce successful processing with an
+  unrecovered article body under the tested configurations. These evidence requirements inform an assertion-level
+  model that relates a proposed value or availability claim to its target and scope through checks of
+  evidence binding, role and support. The analyses establish the examined mechanisms and individual check
+  outcomes, with the combined policy's effect on assignment error, coverage and acquisition cost remaining
+  to be evaluated.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.01569
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.01569
+  discovered_via: arxiv
+  discovered_at: '2026-12-03'
+  source_id: '2612.01569'
+  source_metadata:
+    arxiv_id: '2612.01569'
+    doi: null
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Dmitrijs Kravcenko
+- Elina Dermaka
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.01569'

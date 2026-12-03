@@ -1,0 +1,64 @@
+schema_version: 1
+id: paper:arxiv:2612.01648
+kind: paper
+name: 'NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition'
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-03'
+last_verified_at: '2026-12-03'
+summary: 'Static-input Spiking Neural Networks (SNNs) commonly create temporal dynamics by repeating the
+  same image over multiple timesteps. For handwritten text recognition, however, this convention is input-redundant:
+  the image contains no native event stream, while recognition depends on faint stroke fragments, degraded
+  ink boundaries, and monotonic left-to-right alignment. We introduce NeuroInk, a retinomorphic spike-oriented
+  recognizer that converts static handwriting into a low-timestep sequence of temporally ordered ink evidence.
+  Instead of replaying identical frames, NeuroInk performs temporal ink transduction with quantized gates
+  and positive gate-delta current modulation, decomposing each text-line image into coarse stroke-mass
+  support and fine stroke-boundary evidence. The resulting evidence sequence is injected as time-varying
+  currents into an adaptive spiking visual hierarchy, where high-frequency enhancement and mid-level detail
+  reinjection are used to preserve fine ink structures during spiking propagation. For Connectionist Temporal
+  Classification (CTC) decoding, two-dimensional spiking maps are read out as width-wise columnar sequences
+  and processed by CTC-aligned association circuits that combine local horizontal context, global association,
+  and selective trace memory. On the LAM benchmark, NeuroInk achieves a character error rate (CER) of
+  2.4% on the validation split and 2.6% on the test split using only two timesteps and greedy CTC decoding,
+  without an external language model or lexicon. These results support the view that static-input SNN
+  sequence recognition can benefit from co-designing sensory temporalization, spiking visual abstraction,
+  and monotonic sequence association.'
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.01648
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.01648
+  discovered_via: arxiv
+  discovered_at: '2026-12-03'
+  source_id: '2612.01648'
+  source_metadata:
+    arxiv_id: '2612.01648'
+    doi: null
+    query: all:"handwritten text recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Xiubo Liang
+- Jinxing Han
+- Hongyi Duan
+- Qizhen Jiang
+- Yuke Li
+- Haoqi Zhu
+- Yu Zhao
+- Hongzhi Wang
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.01648'

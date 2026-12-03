@@ -365,6 +365,10 @@ Majid Adibian, Hossein Saberi, Hossein Zeinali
 Peng Cai, Zhaofan Zou, Shifa Liu, Yikun Wang, Jiawei Tang, Kaicheng Yang, Meng Tong, Zhongjiang He, Hao Sun
 \[table-recognition\]\[formula-recognition\]\[document-layout-analysis\]\[document-parsing\]\[text-recognition\]
 
+**NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition**
+Xiubo Liang, Jinxing Han, Hongyi Duan, Qizhen Jiang, Yuke Li, Haoqi Zhu, Yu Zhao, Hongzhi Wang
+\[handwriting-recognition\]\[text-recognition\]
+
 **OCR in the Foundation Model Era: From Specialist Models to Unified Models**
 Zhiheng Li, Zongyang Ma, Jiaxian Chen, Cheng Cui, Yi Liu, Ziqi Zhang, Chunfeng Yuan, Bing Li, Xiang Bai, Weiming Hu
 \[text-detection\]\[text-recognition\]
@@ -436,6 +440,10 @@ Akshata A Bhat, Sharath Naganna, Saiful Haq, Prashant Khatri, Krishna Chaitanya 
 **SEAF: Selective Semantic Enrichment and Visual Evidence Fusion for Multimodal Sarcasm Detection**
 Faxian Wan, Xiaocui Yang, Yifan Cao, Shi Feng, Daling Wang, Yifei Zhang
 \[text-recognition\]
+
+**Select Sentences, Not Reasoning Chains: Efficient Evidence Completion via Selective Feedback Retrieval**
+Huang Hui, Zhu Haotian, Velcin Julien
+\[document-vqa\]
 
 **Sketch2Sim: an end-to-end modular framework for hand-drawn circuit analysis**
 Mohammad Kawsar, Al Amin Islam Ridoy, Md Rakib Hossain, Farzana Akter, AKM Bahalul Haque, Rejwan Bin Sulaiman, Mohammed Amin Almaiah
@@ -539,6 +547,10 @@ Paraskevi Platanou, John Pavlopoulos
 
 **When Low CER is Not Enough: An Analysis of Hallucinations in Vision-Language OCR Systems on Historical Uruguayan Documents**
 Marina Gardella, Camilo Mari{ñ}o, Diego Belzarena, Ignacio Ram{í}rez, Gregory Randall, Jean-Michel Morel
+\[text-recognition\]
+
+**When Parsing Success Is a Failure: Evidence Attribution and Targeted Ablations in Scholarly PDFs**
+Dmitrijs Kravcenko, Elina Dermaka
 \[text-recognition\]
 
 **When VLMs Trust Context: Evaluating Scene Text Recognition under Misleading Context**
