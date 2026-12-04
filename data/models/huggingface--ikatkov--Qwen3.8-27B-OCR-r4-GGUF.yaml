@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:ikatkov/Qwen3.8-27B-OCR-r4-GGUF
+kind: model
+name: ikatkov/Qwen3.8-27B-OCR-r4-GGUF
+released_at:
+  value: '2026-12-03'
+  precision: day
+added_at: '2026-12-04'
+last_verified_at: '2026-12-04'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/ikatkov/Qwen3.8-27B-OCR-r4-GGUF
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/ikatkov/Qwen3.8-27B-OCR-r4-GGUF
+  discovered_via: huggingface
+  discovered_at: '2026-12-04'
+  source_id: ikatkov/Qwen3.8-27B-OCR-r4-GGUF
+  source_metadata:
+    repository_id: ikatkov/Qwen3.8-27B-OCR-r4-GGUF
+    downloads: 598
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: ikatkov
+repository_id: ikatkov/Qwen3.8-27B-OCR-r4-GGUF
+deployment: []

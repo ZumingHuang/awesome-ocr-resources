@@ -1,0 +1,43 @@
+schema_version: 1
+id: dataset:huggingface:Reza2kn/persian-ocr-193-submissions
+kind: dataset
+name: Reza2kn/persian-ocr-193-submissions
+released_at:
+  value: '2026-12-03'
+  precision: day
+added_at: '2026-12-04'
+last_verified_at: '2026-12-04'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tPersian OCR 193 · submissions\n\t\n\nEvery result on the Persian OCR\
+  \ 193 leaderboard that was graded by the Space: results/<name>.json holds the scores (overall and by\
+  \ category) and the submitter's notes, and predictions/<name>.jsonl holds the predictions that were\
+  \ graded, so anyone can re-score them with score.py from Reza2kn/persian-ocr-193.\n"
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Reza2kn/persian-ocr-193-submissions
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Reza2kn/persian-ocr-193-submissions
+  discovered_via: huggingface
+  discovered_at: '2026-12-04'
+  source_id: Reza2kn/persian-ocr-193-submissions
+  source_metadata:
+    repository_id: Reza2kn/persian-ocr-193-submissions
+    downloads: 47
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: Reza2kn
+repository_id: Reza2kn/persian-ocr-193-submissions
+usage: []
+annotations: []
+access: unknown

@@ -4,6 +4,90 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [Svngoku/Soma-1X-lite-Open-Africans-Books-OCR](https://huggingface.co/datasets/Svngoku/Soma-1X-lite-Open-Africans-Books-OCR) | 2026-12-03 | text-recognition | candidate | 
+	
+		
+	
+	
+		Soma-1X-lite Open Africans Books OCR
+	
+
+Page-level OCR and layout extraction from the private open-africans-books
+bucket, generated with AminiTech/Soma-1X-lite at revision 81caf45e77955860b9d83b24a01c04c88051566b through vLLM on Modal.
+This snapshot contains 7,815 page records from
+33 documents. Pages classified as empty are excluded.
+Remaining status counts:
+
+success: 7768
+truncated: 47
+
+
+	
+		
+	
+	
+		What this dataset contains
+	
+
+Each row is one rendered PDF page. The dataset… See the full description on the dataset page: https://huggingface.co/datasets/Svngoku/Soma-1X-lite-Open-Africans-Books-OCR. |
+| [Reza2kn/persian-ocr-193-submissions](https://huggingface.co/datasets/Reza2kn/persian-ocr-193-submissions) | 2026-12-03 | text-recognition | candidate | 
+	
+		
+	
+	
+		Persian OCR 193 · submissions
+	
+
+Every result on the Persian OCR 193 leaderboard that was graded by the Space: results/<name>.json holds the scores (overall and by category) and the submitter's notes, and predictions/<name>.jsonl holds the predictions that were graded, so anyone can re-score them with score.py from Reza2kn/persian-ocr-193.
+ |
+| [Reza2kn/persian-ocr-193](https://huggingface.co/datasets/Reza2kn/persian-ocr-193) | 2026-12-03 | text-recognition | candidate | 
+	
+		
+	
+	
+		Persian OCR 193 · آزمون ۱۹۳
+	
+
+193 real-world Persian document crops with human-corrected transcriptions, for testing how well an OCR system
+reads real documents: list items, paragraphs, section headings, page headers and footers, titles, equations,
+captions, two tables and a figure. The crops come from 10 human-reviewed pages, so they cover several layouts,
+fonts and scan qualities rather than a single synthetic style.
+It works like an exam. Run your model on the 193 images… See the full description on the dataset page: https://huggingface.co/datasets/Reza2kn/persian-ocr-193. |
+| [HoangHa/random-ocr-clean](https://huggingface.co/datasets/HoangHa/random-ocr-clean) | 2026-12-03 | text-recognition | candidate | — |
+| [grantwilliams-ai/ocria-nano-1-table-fix](https://huggingface.co/datasets/grantwilliams-ai/ocria-nano-1-table-fix) | 2026-12-03 | text-recognition | candidate | 
+	
+		
+	
+	
+		OCRia-nano-1 short table entries, before and after LiteParse 2.21.5
+	
+
+Table pages drawn by a script, their answer keys, and what LiteParse returned for every page with LlamaIndex's
+OCRia-nano-1 reader, before and after the maintainer's fix in LiteParse 2.21.5 (December 2026).
+Made by Graphometer (graphometer.ai), an independent home lab with no affiliation with LlamaIndex.
+Article: https://graphometer.ai/ocria-nano-1-table-fix/
+
+	
+		
+	
+	
+		What happened
+	
+
+With OCRia-nano-1… See the full description on the dataset page: https://huggingface.co/datasets/grantwilliams-ai/ocria-nano-1-table-fix. |
+| [emgena/ocr_document_pii_redaction_masking_guard_teaser](https://huggingface.co/datasets/emgena/ocr_document_pii_redaction_masking_guard_teaser) | 2026-12-03 | text-recognition | candidate | 
+	
+		
+	
+	
+		OCR Document Pipeline PII Bounding-Box Masking Guard MCP (Open-Core Community Teaser)
+	
+
+
+Dual-Licensing Notice: This free Hugging Face teaser (server_free.py, max 5 scans, & 50-sample train.parquet) is licensed under CC-BY-NC-4.0 (non-commercial research & local evaluation only).
+Commercial use, CI/CD SARIF integration (--scan --sarif --fail-on-critical), and the full 500-sample AST-mutated corpus + 30-incident knowledge_base.json require a commercial license.
+
+👉 Upgrade to Pro… See the full description on the dataset page: https://huggingface.co/datasets/emgena/ocr_document_pii_redaction_masking_guard_teaser. |
 | [Y7-Labs/hakili-catmus-ocr-samples](https://huggingface.co/datasets/Y7-Labs/hakili-catmus-ocr-samples) | 2026-12-02 | text-recognition | candidate | 
 	
 		

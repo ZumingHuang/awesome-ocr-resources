@@ -1,0 +1,68 @@
+schema_version: 1
+id: paper:arxiv:2612.03383
+kind: paper
+name: 'D$^2$RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis'
+released_at:
+  value: '2026-12-02'
+  precision: day
+added_at: '2026-12-04'
+last_verified_at: '2026-12-04'
+summary: 'End-to-end document layout analysis jointly performs element localization and reading-order
+  prediction (ROP) within a single forward pass and has attracted attention for its simplicity and efficiency.
+  ROP, as a critical subtask, arranges layout elements into an intended sequence with human reading conventions.
+  Existing methods model it in a single flat manner -- as one global permutation, or as a single global
+  relative relation over all element pairs -- collapsing order evidence of different scopes onto one plane.
+  However, reading order is not a single flat relation but a structured one spanning different scopes
+  and semantic levels. We therefore rethink reading-order formulation in end-to-end layout analysis and
+  characterize it hierarchically with two relations -- a local direct-successor and a global relative
+  relation -- capturing local step-by-step continuity and global overall ordering, and thread this local-global
+  dual-relation principle through task formulation, model architecture, and decoding. Building on this,
+  we propose D$^2$RO, a hierarchical dual-relation framework on a purely visual, query-based analyzer:
+  it jointly predicts both relations from shared element queries and coordinates local paths with global
+  order via a Successor-to-Relative (S2R) module, while a four-point box supports relation reasoning under
+  real-world distortions. Across one original and five real-world scenarios, three difficulty levels,
+  and four recognition backends, D$^2$RO consistently attains the lowest reading-order Edit Distance,
+  with its advantage widening as complexity grows -- the Edit Distance reduction over the prior best method
+  rising from 18.99% on Easy to 41.38% on Hard; it also adapts to diverse recognition models and improves
+  their parsing performance.'
+tasks:
+- formula-recognition
+- document-layout-analysis
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.03383
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.03383
+  discovered_via: arxiv
+  discovered_at: '2026-12-04'
+  source_id: '2612.03383'
+  source_metadata:
+    arxiv_id: '2612.03383'
+    doi: null
+    query: all:"layout analysis"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Jiyu Zhuang
+- Yongkun Du
+- Cheng Cui
+- Tingquan Gao
+- Changda Zhou
+- Xueqing Wang
+- Ting Sun
+- Yi Liu
+- Pinxuan Chen
+- Zhixian Li
+- Zhineng Chen
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.03383'

@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:Svngoku/Soma-1X-lite-Open-Africans-Books-OCR
+kind: dataset
+name: Svngoku/Soma-1X-lite-Open-Africans-Books-OCR
+released_at:
+  value: '2026-12-03'
+  precision: day
+added_at: '2026-12-04'
+last_verified_at: '2026-12-04'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tSoma-1X-lite Open Africans Books OCR\n\t\n\nPage-level OCR and layout\
+  \ extraction from the private open-africans-books\nbucket, generated with AminiTech/Soma-1X-lite at\
+  \ revision 81caf45e77955860b9d83b24a01c04c88051566b through vLLM on Modal.\nThis snapshot contains 7,815\
+  \ page records from\n33 documents. Pages classified as empty are excluded.\nRemaining status counts:\n\
+  \nsuccess: 7768\ntruncated: 47\n\n\n\t\n\t\t\n\t\n\t\n\t\tWhat this dataset contains\n\t\n\nEach row\
+  \ is one rendered PDF page. The dataset… See the full description on the dataset page: https://huggingface.co/datasets/Svngoku/Soma-1X-lite-Open-Africans-Books-OCR."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Svngoku/Soma-1X-lite-Open-Africans-Books-OCR
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Svngoku/Soma-1X-lite-Open-Africans-Books-OCR
+  discovered_via: huggingface
+  discovered_at: '2026-12-04'
+  source_id: Svngoku/Soma-1X-lite-Open-Africans-Books-OCR
+  source_metadata:
+    repository_id: Svngoku/Soma-1X-lite-Open-Africans-Books-OCR
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: Svngoku
+repository_id: Svngoku/Soma-1X-lite-Open-Africans-Books-OCR
+usage: []
+annotations: []
+access: unknown

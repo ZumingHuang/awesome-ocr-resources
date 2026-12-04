@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:dlwj/inkmorph-ocr-qwen25vl-7b-lora
+kind: model
+name: dlwj/inkmorph-ocr-qwen25vl-7b-lora
+released_at:
+  value: '2026-12-03'
+  precision: day
+added_at: '2026-12-04'
+last_verified_at: '2026-12-04'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/dlwj/inkmorph-ocr-qwen25vl-7b-lora
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/dlwj/inkmorph-ocr-qwen25vl-7b-lora
+  discovered_via: huggingface
+  discovered_at: '2026-12-04'
+  source_id: dlwj/inkmorph-ocr-qwen25vl-7b-lora
+  source_metadata:
+    repository_id: dlwj/inkmorph-ocr-qwen25vl-7b-lora
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: dlwj
+repository_id: dlwj/inkmorph-ocr-qwen25vl-7b-lora
+deployment: []
