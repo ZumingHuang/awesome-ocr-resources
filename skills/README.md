@@ -4,6 +4,8 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [znlgis/opengis-skills / ai/SKILL.md](https://github.com/znlgis/opengis-skills/blob/47c9fb9c65f1a3d08ca7c8d229bbac7b81c8e43b/ai/SKILL.md) | 2026-12-05 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
+| [databricks/databricks-agent-skills / skills/databricks-jobs/SKILL.md](https://github.com/databricks/databricks-agent-skills/blob/6aff81d0d365f186d91582327fd4f91d3d8ce021/skills/databricks-jobs/SKILL.md) | 2026-12-05 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [magnus919/agent-skills / llamaindex/SKILL.md](https://github.com/magnus919/agent-skills/blob/88e8841c278b24a3070773c76ea4d591b5e034ed/llamaindex/SKILL.md) | 2026-12-01 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [langbot-app/LangBot / src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md](https://github.com/langbot-app/LangBot/blob/c6022ebd9dce7e5d5f39b6de398c70a4db899130/src/langbot/pkg/api/http/service/assistant_skill_catalog/langbot-plugin-dev/SKILL.md) | 2026-12-01 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |
 | [0xSero/video-edit / SKILL.md](https://github.com/0xSero/video-edit/blob/c84f0088adc4bf894b2f3472b276d8bdb4efc329/SKILL.md) | 2026-12-01 | text-recognition | candidate | OCR or document workflow declared in SKILL.md. |

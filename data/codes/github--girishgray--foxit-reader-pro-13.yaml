@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:girishgray/foxit-reader-pro-13
+kind: code
+name: girishgray/foxit-reader-pro-13
+released_at:
+  value: '2026-12-03'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: 'Foxit Reader Pro 13: PDF reader and editor for Windows 10/11, with PDF editing, form filling,
+  OCR text recognition and digital signatures for office and document review workflows.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/girishgray/foxit-reader-pro-13
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/girishgray/foxit-reader-pro-13
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: R_kgDOWGHYdQ
+  source_metadata:
+    repository: girishgray/foxit-reader-pro-13
+    stars: 22
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: girishgray/foxit-reader-pro-13
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

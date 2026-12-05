@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:ObsidianPacker/Stirling-PDF
+kind: code
+name: ObsidianPacker/Stirling-PDF
+released_at:
+  value: '2026-12-02'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: 'Privacy-first PDF toolbox with 50+ tools: merge, split, compress, OCR, convert, sign and redact.
+  Runs 100% locally on Windows. No uploads, no accounts, no watermarks.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/ObsidianPacker/Stirling-PDF
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/ObsidianPacker/Stirling-PDF
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: R_kgDOWEuFxg
+  source_metadata:
+    repository: ObsidianPacker/Stirling-PDF
+    stars: 213
+    language: null
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: ObsidianPacker/Stirling-PDF
+landmark: false
+programming_languages: []
+maintenance_status: active

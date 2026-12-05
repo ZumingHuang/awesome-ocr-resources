@@ -4,6 +4,147 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark](https://huggingface.co/datasets/tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark) | 2026-12-04 | table-recognition, handwriting-recognition, text-recognition | candidate | 
+
+
+	
+		
+	
+	
+		📄 UK document OCR & layout benchmark
+	
+
+     
+
+50,000 documents with human-verified ground truth for evaluating document AI on UK documents, including hard cases such as handwriting, poor scans, complex tables and mixed languages.
+
+
+	
+		
+	
+	
+		📊 At a glance
+	
+
+
+	
+		
+Metric
+Value
+
+
+		
+Documents
+50,000
+
+
+Pages
+~250k
+
+
+Size
+~85 GB
+
+
+Tokens
+~1.1B
+
+
+Languages
+15
+
+
+Use
+Eval only
+
+
+	
+
+
+	
+		
+	
+	
+		📦 What's inside
+	
+
+
+OCR transcriptions, layout boxes, section labels, table structures… See the full description on the dataset page: https://huggingface.co/datasets/tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark. |
+| [Rakksa12/Ocr_Dataset](https://huggingface.co/datasets/Rakksa12/Ocr_Dataset) | 2026-12-04 | text-recognition | candidate | 
+	
+		
+	
+	
+		StudyDoc AI — Deduplicated Khmer & English OCR Dataset
+	
+
+A unified, strictly deduplicated single-line OCR dataset (73,443 unique lines) built for training and evaluating Khmer, English, French, and mixed-script text-line recognition models (such as KhmerCRNN).
+
+	
+		
+	
+	
+		Splits (Zero Overlap / Zero Leakage)
+	
+
+
+	
+		
+Split
+Unique Lines
+
+
+		
+train
+61,866
+
+
+validation
+4,819
+
+
+test
+6,758
+
+
+Total
+73,443
+
+
+	
+
+
+	
+		
+	
+	
+		Credits, Original Authors & Licenses
+	
+
+This dataset combines… See the full description on the dataset page: https://huggingface.co/datasets/Rakksa12/Ocr_Dataset. |
+| [Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data](https://huggingface.co/datasets/Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data) | 2026-12-04 | text-recognition | candidate | 
+	
+		
+	
+	
+		Description
+	
+
+본 데이터셋은 중국어 교과서, 전자책, 교학 참고서, 학술지 및 제품 설명서 원문을 포함한 총 1,586,458페이지 규모의 대규모 문서 OCR 및 구조화 파싱 데이터셋입니다. 기본 파싱, 정밀 파싱, 고정밀 파싱 및 제품 설명서 원문으로 구성되어 있어 프로젝트의 요구 수준에 따라 다양한 문서 처리 학습에 활용할 수 있습니다.
+데이터는 기본 파싱 1,466,168페이지, 정밀 파싱 15,289페이지, 고정밀 파싱 5,001페이지, 제품 설명서 원문 100,000페이지로 구성됩니다. 각 페이지에는 원본 PDF, 문서 이미지(PNG), OCR 어노테이션(JSON), 구조화 파싱 결과(Markdown)가 함께 제공됩니다.
+OCR 어노테이션은 줄 단위의 경계 박스와 텍스트 전사 정보를 포함하며, Markdown 형식의 구조화 결과에는 제목, 본문, 이미지 링크뿐 아니라 표와 수식 정보도 포함됩니다. 수식은 LaTeX 또는 이미지 링크… See the full description on the dataset page: https://huggingface.co/datasets/Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data. |
+| [danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples](https://huggingface.co/datasets/danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples) | 2026-12-04 | text-recognition | candidate | 
+	
+		
+	
+	
+		Hội Thi Kỹ Thuật AI 2026 — 6 Golden Samples (VLM/OCR)
+	
+
+Bộ dữ liệu mẫu chính thức (3 ảnh × 2 phần thi = 6 mẫu) minh họa đầy đủ định dạng đầu vào/đầu ra và bộ quy tắc Hybrid Rulebook của cuộc thi VLM/OCR 2026.
+
+Phần 1 (part1_schema_guided, 40%): Trích xuất theo schema_json động, trả về null nếu trường không có hoặc ô trống.
+Phần 2 (part2_schema_induction, 60%): Tự dựng JSON Schema theo đúng hàm normalize_key(text) (viết thường, đ/Đ -> d, bỏ dấu tiếng Việt, ký tự đặc biệt/khoảng… See the full description on the dataset page: https://huggingface.co/datasets/danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples. |
 | [Svngoku/Soma-1X-lite-Open-Africans-Books-OCR](https://huggingface.co/datasets/Svngoku/Soma-1X-lite-Open-Africans-Books-OCR) | 2026-12-03 | text-recognition | candidate | 
 	
 		
