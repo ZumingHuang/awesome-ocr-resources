@@ -1,0 +1,48 @@
+schema_version: 1
+id: dataset:huggingface:tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark
+kind: dataset
+name: tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: "\n\n\n\t\n\t\t\n\t\n\t\n\t\t\U0001F4C4 UK document OCR & layout benchmark\n\t\n\n     \n\n50,000\
+  \ documents with human-verified ground truth for evaluating document AI on UK documents, including hard\
+  \ cases such as handwriting, poor scans, complex tables and mixed languages.\n\n\n\t\n\t\t\n\t\n\t\n\
+  \t\t\U0001F4CA At a glance\n\t\n\n\n\t\n\t\t\nMetric\nValue\n\n\n\t\t\nDocuments\n50,000\n\n\nPages\n\
+  ~250k\n\n\nSize\n~85 GB\n\n\nTokens\n~1.1B\n\n\nLanguages\n15\n\n\nUse\nEval only\n\n\n\t\n\n\n\t\n\t\
+  \t\n\t\n\t\n\t\t\U0001F4E6 What's inside\n\t\n\n\nOCR transcriptions, layout boxes, section labels,\
+  \ table structures… See the full description on the dataset page: https://huggingface.co/datasets/tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark."
+tasks:
+- table-recognition
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark
+  discovered_via: huggingface
+  discovered_at: '2026-12-05'
+  source_id: tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark
+  source_metadata:
+    repository_id: tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark
+    downloads: 8
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: tervel-ai
+repository_id: tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark
+usage: []
+annotations: []
+access: unknown

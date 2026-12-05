@@ -1,0 +1,39 @@
+schema_version: 1
+id: skill:github:znlgis/opengis-skills:ai-skill-md
+kind: skill
+name: znlgis/opengis-skills / ai/SKILL.md
+released_at:
+  value: '2026-12-05'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: OCR or document workflow declared in SKILL.md.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/znlgis/opengis-skills/blob/47c9fb9c65f1a3d08ca7c8d229bbac7b81c8e43b/ai/SKILL.md
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/znlgis/opengis-skills/blob/47c9fb9c65f1a3d08ca7c8d229bbac7b81c8e43b/ai/SKILL.md
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: znlgis/opengis-skills:ai/SKILL.md
+  source_metadata:
+    repository: znlgis/opengis-skills
+    manifest_path: ai/SKILL.md
+    ecosystem: agent-skills
+    query: '"document parsing" filename:SKILL.md'
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+ecosystem: agent-skills
+repository: znlgis/opengis-skills
+manifest_path: ai/SKILL.md
+capabilities: {}

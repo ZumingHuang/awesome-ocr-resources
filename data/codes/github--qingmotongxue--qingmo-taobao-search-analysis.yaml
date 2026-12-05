@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:qingmotongxue/qingmo-taobao-search-analysis
+kind: code
+name: qingmotongxue/qingmo-taobao-search-analysis
+released_at:
+  value: '2026-12-03'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: 青墨同学-搜索页分析 · 淘宝商品图本地 OCR、卖点频次、销量与市场分布分析，支持 Chrome 和 Edge。
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/qingmotongxue/qingmo-taobao-search-analysis
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/qingmotongxue/qingmo-taobao-search-analysis
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: R_kgDOWFRODw
+  source_metadata:
+    repository: qingmotongxue/qingmo-taobao-search-analysis
+    stars: 10
+    language: JavaScript
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: qingmotongxue/qingmo-taobao-search-analysis
+landmark: false
+programming_languages:
+- JavaScript
+maintenance_status: active

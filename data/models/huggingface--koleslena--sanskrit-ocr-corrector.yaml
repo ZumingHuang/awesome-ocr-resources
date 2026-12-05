@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:koleslena/sanskrit-ocr-corrector
+kind: model
+name: koleslena/sanskrit-ocr-corrector
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/koleslena/sanskrit-ocr-corrector
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/koleslena/sanskrit-ocr-corrector
+  discovered_via: huggingface
+  discovered_at: '2026-12-05'
+  source_id: koleslena/sanskrit-ocr-corrector
+  source_metadata:
+    repository_id: koleslena/sanskrit-ocr-corrector
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: koleslena
+repository_id: koleslena/sanskrit-ocr-corrector
+deployment: []

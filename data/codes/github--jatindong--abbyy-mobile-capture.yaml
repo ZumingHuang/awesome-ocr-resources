@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:jatindong/abbyy-mobile-capture
+kind: code
+name: jatindong/abbyy-mobile-capture
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: 'Abbyy Mobile Capture: document scanning and OCR toolkit for Windows 10/11, with image capture
+  SDK, text recognition, document classification and data field extraction for enterprise mobile app developers.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/jatindong/abbyy-mobile-capture
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/jatindong/abbyy-mobile-capture
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: R_kgDOWGIdSA
+  source_metadata:
+    repository: jatindong/abbyy-mobile-capture
+    stars: 25
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: jatindong/abbyy-mobile-capture
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

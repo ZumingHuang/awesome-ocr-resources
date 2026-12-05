@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:docsumo/sumoOCR-tiny
+kind: code
+name: docsumo/sumoOCR-tiny
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: Lightweight 1M-parameter (1.8 MB) Apache-2.0 CPU OCR model in ONNX for business & public documents
+  (15+ Latin languages) — 3.55 pages/s on 1 CPU core, higher accuracy.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/docsumo/sumoOCR-tiny
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/docsumo/sumoOCR-tiny
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: R_kgDOWDYR_g
+  source_metadata:
+    repository: docsumo/sumoOCR-tiny
+    stars: 13
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: docsumo/sumoOCR-tiny
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active

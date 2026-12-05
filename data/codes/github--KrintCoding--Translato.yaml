@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:KrintCoding/Translato
+kind: code
+name: KrintCoding/Translato
+released_at:
+  value: '2026-11-29'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: 'Translates text on your screen and draws the translation right over the original: games, subtitles,
+  apps. On-device OCR, free out of the box.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/KrintCoding/Translato
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/KrintCoding/Translato
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: R_kgDOV_5NlA
+  source_metadata:
+    repository: KrintCoding/Translato
+    stars: 10
+    language: C#
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: KrintCoding/Translato
+landmark: false
+programming_languages:
+- C#
+maintenance_status: active

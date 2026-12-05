@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:X-Zero-L/AzurPromiliaCopilot
+kind: code
+name: X-Zero-L/AzurPromiliaCopilot
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: 《蓝色星原：旅谣》自动化脚本 / 开源辅助（APC，蓝原脚本），基于 ALAS 下一代框架 Alasio。支持免模拟器官方网页云游戏与安卓 ADB，全自动日常委托、家园种田、养成与奇波捕捉规划、大世界寻路
+  | Azur Promilia (アズールプロミリア) auto bot & automation script
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/X-Zero-L/AzurPromiliaCopilot
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/X-Zero-L/AzurPromiliaCopilot
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: R_kgDOWConFg
+  source_metadata:
+    repository: X-Zero-L/AzurPromiliaCopilot
+    stars: 13
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: X-Zero-L/AzurPromiliaCopilot
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active
