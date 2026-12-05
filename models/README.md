@@ -4,6 +4,22 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [Uzhi-AI/Uzhi-OCR-Prism-3.1](https://huggingface.co/Uzhi-AI/Uzhi-OCR-Prism-3.1) | 2026-12-04 | text-recognition | candidate | — |
+| [Uzhi-AI/Uzhi-OCR-Luma-3.1](https://huggingface.co/Uzhi-AI/Uzhi-OCR-Luma-3.1) | 2026-12-04 | text-recognition | candidate | — |
+| [buddhist-nlp/mitra-sanskrit-ocr-gguf](https://huggingface.co/buddhist-nlp/mitra-sanskrit-ocr-gguf) | 2026-12-04 | text-recognition | candidate | — |
+| [ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr5e-5](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr5e-5) | 2026-12-03 | text-recognition | candidate | — |
+| [ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr1e-4](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr1e-4) | 2026-12-03 | text-recognition | candidate | — |
+| [nomeda-lab/nomeda-ocr-3](https://huggingface.co/nomeda-lab/nomeda-ocr-3) | 2026-12-03 | handwriting-recognition, text-recognition | candidate | — |
+| [nomeda-lab/nomeda-ocr-2](https://huggingface.co/nomeda-lab/nomeda-ocr-2) | 2026-12-03 | handwriting-recognition, text-recognition | candidate | — |
+| [ikatkov/Qwen3.8-27B-OCR-r4-LoRA](https://huggingface.co/ikatkov/Qwen3.8-27B-OCR-r4-LoRA) | 2026-12-03 | text-recognition | candidate | — |
+| [ikatkov/Qwen3.8-27B-OCR-r4-GGUF](https://huggingface.co/ikatkov/Qwen3.8-27B-OCR-r4-GGUF) | 2026-12-03 | text-recognition | candidate | — |
+| [GhaythMahadin/Nuqta-Arabic-OCR-0.8B-GGUF](https://huggingface.co/GhaythMahadin/Nuqta-Arabic-OCR-0.8B-GGUF) | 2026-12-03 | text-recognition | candidate | — |
+| [g3ida/absir-arabic-ocr-mini-v1.1](https://huggingface.co/g3ida/absir-arabic-ocr-mini-v1.1) | 2026-12-03 | text-recognition | candidate | — |
+| [fugu-ai/fugu-ocr](https://huggingface.co/fugu-ai/fugu-ocr) | 2026-12-03 | text-recognition | candidate | — |
+| [ducphamhoang/panel-ocr-latin-ocr-onnx](https://huggingface.co/ducphamhoang/panel-ocr-latin-ocr-onnx) | 2026-12-03 | text-recognition | candidate | — |
+| [dlwj/inkmorph-ocr-qwen25vl-7b-lora](https://huggingface.co/dlwj/inkmorph-ocr-qwen25vl-7b-lora) | 2026-12-03 | text-recognition | candidate | — |
+| [buddhist-nlp/mitra-sanskrit-ocr](https://huggingface.co/buddhist-nlp/mitra-sanskrit-ocr) | 2026-12-03 | text-recognition | candidate | — |
+| [AndyLiuys/Mu-OCR](https://huggingface.co/AndyLiuys/Mu-OCR) | 2026-12-03 | formula-recognition, text-recognition | candidate | — |
 | [Uzhi-AI/Uzhi-OCR-v3-1.2B](https://huggingface.co/Uzhi-AI/Uzhi-OCR-v3-1.2B) | 2026-12-02 | text-recognition | candidate | — |
 | [tinylens/tiny-manga-ocr-small](https://huggingface.co/tinylens/tiny-manga-ocr-small) | 2026-12-02 | text-recognition | candidate | — |
 | [tinylens/tiny-manga-ocr-base](https://huggingface.co/tinylens/tiny-manga-ocr-base) | 2026-12-02 | text-recognition | candidate | — |
@@ -15,6 +31,8 @@
 | [nnopt-dev/MiniCPM-OCR-1.0-LiteRT](https://huggingface.co/nnopt-dev/MiniCPM-OCR-1.0-LiteRT) | 2026-12-02 | text-recognition | candidate | — |
 | [moonbox-dev/DeepSeek-OCR-2-TensorRT](https://huggingface.co/moonbox-dev/DeepSeek-OCR-2-TensorRT) | 2026-12-02 | text-recognition | candidate | — |
 | [Kervyn-AI/Kervyn-OCR-130M-Preview](https://huggingface.co/Kervyn-AI/Kervyn-OCR-130M-Preview) | 2026-12-02 | text-recognition | candidate | — |
+| [ikatkov/Qwen3.8-27B-OCR-r4-MLX-8bit](https://huggingface.co/ikatkov/Qwen3.8-27B-OCR-r4-MLX-8bit) | 2026-12-02 | text-recognition | candidate | — |
+| [ikatkov/Qwen3.8-27B-OCR-r4-FP8](https://huggingface.co/ikatkov/Qwen3.8-27B-OCR-r4-FP8) | 2026-12-02 | text-recognition | candidate | — |
 | [HoangHa/random-ocr](https://huggingface.co/HoangHa/random-ocr) | 2026-12-02 | text-recognition | candidate | — |
 | [GhentCDH/GLM-BelHisFirm-OCR-Tabular](https://huggingface.co/GhentCDH/GLM-BelHisFirm-OCR-Tabular) | 2026-12-02 | text-recognition | candidate | — |
 | [changh95/Unlimited-OCR-2](https://huggingface.co/changh95/Unlimited-OCR-2) | 2026-12-02 | text-recognition | candidate | — |

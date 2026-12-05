@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:grantwilliams-ai/ocria-nano-1-table-fix
+kind: dataset
+name: grantwilliams-ai/ocria-nano-1-table-fix
+released_at:
+  value: '2026-12-03'
+  precision: day
+added_at: '2026-12-04'
+last_verified_at: '2026-12-04'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tOCRia-nano-1 short table entries, before and after LiteParse 2.21.5\n\
+  \t\n\nTable pages drawn by a script, their answer keys, and what LiteParse returned for every page with\
+  \ LlamaIndex's\nOCRia-nano-1 reader, before and after the maintainer's fix in LiteParse 2.21.5 (December\
+  \ 2026).\nMade by Graphometer (graphometer.ai), an independent home lab with no affiliation with LlamaIndex.\n\
+  Article: https://graphometer.ai/ocria-nano-1-table-fix/\n\n\t\n\t\t\n\t\n\t\n\t\tWhat happened\n\t\n\
+  \nWith OCRia-nano-1… See the full description on the dataset page: https://huggingface.co/datasets/grantwilliams-ai/ocria-nano-1-table-fix."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/grantwilliams-ai/ocria-nano-1-table-fix
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/grantwilliams-ai/ocria-nano-1-table-fix
+  discovered_via: huggingface
+  discovered_at: '2026-12-04'
+  source_id: grantwilliams-ai/ocria-nano-1-table-fix
+  source_metadata:
+    repository_id: grantwilliams-ai/ocria-nano-1-table-fix
+    downloads: 48
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: grantwilliams-ai
+repository_id: grantwilliams-ai/ocria-nano-1-table-fix
+usage: []
+annotations: []
+access: unknown

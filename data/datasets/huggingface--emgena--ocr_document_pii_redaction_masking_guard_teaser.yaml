@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:emgena/ocr_document_pii_redaction_masking_guard_teaser
+kind: dataset
+name: emgena/ocr_document_pii_redaction_masking_guard_teaser
+released_at:
+  value: '2026-12-03'
+  precision: day
+added_at: '2026-12-04'
+last_verified_at: '2026-12-04'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tOCR Document Pipeline PII Bounding-Box Masking Guard MCP (Open-Core\
+  \ Community Teaser)\n\t\n\n\nDual-Licensing Notice: This free Hugging Face teaser (server_free.py, max\
+  \ 5 scans, & 50-sample train.parquet) is licensed under CC-BY-NC-4.0 (non-commercial research & local\
+  \ evaluation only).\nCommercial use, CI/CD SARIF integration (--scan --sarif --fail-on-critical), and\
+  \ the full 500-sample AST-mutated corpus + 30-incident knowledge_base.json require a commercial license.\n\
+  \n\U0001F449 Upgrade to Pro… See the full description on the dataset page: https://huggingface.co/datasets/emgena/ocr_document_pii_redaction_masking_guard_teaser."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/emgena/ocr_document_pii_redaction_masking_guard_teaser
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/emgena/ocr_document_pii_redaction_masking_guard_teaser
+  discovered_via: huggingface
+  discovered_at: '2026-12-04'
+  source_id: emgena/ocr_document_pii_redaction_masking_guard_teaser
+  source_metadata:
+    repository_id: emgena/ocr_document_pii_redaction_masking_guard_teaser
+    downloads: 10
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: emgena
+repository_id: emgena/ocr_document_pii_redaction_masking_guard_teaser
+usage: []
+annotations: []
+access: unknown

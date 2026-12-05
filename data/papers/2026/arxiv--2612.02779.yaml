@@ -1,0 +1,58 @@
+schema_version: 1
+id: paper:arxiv:2612.02779
+kind: paper
+name: Performance Analysis of Tesseract and EasyOCR for Bangla Optical Character Recognition on the Novel
+  Bangla CrossHair Dataset
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-04'
+last_verified_at: '2026-12-04'
+summary: This paper presents a comparative study of key metrics for OCR engines in Bangla language processing.
+  PyTesseract (a Python wrapper for Tesseract OCR) and EasyOCR were benchmarked on a novel dataset, "Bangla-CrossHair,"
+  created for testing OCR engines. This dataset combines samples from "Bangla Text Detection and Recognition,"
+  "Bangla Handwritten Characters," and "Bangla Handwritten Words" datasets and includes diverse image
+  types, such as blurred, clear, torn, and tilted. Results show EasyOCR outperforms PyTesseract in several
+  scenarios, while PyTesseract consistently demonstrated faster processing. Since many OCR engines provide
+  pre-trained capabilities, traditional metrics like training and validation accuracy are challenging
+  to measure for some models, including PyTesseract. Instead, Character Level Accuracy, Word Level Accuracy,
+  Levenshtein Distance, Character Error Rate, Word Error Rate, Precision, Recall, F1-Score, and Inference
+  time were measured for an unbiased evaluation.
+tasks:
+- handwriting-recognition
+- text-detection
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.02779
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.02779
+  discovered_via: arxiv
+  discovered_at: '2026-12-04'
+  source_id: '2612.02779'
+  source_metadata:
+    arxiv_id: '2612.02779'
+    doi: 10.1109/ISACC65211.2025.10969286
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Abdulla Nasir Chowdhury
+- Aftar Ahmed Sami
+- Shah Masud Parvej Mamun
+- Shakib Absar
+- Fuad Rahman
+- Md. Saidur Rahman Kohinoor
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.02779'
+doi: 10.1109/ISACC65211.2025.10969286
