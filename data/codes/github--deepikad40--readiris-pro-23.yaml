@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:deepikad40/readiris-pro-23
+kind: code
+name: deepikad40/readiris-pro-23
+released_at:
+  value: '2026-12-03'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: 'Readiris Pro 23: OCR and PDF conversion suite for Windows 10/11, with document scanning, editable
+  text export, PDF editing and multi-format conversion for office and paper digitization workflows.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/deepikad40/readiris-pro-23
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/deepikad40/readiris-pro-23
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: R_kgDOWGHx1Q
+  source_metadata:
+    repository: deepikad40/readiris-pro-23
+    stars: 23
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: deepikad40/readiris-pro-23
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

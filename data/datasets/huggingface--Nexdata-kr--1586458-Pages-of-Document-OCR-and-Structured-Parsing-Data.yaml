@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data
+kind: dataset
+name: Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tDescription\n\t\n\n본 데이터셋은 중국어 교과서, 전자책, 교학 참고서, 학술지 및 제품 설명서 원문을 포함한\
+  \ 총 1,586,458페이지 규모의 대규모 문서 OCR 및 구조화 파싱 데이터셋입니다. 기본 파싱, 정밀 파싱, 고정밀 파싱 및 제품 설명서 원문으로 구성되어 있어 프로젝트의 요구\
+  \ 수준에 따라 다양한 문서 처리 학습에 활용할 수 있습니다.\n데이터는 기본 파싱 1,466,168페이지, 정밀 파싱 15,289페이지, 고정밀 파싱 5,001페이지, 제품 설명서\
+  \ 원문 100,000페이지로 구성됩니다. 각 페이지에는 원본 PDF, 문서 이미지(PNG), OCR 어노테이션(JSON), 구조화 파싱 결과(Markdown)가 함께 제공됩니다.\n\
+  OCR 어노테이션은 줄 단위의 경계 박스와 텍스트 전사 정보를 포함하며, Markdown 형식의 구조화 결과에는 제목, 본문, 이미지 링크뿐 아니라 표와 수식 정보도 포함됩니다.\
+  \ 수식은 LaTeX 또는 이미지 링크… See the full description on the dataset page: https://huggingface.co/datasets/Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data
+  discovered_via: huggingface
+  discovered_at: '2026-12-05'
+  source_id: Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data
+  source_metadata:
+    repository_id: Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data
+    downloads: 14
+    likes: 0
+    query: document parsing
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: Nexdata-kr
+repository_id: Nexdata-kr/1586458-Pages-of-Document-OCR-and-Structured-Parsing-Data
+usage: []
+annotations: []
+access: unknown

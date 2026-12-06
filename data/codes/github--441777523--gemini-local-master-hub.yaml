@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:441777523/gemini-local-master-hub
+kind: code
+name: 441777523/gemini-local-master-hub
+released_at:
+  value: '2026-12-02'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: 'Windows local MCP hub & Antigravity plugin for Gemini Web/Desktop (46 tools) — Gemini 本地 MCP
+  插件/中控: dual-stack browser (cua-driver + devtools), batch code tools, PowerShell, WinRT OCR, Vision &
+  multi-agent dispatch.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/441777523/gemini-local-master-hub
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/441777523/gemini-local-master-hub
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: R_kgDOWDsukQ
+  source_metadata:
+    repository: 441777523/gemini-local-master-hub
+    stars: 16
+    language: JavaScript
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: 441777523/gemini-local-master-hub
+landmark: false
+programming_languages:
+- JavaScript
+maintenance_status: active

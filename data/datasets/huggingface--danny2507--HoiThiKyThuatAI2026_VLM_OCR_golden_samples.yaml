@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples
+kind: dataset
+name: danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tHội Thi Kỹ Thuật AI 2026 — 6 Golden Samples (VLM/OCR)\n\t\n\nBộ dữ liệu\
+  \ mẫu chính thức (3 ảnh × 2 phần thi = 6 mẫu) minh họa đầy đủ định dạng đầu vào/đầu ra và bộ quy tắc\
+  \ Hybrid Rulebook của cuộc thi VLM/OCR 2026.\n\nPhần 1 (part1_schema_guided, 40%): Trích xuất theo schema_json\
+  \ động, trả về null nếu trường không có hoặc ô trống.\nPhần 2 (part2_schema_induction, 60%): Tự dựng\
+  \ JSON Schema theo đúng hàm normalize_key(text) (viết thường, đ/Đ -> d, bỏ dấu tiếng Việt, ký tự đặc\
+  \ biệt/khoảng… See the full description on the dataset page: https://huggingface.co/datasets/danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples
+  discovered_via: huggingface
+  discovered_at: '2026-12-05'
+  source_id: danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples
+  source_metadata:
+    repository_id: danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples
+    downloads: 19
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: danny2507
+repository_id: danny2507/HoiThiKyThuatAI2026_VLM_OCR_golden_samples
+usage: []
+annotations: []
+access: unknown

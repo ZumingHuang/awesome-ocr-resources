@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:Rakksa12/Ocr_Dataset
+kind: dataset
+name: Rakksa12/Ocr_Dataset
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tStudyDoc AI — Deduplicated Khmer & English OCR Dataset\n\t\n\nA unified,\
+  \ strictly deduplicated single-line OCR dataset (73,443 unique lines) built for training and evaluating\
+  \ Khmer, English, French, and mixed-script text-line recognition models (such as KhmerCRNN).\n\n\t\n\
+  \t\t\n\t\n\t\n\t\tSplits (Zero Overlap / Zero Leakage)\n\t\n\n\n\t\n\t\t\nSplit\nUnique Lines\n\n\n\t\
+  \t\ntrain\n61,866\n\n\nvalidation\n4,819\n\n\ntest\n6,758\n\n\nTotal\n73,443\n\n\n\t\n\n\n\t\n\t\t\n\
+  \t\n\t\n\t\tCredits, Original Authors & Licenses\n\t\n\nThis dataset combines… See the full description\
+  \ on the dataset page: https://huggingface.co/datasets/Rakksa12/Ocr_Dataset."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Rakksa12/Ocr_Dataset
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Rakksa12/Ocr_Dataset
+  discovered_via: huggingface
+  discovered_at: '2026-12-05'
+  source_id: Rakksa12/Ocr_Dataset
+  source_metadata:
+    repository_id: Rakksa12/Ocr_Dataset
+    downloads: 171
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: Rakksa12
+repository_id: Rakksa12/Ocr_Dataset
+usage: []
+annotations: []
+access: unknown

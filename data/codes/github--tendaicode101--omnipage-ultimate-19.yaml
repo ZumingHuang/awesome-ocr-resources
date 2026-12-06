@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:tendaicode101/omnipage-ultimate-19
+kind: code
+name: tendaicode101/omnipage-ultimate-19
+released_at:
+  value: '2026-12-03'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: 'Omnipage Ultimate 19: OCR and document conversion suite for Windows 10/11, with PDF editing
+  and searchable PDF creation, scanned document recognition, automated form processing and multi-format
+  export for office and archive digitization workflows.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/tendaicode101/omnipage-ultimate-19
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/tendaicode101/omnipage-ultimate-19
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: R_kgDOWGDIhA
+  source_metadata:
+    repository: tendaicode101/omnipage-ultimate-19
+    stars: 24
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: tendaicode101/omnipage-ultimate-19
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

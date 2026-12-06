@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:sb-ocr/iaq-monitor
+kind: code
+name: sb-ocr/iaq-monitor
+released_at:
+  value: '2026-12-01'
+  precision: day
+added_at: '2026-12-05'
+last_verified_at: '2026-12-05'
+summary: DIY indoor air quality monitor running ESPHome
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/sb-ocr/iaq-monitor
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/sb-ocr/iaq-monitor
+  discovered_via: github
+  discovered_at: '2026-12-05'
+  source_id: R_kgDOWC7LIg
+  source_metadata:
+    repository: sb-ocr/iaq-monitor
+    stars: 14
+    language: C++
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: sb-ocr/iaq-monitor
+landmark: false
+programming_languages:
+- C++
+maintenance_status: active
