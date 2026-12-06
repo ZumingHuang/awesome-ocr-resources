@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Anya23/udm_mbart_sft_ocr_sents_v1
+kind: model
+name: Anya23/udm_mbart_sft_ocr_sents_v1
+released_at:
+  value: '2026-12-06'
+  precision: day
+added_at: '2026-12-06'
+last_verified_at: '2026-12-06'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Anya23/udm_mbart_sft_ocr_sents_v1
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Anya23/udm_mbart_sft_ocr_sents_v1
+  discovered_via: huggingface
+  discovered_at: '2026-12-06'
+  source_id: Anya23/udm_mbart_sft_ocr_sents_v1
+  source_metadata:
+    repository_id: Anya23/udm_mbart_sft_ocr_sents_v1
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: Anya23
+repository_id: Anya23/udm_mbart_sft_ocr_sents_v1
+deployment: []

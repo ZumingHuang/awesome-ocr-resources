@@ -4,6 +4,23 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [linzialessandro/math-ocr-data](https://huggingface.co/datasets/linzialessandro/math-ocr-data) | 2026-12-05 | formula-recognition, handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		math-ocr-data
+	
+
+Images of mathematical formulas paired with LaTeX, prepared for fine-tuning a
+small vision-language model to transcribe handwritten and printed math. This
+is the training and evaluation set of
+linzialessandro/ml-learning.
+The files are exactly what that repo's scripts/prepare_data.py produces.
+The dataset viewer below is a 6-example preview (the same samples as the
+GitHub README hero image). The full 105,078 examples are in the .tar
+files at the repo root.
+Overall… See the full description on the dataset page: https://huggingface.co/datasets/linzialessandro/math-ocr-data. |
 | [tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark](https://huggingface.co/datasets/tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark) | 2026-12-04 | table-recognition, handwriting-recognition, text-recognition | candidate | 
 
 
