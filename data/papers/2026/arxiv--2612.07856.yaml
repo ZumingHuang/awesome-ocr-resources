@@ -1,0 +1,58 @@
+schema_version: 1
+id: paper:arxiv:2612.07856
+kind: paper
+name: 'Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis'
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-07'
+last_verified_at: '2026-12-07'
+summary: Demographic inference from handwriting is a challenging and relatively underexplored research
+  direction that extends beyond conventional character recognition. Most existing handwriting datasets
+  are primarily designed for optical character recognition and provide limited demographic information,
+  restricting their utility for studying writer-specific attributes. To address this gap, we introduce
+  the Multi-Featured Handwritten Dataset (MFHD), a large-scale handwriting resource designed to support
+  both character recognition and demographic attribute inference. Its core subset, MFHD-D, contains 200,000
+  handwritten digit samples collected from 20,000 individuals and is balanced across gender and education
+  levels, enabling the novel task of inferring writer demographics from individual handwritten digits.
+  We further introduce MFHD-TR, the first large-scale publicly available Turkish handwriting dataset,
+  comprising 1,160,000 samples of lowercase and uppercase Turkish characters. Extensive experiments with
+  state-of-the-art convolutional neural networks and Vision Transformer architectures demonstrate the
+  effectiveness of MFHD for handwriting recognition, with MFHD-D achieving up to 98.97% recognition accuracy.
+  Beyond recognition performance, our findings demonstrate that even isolated handwritten digits contain
+  discriminative demographic cues, establishing MFHD as a benchmark for investigating handwriting-based
+  demographic attribute inference. By jointly supporting character recognition and demographic analysis
+  at scale, MFHD provides a foundation for future research in biometrics, forensics, education, and social
+  computing. The MFHD dataset is publicly available at https://github.com/mtutar/MFHD.
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.07856
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.07856
+  discovered_via: arxiv
+  discovered_at: '2026-12-07'
+  source_id: '2612.07856'
+  source_metadata:
+    arxiv_id: '2612.07856'
+    doi: null
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Mehmet Tutar
+- Serdar Ciftci
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.07856'

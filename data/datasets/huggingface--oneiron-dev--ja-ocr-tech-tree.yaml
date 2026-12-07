@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:oneiron-dev/ja-ocr-tech-tree
+kind: dataset
+name: oneiron-dev/ja-ocr-tech-tree
+released_at:
+  value: '2026-12-06'
+  precision: day
+added_at: '2026-12-07'
+last_verified_at: '2026-12-07'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tJapanese Document and Receipt OCR Tech Tree\n\t\n\nBuilt by Oneiron\
+  \ (oneiron-dev).\nThis dataset packages our reproducible, Apache-2.0 Japanese OCR benchmark tables,\
+  \ machine-readable results (benchmarks.json), and stdlib-only production router (ja_ocr_router.py),\
+  \ all measured on a single 24 GB RTX 4090 GPU using commercial-clean models and datasets.\nEvery measurement\
+  \ below comes verbatim from eval-backed runs JO-108c-qwen35-4b-ja-receipt-heldout and JO-110c-pillar3-2stage-heldout.\
+  \ We… See the full description on the dataset page: https://huggingface.co/datasets/oneiron-dev/ja-ocr-tech-tree."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/oneiron-dev/ja-ocr-tech-tree
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/oneiron-dev/ja-ocr-tech-tree
+  discovered_via: huggingface
+  discovered_at: '2026-12-07'
+  source_id: oneiron-dev/ja-ocr-tech-tree
+  source_metadata:
+    repository_id: oneiron-dev/ja-ocr-tech-tree
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: oneiron-dev
+repository_id: oneiron-dev/ja-ocr-tech-tree
+usage: []
+annotations: []
+access: unknown

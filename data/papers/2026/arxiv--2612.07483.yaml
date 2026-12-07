@@ -1,0 +1,58 @@
+schema_version: 1
+id: paper:arxiv:2612.07483
+kind: paper
+name: 'GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing'
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-07'
+last_verified_at: '2026-12-07'
+summary: 'Many document parsing models are trained on vast amounts of arXiv papers, yet they still tend
+  to drop content, scramble the reading order, and garble formulas and tables when parsing scientific
+  documents. We show that many of these errors are already present in the annotations that prior pipelines
+  derive from the LaTeX sources, and that models fine-tuned on these annotations reproduce them. We therefore
+  propose a more reliable way to obtain such training data, based on LaTeX''s recently introduced native
+  PDF tagging. Originally developed for accessibility and document reuse, PDF tagging records which content
+  on each page belongs to which paragraph, formula, or table in a structure tree. We introduce GroundTeX,
+  a fully automated pipeline that compiles LaTeX sources into tagged PDFs and extracts page-level annotations
+  from them: content blocks with bounding boxes in reading order, with formulas in LaTeX and tables in
+  HTML. Applying it to CC-licensed arXiv papers, we provide over 1.2 million annotated pages of training
+  data. On GroundTeX-Bench, a new benchmark of annotation faithfulness, GroundTeX produces about 7 to
+  26 times fewer errors than four prior pipelines, including DocGenome and NVIDIA''s NVpdftex. At every
+  tested scale, a vision-language model performs better on the scientific test pages of olmOCR-Bench and
+  OmniDocBench when fine-tuned on GroundTeX than on equally sized datasets from prior pipelines. Tuning
+  on just 50,000 GroundTeX pages already yields better results than training on 250,000 pages from any
+  other pipeline. The code, dataset, and benchmark are available at https://github.com/phorn1/groundtex.'
+tasks:
+- formula-recognition
+- document-parsing
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.07483
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.07483
+  discovered_via: arxiv
+  discovered_at: '2026-12-07'
+  source_id: '2612.07483'
+  source_metadata:
+    arxiv_id: '2612.07483'
+    doi: null
+    query: all:"document parsing"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Pius Horn
+- Janis Keuper
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.07483'

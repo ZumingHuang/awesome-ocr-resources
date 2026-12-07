@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:Structmint/scanned-pdf-and-receipt-ocr-benchmark
+kind: dataset
+name: Structmint/scanned-pdf-and-receipt-ocr-benchmark
+released_at:
+  value: '2026-12-07'
+  precision: day
+added_at: '2026-12-07'
+last_verified_at: '2026-12-07'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tScanned PDF, Hybrid Document & Receipt OCR Benchmark (Zero-PII)\n\t\n\
+  \nA reproducible, 100% synthetic, zero-PII OCR & Hybrid PDF Extraction evaluation dataset covering the\
+  \ exact edge cases that break naive OCR and text-only PDF extractors in production:\n\nSkewed 2-page\
+  \ scanned B2B invoices (±1.2°–1.4° tilt + scanner speckling + Gaussian blur + tightly kerned sans-serif\
+  \ headings)\nHybrid digital + scanned PDFs (Page 1 crisp digital text layer + Page 2 rasterized fee\
+  \ schedule)\n180°… See the full description on the dataset page: https://huggingface.co/datasets/Structmint/scanned-pdf-and-receipt-ocr-benchmark."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Structmint/scanned-pdf-and-receipt-ocr-benchmark
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Structmint/scanned-pdf-and-receipt-ocr-benchmark
+  discovered_via: huggingface
+  discovered_at: '2026-12-07'
+  source_id: Structmint/scanned-pdf-and-receipt-ocr-benchmark
+  source_metadata:
+    repository_id: Structmint/scanned-pdf-and-receipt-ocr-benchmark
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: Structmint
+repository_id: Structmint/scanned-pdf-and-receipt-ocr-benchmark
+usage: []
+annotations: []
+access: unknown

@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Sec365/sec365-snn-ocr
+kind: model
+name: Sec365/sec365-snn-ocr
+released_at:
+  value: '2026-12-06'
+  precision: day
+added_at: '2026-12-07'
+last_verified_at: '2026-12-07'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Sec365/sec365-snn-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Sec365/sec365-snn-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-07'
+  source_id: Sec365/sec365-snn-ocr
+  source_metadata:
+    repository_id: Sec365/sec365-snn-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: Sec365
+repository_id: Sec365/sec365-snn-ocr
+deployment: []

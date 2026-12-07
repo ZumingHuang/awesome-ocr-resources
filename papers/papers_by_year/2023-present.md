@@ -61,6 +61,10 @@ Sadab Shiper, Tawsif Tashwar Dipto, Mir Md Inzamam, Eshat Tanzeem
 Ruoran Xu, Yilun Zhao, Ziyu Chen, Xiaoqiang kang, Arman Cohan
 \[document-vqa\]
 
+**Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis**
+Mehmet Tutar, Serdar Ciftci
+\[handwriting-recognition\]\[text-recognition\]
+
 **Building and Auditing Chemical Datasets with LLMs: A General LLM-as-a-Judge Framework Applied to Homogeneous Catalytic PET Depolymerisation**
 Muhammad bin Javaid, Karim K. Ben Hicham, Enkhnyam Battulga, Alexander Mitsos, Martin Grohe
 \[document-parsing\]
@@ -252,6 +256,10 @@ Robin Hollifeldt, Tianru Zhang, Jessica Ström, Ekta Vats
 **Granite Embedding Vision R2**
 Parul Awasthy, Yahan Yang, Aashka Trivedi, Ken Barker, Yushu Yang, Martin Franz, Yulong Li, Bhavani Iyer, Todd Ward, Radu Florian
 \[document-layout-analysis\]\[text-recognition\]
+
+**GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing**
+Pius Horn, Janis Keuper
+\[formula-recognition\]\[document-parsing\]\[text-recognition\]
 
 **Handwritten Text Recognition Lives in the High-Pixel Variance Subspace**
 Carlos Garrido-Munoz, Jorge Calvo-Zaragoza

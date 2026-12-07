@@ -4,6 +4,57 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [Structmint/scanned-pdf-and-receipt-ocr-benchmark](https://huggingface.co/datasets/Structmint/scanned-pdf-and-receipt-ocr-benchmark) | 2026-12-07 | text-recognition | candidate | 
+	
+		
+	
+	
+		Scanned PDF, Hybrid Document & Receipt OCR Benchmark (Zero-PII)
+	
+
+A reproducible, 100% synthetic, zero-PII OCR & Hybrid PDF Extraction evaluation dataset covering the exact edge cases that break naive OCR and text-only PDF extractors in production:
+
+Skewed 2-page scanned B2B invoices (±1.2°–1.4° tilt + scanner speckling + Gaussian blur + tightly kerned sans-serif headings)
+Hybrid digital + scanned PDFs (Page 1 crisp digital text layer + Page 2 rasterized fee schedule)
+180°… See the full description on the dataset page: https://huggingface.co/datasets/Structmint/scanned-pdf-and-receipt-ocr-benchmark. |
+| [oneiron-dev/ja-ocr-tech-tree](https://huggingface.co/datasets/oneiron-dev/ja-ocr-tech-tree) | 2026-12-06 | text-recognition | candidate | 
+	
+		
+	
+	
+		Japanese Document and Receipt OCR Tech Tree
+	
+
+Built by Oneiron (oneiron-dev).
+This dataset packages our reproducible, Apache-2.0 Japanese OCR benchmark tables, machine-readable results (benchmarks.json), and stdlib-only production router (ja_ocr_router.py), all measured on a single 24 GB RTX 4090 GPU using commercial-clean models and datasets.
+Every measurement below comes verbatim from eval-backed runs JO-108c-qwen35-4b-ja-receipt-heldout and JO-110c-pillar3-2stage-heldout. We… See the full description on the dataset page: https://huggingface.co/datasets/oneiron-dev/ja-ocr-tech-tree. |
+| [foliokestrel/finland-historical-press-ocr-lines](https://huggingface.co/datasets/foliokestrel/finland-historical-press-ocr-lines) | 2026-12-06 | text-recognition | candidate | 
+	
+		
+	
+	
+		Finnish and Swedish historical press OCR lines
+	
+
+Inspect 4,609 lines of printed text from 27 Finnish and Swedish publications held by the National Library of Finland. Each row pairs a line image with its NewsEye source transcription and a reading from the bilingual OCR model. Use the images to review transcription differences, evaluate a line recognizer or trace a reading to the original digitized issue. Open the OCR model · Search the same pages by phrase
+In this line from… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/finland-historical-press-ocr-lines. |
+| [linzialessandro/math-ocr-data](https://huggingface.co/datasets/linzialessandro/math-ocr-data) | 2026-12-05 | formula-recognition, handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		math-ocr-data
+	
+
+Images of mathematical formulas paired with LaTeX, prepared for fine-tuning a
+small vision-language model to transcribe handwritten and printed math. This
+is the training and evaluation set of
+linzialessandro/ml-learning.
+The files are exactly what that repo's scripts/prepare_data.py produces.
+The dataset viewer below is a 6-example preview (the same samples as the
+GitHub README hero image). The full 105,078 examples are in the .tar
+files at the repo root.
+Overall… See the full description on the dataset page: https://huggingface.co/datasets/linzialessandro/math-ocr-data. |
 | [tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark](https://huggingface.co/datasets/tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark) | 2026-12-04 | table-recognition, handwriting-recognition, text-recognition | candidate | 
 
 

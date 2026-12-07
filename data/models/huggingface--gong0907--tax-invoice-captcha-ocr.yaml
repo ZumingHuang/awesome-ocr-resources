@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:gong0907/tax-invoice-captcha-ocr
+kind: model
+name: gong0907/tax-invoice-captcha-ocr
+released_at:
+  value: '2026-12-06'
+  precision: day
+added_at: '2026-12-07'
+last_verified_at: '2026-12-07'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/gong0907/tax-invoice-captcha-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/gong0907/tax-invoice-captcha-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-07'
+  source_id: gong0907/tax-invoice-captcha-ocr
+  source_metadata:
+    repository_id: gong0907/tax-invoice-captcha-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: gong0907
+repository_id: gong0907/tax-invoice-captcha-ocr
+deployment: []
