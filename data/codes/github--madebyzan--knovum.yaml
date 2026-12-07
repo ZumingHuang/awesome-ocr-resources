@@ -1,0 +1,51 @@
+schema_version: 1
+id: code:github:madebyzan/knovum
+kind: code
+name: madebyzan/knovum
+released_at:
+  value: '2026-12-02'
+  precision: day
+added_at: '2026-12-06'
+last_verified_at: '2026-12-06'
+summary: Local-first desktop knowledge workspace that transcribes recordings with speaker diarization,
+  reads text out of PDFs and screenshots, and answers questions with citations back to the source notes.
+tasks:
+- text-recognition
+modalities:
+- document
+languages:
+- en
+- zh
+- ar
+- ru
+- fr
+- es
+- de
+- ja
+- ko
+links:
+  canonical: https://github.com/madebyzan/knovum
+license:
+  name: MIT
+relations: []
+provenance:
+  canonical_source: https://github.com/madebyzan/knovum
+  discovered_via: github
+  discovered_at: '2026-12-06'
+  source_id: R_kgDOUTTcQw
+  source_metadata:
+    repository: madebyzan/knovum
+    stars: 101
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+repository: madebyzan/knovum
+landmark: false
+programming_languages:
+- Rust
+- Vue
+maintenance_status: active
