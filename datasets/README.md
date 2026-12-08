@@ -4,6 +4,7 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [Structmint/scanned-pdf-and-receipt-ocr-benchmark](https://huggingface.co/datasets/Structmint/scanned-pdf-and-receipt-ocr-benchmark) | 2026-12-07 | text-recognition | candidate | Synthetic zero-PII OCR & hybrid PDF extraction benchmark covering skewed invoices, mixed digital+scanned schedules, 180-degree rotated scans, EXIF-rotated receipts, and noisy PNG manifests with ground-truth text and latency/accuracy baselines. |
 | [tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark](https://huggingface.co/datasets/tervel-ai/doc-12-uk-document-ocr-and-layout-benchmark) | 2026-12-04 | table-recognition, handwriting-recognition, text-recognition | candidate | 
 
 
