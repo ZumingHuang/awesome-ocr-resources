@@ -1,0 +1,44 @@
+schema_version: 1
+id: dataset:huggingface:mad-dog/ocr-sample-dataset
+kind: dataset
+name: mad-dog/ocr-sample-dataset
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-08'
+last_verified_at: '2026-12-08'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tSample Dataset\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDescription\n\t\n\nA sample\
+  \ dataset created to explore dataset hosting on Hugging Face.\n\n\t\n\t\t\n\t\n\t\n\t\tFormat\n\t\n\n\
+  CSV\n\n\t\n\t\t\n\t\n\t\n\t\tIntended Use\n\t\n\nLearning and experimentation with dataset loading and\
+  \ processing.\n\n\t\n\t\t\n\t\n\t\n\t\tData Source\n\t\n\nLocally generated sample data.\n\n\t\n\t\t\
+  \n\t\n\t\n\t\tLimitations\n\t\n\nThis is a demonstration dataset, not a benchmark dataset.\n"
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/mad-dog/ocr-sample-dataset
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/mad-dog/ocr-sample-dataset
+  discovered_via: huggingface
+  discovered_at: '2026-12-08'
+  source_id: mad-dog/ocr-sample-dataset
+  source_metadata:
+    repository_id: mad-dog/ocr-sample-dataset
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: mad-dog
+repository_id: mad-dog/ocr-sample-dataset
+usage: []
+annotations: []
+access: unknown

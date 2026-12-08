@@ -1,0 +1,39 @@
+schema_version: 1
+id: model:huggingface:Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO
+kind: model
+name: Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO
+released_at:
+  value: '2026-12-07'
+  precision: day
+added_at: '2026-12-08'
+last_verified_at: '2026-12-08'
+summary: ''
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO
+  discovered_via: huggingface
+  discovered_at: '2026-12-08'
+  source_id: Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO
+  source_metadata:
+    repository_id: Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO
+    downloads: 13
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: Lucasgitguy-co
+repository_id: Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO
+deployment: []

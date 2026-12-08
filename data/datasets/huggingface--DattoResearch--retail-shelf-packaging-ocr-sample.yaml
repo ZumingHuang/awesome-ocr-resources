@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:DattoResearch/retail-shelf-packaging-ocr-sample
+kind: dataset
+name: DattoResearch/retail-shelf-packaging-ocr-sample
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-08'
+last_verified_at: '2026-12-08'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tRetail Shelf & Packaging Imagery (OCR-ready, CC0/CC-BY) — Sample (100\
+  \ rows of 400)\n\t\n\nCurated by Datto Data Warehouse · Commercial-safe (CC0 / Public Domain / CC-BY).\n\
+  \n\t\n\t\t\nField\nValue\n\n\n\t\t\nFull rows\n400\n\n\nAnnotated items\n0\n\n\nPack size\n38.2 MB\n\
+  \n\nCoord system\n0–1000 normalized (origin top-left)\n\n\nFull download\nhttps://datto-warehouse.pages.dev/checkout.html?slug=retail-shelf-packaging-ocr\n\
+  \n\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tSchema\n\t\n\n\n\t\n\t\t\nColumn\nType\nDescription\n\n\n\t\t\nsample_id\n\
+  string\nStable unique… See the full description on the dataset page: https://huggingface.co/datasets/DattoResearch/retail-shelf-packaging-ocr-sample."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/DattoResearch/retail-shelf-packaging-ocr-sample
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/DattoResearch/retail-shelf-packaging-ocr-sample
+  discovered_via: huggingface
+  discovered_at: '2026-12-08'
+  source_id: DattoResearch/retail-shelf-packaging-ocr-sample
+  source_metadata:
+    repository_id: DattoResearch/retail-shelf-packaging-ocr-sample
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: DattoResearch
+repository_id: DattoResearch/retail-shelf-packaging-ocr-sample
+usage: []
+annotations: []
+access: unknown

@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:cheduykhang12/ocr-cccd
+kind: model
+name: cheduykhang12/ocr-cccd
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-08'
+last_verified_at: '2026-12-08'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/cheduykhang12/ocr-cccd
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/cheduykhang12/ocr-cccd
+  discovered_via: huggingface
+  discovered_at: '2026-12-08'
+  source_id: cheduykhang12/ocr-cccd
+  source_metadata:
+    repository_id: cheduykhang12/ocr-cccd
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: cheduykhang12
+repository_id: cheduykhang12/ocr-cccd
+deployment: []

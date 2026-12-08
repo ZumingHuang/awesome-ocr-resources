@@ -1,0 +1,47 @@
+schema_version: 1
+id: dataset:huggingface:linzialessandro/math-ocr-data
+kind: dataset
+name: linzialessandro/math-ocr-data
+released_at:
+  value: '2026-12-05'
+  precision: day
+added_at: '2026-12-08'
+last_verified_at: '2026-12-08'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tmath-ocr-data\n\t\n\nImages of mathematical formulas paired with LaTeX,\
+  \ prepared for fine-tuning a\nsmall vision-language model to transcribe handwritten and printed math.\
+  \ This\nis the training and evaluation set of\nlinzialessandro/ml-learning.\nThe files are exactly what\
+  \ that repo's scripts/prepare_data.py produces.\nThe dataset viewer below is a 6-example preview (the\
+  \ same samples as the\nGitHub README hero image). The full 105,078 examples are in the .tar\nfiles at\
+  \ the repo root.\nOverall… See the full description on the dataset page: https://huggingface.co/datasets/linzialessandro/math-ocr-data."
+tasks:
+- formula-recognition
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/linzialessandro/math-ocr-data
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/linzialessandro/math-ocr-data
+  discovered_via: huggingface
+  discovered_at: '2026-12-08'
+  source_id: linzialessandro/math-ocr-data
+  source_metadata:
+    repository_id: linzialessandro/math-ocr-data
+    downloads: 76
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: linzialessandro
+repository_id: linzialessandro/math-ocr-data
+usage: []
+annotations: []
+access: unknown
