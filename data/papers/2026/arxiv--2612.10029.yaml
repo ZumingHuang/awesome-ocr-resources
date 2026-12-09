@@ -1,0 +1,63 @@
+schema_version: 1
+id: paper:arxiv:2612.10029
+kind: paper
+name: What questions can your data answer? Evidence-Grounded Question-Answer Datasets from Process Records
+released_at:
+  value: '2026-12-06'
+  precision: day
+added_at: '2026-12-08'
+last_verified_at: '2026-12-08'
+summary: Researchers evaluating temporal reasoning in language models build benchmarks from simulations,
+  system logs, and reports - process records, yet often lack clarity on what insights can be derived from
+  such data. Specifically, there is lack of clarity on the types of questions that the underlying records
+  can verify or contain enough context to answer. We introduce TraceForge, a python library and web application
+  for building and auditing verifiable question-answer sets anchored around events in process record data.
+  TraceForge drafts a compact plan for reading a variety of data files. Deterministic code executes the
+  relevant event data extraction while recording exact evidence sources. Rule-based checks then evaluate
+  which of five question types each record supports - Direct, Predictive, Counterfactual, Explanatory,
+  and Clarification. TraceForge routes all the steps through human review stages before finally crafting
+  the question and answer sets. We demonstrate TraceForge on process records from four domains - Cyber
+  threat intelligence reports, Unitree H2 humanoid robot event logs, MuJoCo simulation trajectories, and
+  healthcare records from simulated type 1 diabetes patients. We provide comprehensive domain expert acceptance
+  analysis across acceptance, rejection, evidence validity, and reasons for acceptance or rejection across
+  different model families and experimental settings. We release the code, documentation, question answer
+  sets, and human review results.
+tasks:
+- other
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.10029
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.10029
+  discovered_via: arxiv
+  discovered_at: '2026-12-08'
+  source_id: '2612.10029'
+  source_metadata:
+    arxiv_id: '2612.10029'
+    doi: null
+    query: all:"document question answering"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Ashraf Abdul-Muumin
+- Himanshu Tripathi
+- Aniruddha Chattopadhyay
+- Md Erfan
+- Ahmed Ryan
+- Yuxin Zi
+- Baaba-Yakuub Abdul-Muumin
+- Noorbakhsh Amiri Golilarz
+- Md Rayhanur Rahman
+- Kaushik Roy
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.10029'

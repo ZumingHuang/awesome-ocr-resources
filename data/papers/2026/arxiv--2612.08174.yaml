@@ -1,0 +1,62 @@
+schema_version: 1
+id: paper:arxiv:2612.08174
+kind: paper
+name: 'CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large
+  Language Models'
+released_at:
+  value: '2026-12-04'
+  precision: day
+added_at: '2026-12-08'
+last_verified_at: '2026-12-08'
+summary: 'This paper studies visual document understanding (VDU), where a multimodal large language model
+  (MLLM) performs reading comprehension directly on scanned documents without preceding OCR-based parsing.
+  We disclose a conflict in prevalent visual encoders: \textbf{non-native-resolution encoding} compacts
+  the visual context by sacrificing image definition, whereas \textbf{native-resolution encoding} preserves
+  fine details but suffers context overhead. We untie this knot with CoFE, an MLLM augmentation and fine-tuning
+  framework built upon Coarse-plus-Fine differential-resolution Encoding. Inspired by human scanning a
+  thumbnail, thereby locating informative regions, CoFE 1) branches the visual stream with resolution-conditioned
+  LoRA and encodes a page at native and thumbnail resolutions, 2) reduces native-resolution features through
+  cascaded learnable-query resampling and thumbnail-gated masking, and 3) concatenates the reduced features
+  with thumbnail features and re-encodes their positions in a reconstructed 2D coordinate space. By tuning
+  only lightweight modules, CoFE compensates for details omitted by the thumbnail with a few abstract
+  tokens while preserving compact input. We align the augmented visual encoder through OCR supervision
+  scheduled by information volume and then fine-tune the LLM through resolution-differential on-policy
+  self-distillation (RD-OPSD). The compact representation further unlocks reinforcement learning with
+  verifiable rewards for VDU-oriented optimization. Consequently, CoFE compresses the context of Qwen3-VL
+  by approximately $5\times$ and yields a 13\% gain over mPLUG-DocOwl2. At 8B scale, it improves the previous
+  best scores by 0.7\% to 5.5\% across six VDU benchmarks and exceeds vanilla Qwen3-VL by 6.16 and 9.99
+  points on two long-text benchmarks, without context overflow.'
+tasks:
+- document-parsing
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.08174
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.08174
+  discovered_via: arxiv
+  discovered_at: '2026-12-08'
+  source_id: '2612.08174'
+  source_metadata:
+    arxiv_id: '2612.08174'
+    doi: null
+    query: all:"visual document understanding"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Jiaxin Duan
+- Shuai Zhao
+- Dian Jiao
+- Jiabing Leng
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.08174'

@@ -4,6 +4,34 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [Syanpse/arabic_PP-OCRv5_mobile_rec_v1.0](https://huggingface.co/Syanpse/arabic_PP-OCRv5_mobile_rec_v1.0) | 2026-12-08 | text-recognition | candidate | — |
+| [Syanpse/arabic_PP-OCRv5_mobile_rec](https://huggingface.co/Syanpse/arabic_PP-OCRv5_mobile_rec) | 2026-12-08 | text-recognition | candidate | — |
+| [sangwan001/findly-ocr-ppocrv5-latin](https://huggingface.co/sangwan001/findly-ocr-ppocrv5-latin) | 2026-12-08 | text-recognition | candidate | — |
+| [mradermacher/Ultimate-OCR-v3-GGUF](https://huggingface.co/mradermacher/Ultimate-OCR-v3-GGUF) | 2026-12-08 | text-recognition | candidate | — |
+| [mradermacher/Ultimate-OCR-4-GGUF](https://huggingface.co/mradermacher/Ultimate-OCR-4-GGUF) | 2026-12-08 | handwriting-recognition, text-recognition | candidate | — |
+| [mradermacher/Ultimate-OCR-4-Autocorrect-GGUF](https://huggingface.co/mradermacher/Ultimate-OCR-4-Autocorrect-GGUF) | 2026-12-08 | handwriting-recognition, text-recognition | candidate | — |
+| [mradermacher/himalaya-ocr-0.96b-GGUF](https://huggingface.co/mradermacher/himalaya-ocr-0.96b-GGUF) | 2026-12-08 | text-recognition | candidate | — |
+| [cheduykhang12/ocr-cccd](https://huggingface.co/cheduykhang12/ocr-cccd) | 2026-12-08 | text-recognition | candidate | — |
+| [Wagnerthomas/study-ocr-freeform](https://huggingface.co/Wagnerthomas/study-ocr-freeform) | 2026-12-07 | text-recognition | candidate | — |
+| [Uzhi-AI/Uzhi-OCR-Prism-3.2](https://huggingface.co/Uzhi-AI/Uzhi-OCR-Prism-3.2) | 2026-12-07 | formula-recognition, text-recognition | candidate | — |
+| [ntdat8324/ViSceT5-9aafc6b-viocrvqa-base-ocr3-bs16x1-lr1e-4](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-viocrvqa-base-ocr3-bs16x1-lr1e-4) | 2026-12-07 | text-recognition | candidate | — |
+| [ntdat8324/ViSceT5-9aafc6b-viocrvqa-base-ocr2-bs16x1-lr1e-4](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-viocrvqa-base-ocr2-bs16x1-lr1e-4) | 2026-12-07 | text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-4-OpenVINO](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-OpenVINO) | 2026-12-07 | handwriting-recognition, text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-4-MLX](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-MLX) | 2026-12-07 | handwriting-recognition, text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-4-GGUF](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-GGUF) | 2026-12-07 | handwriting-recognition, text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-OpenVINO) | 2026-12-07 | handwriting-recognition, text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-MLX](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-MLX) | 2026-12-07 | handwriting-recognition, text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-GGUF](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-Autocorrect-GGUF) | 2026-12-07 | handwriting-recognition, text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-4-Autocorrect](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4-Autocorrect) | 2026-12-07 | handwriting-recognition, text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-4](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-4) | 2026-12-07 | handwriting-recognition, text-recognition | candidate | — |
+| [himalaya-ai/himalaya-ocr-0.96b](https://huggingface.co/himalaya-ai/himalaya-ocr-0.96b) | 2026-12-07 | text-recognition | candidate | — |
+| [dlwj/inkmorph-ocr-qwen25vl-3b-lora](https://huggingface.co/dlwj/inkmorph-ocr-qwen25vl-3b-lora) | 2026-12-07 | text-recognition | candidate | — |
+| [billingsmoore/tibetan-ocr-khyentsewangpo](https://huggingface.co/billingsmoore/tibetan-ocr-khyentsewangpo) | 2026-12-07 | text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-v3-OpenVINO](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-v3-OpenVINO) | 2026-12-06 | text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-v3-MLX](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-v3-MLX) | 2026-12-06 | text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-v3-GGUF](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-v3-GGUF) | 2026-12-06 | text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-v3](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-v3) | 2026-12-06 | text-recognition | candidate | — |
+| [hellosindh/Sindhi-OCR](https://huggingface.co/hellosindh/Sindhi-OCR) | 2026-12-06 | text-recognition | candidate | — |
 | [SoftMaxRD/Kurdish-OCR-Tiny](https://huggingface.co/SoftMaxRD/Kurdish-OCR-Tiny) | 2026-12-05 | text-recognition | candidate | — |
 | [SoftMaxRD/Kurdish-OCR](https://huggingface.co/SoftMaxRD/Kurdish-OCR) | 2026-12-05 | text-recognition | candidate | — |
 | [ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr5-bs8x2-lr1e-4](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr5-bs8x2-lr1e-4) | 2026-12-05 | text-recognition | candidate | — |
@@ -22,6 +50,7 @@
 | [Celarvel/BetterRecall-OCR-1.0-Lite](https://huggingface.co/Celarvel/BetterRecall-OCR-1.0-Lite) | 2026-12-04 | text-recognition | candidate | — |
 | [Celarvel/BetterRecall-OCR-1.0](https://huggingface.co/Celarvel/BetterRecall-OCR-1.0) | 2026-12-04 | text-recognition | candidate | — |
 | [buddhist-nlp/mitra-sanskrit-ocr-gguf](https://huggingface.co/buddhist-nlp/mitra-sanskrit-ocr-gguf) | 2026-12-04 | text-recognition | candidate | — |
+| [OpenFormosa/sikadeer-ocr](https://huggingface.co/OpenFormosa/sikadeer-ocr) | 2026-12-03 | handwriting-recognition, text-recognition | candidate | — |
 | [ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr5e-5](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr5e-5) | 2026-12-03 | text-recognition | candidate | — |
 | [ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr1e-4](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-openvivqa-base-ocr3-bs8x2-lr1e-4) | 2026-12-03 | text-recognition | candidate | — |
 | [nomeda-lab/nomeda-ocr-3](https://huggingface.co/nomeda-lab/nomeda-ocr-3) | 2026-12-03 | handwriting-recognition, text-recognition | candidate | — |

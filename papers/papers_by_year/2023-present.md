@@ -61,6 +61,10 @@ Sadab Shiper, Tawsif Tashwar Dipto, Mir Md Inzamam, Eshat Tanzeem
 Ruoran Xu, Yilun Zhao, Ziyu Chen, Xiaoqiang kang, Arman Cohan
 \[document-vqa\]
 
+**Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis**
+Mehmet Tutar, Serdar Ciftci
+\[handwriting-recognition\]\[text-recognition\]
+
 **Building and Auditing Chemical Datasets with LLMs: A General LLM-as-a-Judge Framework Applied to Homogeneous Catalytic PET Depolymerisation**
 Muhammad bin Javaid, Karim K. Ben Hicham, Enkhnyam Battulga, Alexander Mitsos, Martin Grohe
 \[document-parsing\]
@@ -76,6 +80,10 @@ Genpei Zhang
 **Code as Representation: A Compilable Parsing Paradigm for Academic Documents**
 Rihui Jin, Jun Wang, chengyuan zhu, Liang Mingyu, Yue Gao, Li Yunxuan, Kuicai Dong, Guilin Qi, Lin Ren, Yongrui Chen, Xinbang Dai, Jiaqi Li, Tongtong Wu, Gholamreza Haffari
 \[formula-recognition\]\[document-parsing\]
+
+**CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models**
+Jiaxin Duan, Shuai Zhao, Dian Jiao, Jiabing Leng
+\[document-parsing\]\[text-recognition\]
 
 **Color Independent Word Segmentation From Transcribed Bangla Passages**
 Faias Satter, Noor Masrur, Sk. Md. Masudul Ahsan
@@ -252,6 +260,10 @@ Robin Hollifeldt, Tianru Zhang, Jessica Ström, Ekta Vats
 **Granite Embedding Vision R2**
 Parul Awasthy, Yahan Yang, Aashka Trivedi, Ken Barker, Yushu Yang, Martin Franz, Yulong Li, Bhavani Iyer, Todd Ward, Radu Florian
 \[document-layout-analysis\]\[text-recognition\]
+
+**GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing**
+Pius Horn, Janis Keuper
+\[formula-recognition\]\[document-parsing\]\[text-recognition\]
 
 **Handwritten Text Recognition Lives in the High-Pixel Variance Subspace**
 Carlos Garrido-Munoz, Jorge Calvo-Zaragoza
@@ -560,6 +572,10 @@ Achyuth P, Kahaan Shah, Chetan Arora
 **What Not to Erase: Saliency-Constrained Augmentation for Low-Resource Handwritten Character Recognition**
 Paraskevi Platanou, John Pavlopoulos
 \[handwriting-recognition\]\[text-recognition\]
+
+**What questions can your data answer? Evidence-Grounded Question-Answer Datasets from Process Records**
+Ashraf Abdul-Muumin, Himanshu Tripathi, Aniruddha Chattopadhyay, Md Erfan, Ahmed Ryan, Yuxin Zi, Baaba-Yakuub Abdul-Muumin, Noorbakhsh Amiri Golilarz, Md Rayhanur Rahman, Kaushik Roy
+\[other\]
 
 **When Low CER is Not Enough: An Analysis of Hallucinations in Vision-Language OCR Systems on Historical Uruguayan Documents**
 Marina Gardella, Camilo Mari{ñ}o, Diego Belzarena, Ignacio Ram{í}rez, Gregory Randall, Jean-Michel Morel

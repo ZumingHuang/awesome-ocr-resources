@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Wagnerthomas/study-ocr-freeform
+kind: model
+name: Wagnerthomas/study-ocr-freeform
+released_at:
+  value: '2026-12-07'
+  precision: day
+added_at: '2026-12-08'
+last_verified_at: '2026-12-08'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Wagnerthomas/study-ocr-freeform
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Wagnerthomas/study-ocr-freeform
+  discovered_via: huggingface
+  discovered_at: '2026-12-08'
+  source_id: Wagnerthomas/study-ocr-freeform
+  source_metadata:
+    repository_id: Wagnerthomas/study-ocr-freeform
+    downloads: 14
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: Wagnerthomas
+repository_id: Wagnerthomas/study-ocr-freeform
+deployment: []

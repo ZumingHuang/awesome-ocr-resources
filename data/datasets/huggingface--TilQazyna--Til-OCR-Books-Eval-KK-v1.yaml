@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:TilQazyna/Til-OCR-Books-Eval-KK-v1
+kind: dataset
+name: TilQazyna/Til-OCR-Books-Eval-KK-v1
+released_at:
+  value: '2026-12-07'
+  precision: day
+added_at: '2026-12-08'
+last_verified_at: '2026-12-08'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tTil-OCR-Books-Eval-KK-v1\n\t\n\nSmall benchmark for OCR of Kazakh book\
+  \ pages by multimodal LLMs.\n\n2 books, 10 pages each (book_1106063, book_1106087).\n0-raw/ source page\
+  \ images, 1-eval/ evaluation page images, 3-gold/ gold transcriptions.\n2-model_res/ outputs of gemma-4-26b-a4b-it,\
+  \ gemma-4-31b-it and qwen3-vl-8b-instruct.\nevaluation_report.md CER/WER per page and model.\nscripts/\
+  \ OCR and scoring scripts (API key is read from OPENROUTER_API_KEY).\n\nPage images are excerpts of\
+  \ third-party… See the full description on the dataset page: https://huggingface.co/datasets/TilQazyna/Til-OCR-Books-Eval-KK-v1."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/TilQazyna/Til-OCR-Books-Eval-KK-v1
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/TilQazyna/Til-OCR-Books-Eval-KK-v1
+  discovered_via: huggingface
+  discovered_at: '2026-12-08'
+  source_id: TilQazyna/Til-OCR-Books-Eval-KK-v1
+  source_metadata:
+    repository_id: TilQazyna/Til-OCR-Books-Eval-KK-v1
+    downloads: 19
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: TilQazyna
+repository_id: TilQazyna/Til-OCR-Books-Eval-KK-v1
+usage: []
+annotations: []
+access: unknown

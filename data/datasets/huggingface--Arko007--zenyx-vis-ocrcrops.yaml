@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:Arko007/zenyx-vis-ocrcrops
+kind: dataset
+name: Arko007/zenyx-vis-ocrcrops
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-08'
+last_verified_at: '2026-12-08'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tzenyx-vis-ocrcrops\n\t\n\nRead the text in a cropped synthetic document\
+  \ block.\nSchema: image, instruction, response, source, id. One image, one instruction and one response\
+  \ per row; every instruction and response is at most 372 tokens of the DeepSeek-V4 tokenizer (rows that\
+  \ did not fit were dropped, not truncated). Images are at most 1280 px on the long side. Rows: 8,552\
+  \ (8,508 train, 44 validation = a hash-selected 0.5% of the same pool, not independent).\nBlock crops\
+  \ of… See the full description on the dataset page: https://huggingface.co/datasets/Arko007/zenyx-vis-ocrcrops."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Arko007/zenyx-vis-ocrcrops
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Arko007/zenyx-vis-ocrcrops
+  discovered_via: huggingface
+  discovered_at: '2026-12-08'
+  source_id: Arko007/zenyx-vis-ocrcrops
+  source_metadata:
+    repository_id: Arko007/zenyx-vis-ocrcrops
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: Arko007
+repository_id: Arko007/zenyx-vis-ocrcrops
+usage: []
+annotations: []
+access: unknown

@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:kkaurreyansh/project-document-ocr
+kind: dataset
+name: kkaurreyansh/project-document-ocr
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-08'
+last_verified_at: '2026-12-08'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tDocument OCR Text Tabular Data Notes\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\t\
+  Dataset summary\n\t\n\nA documented Document OCR data-preparation workflow for Text Tabular records.\
+  \ The bundled rows demonstrate the schema and validation path rather than pretending to be a full training\
+  \ corpus.\n\n\t\n\t\t\n\t\n\t\n\t\tIncluded material\n\t\n\n\nload_data.py — loading, cleaning, and\
+  \ split preparation code.\ndataset_infos.json — schema and split metadata.\nmetadata_sample.jsonl —\
+  \ small, human-readable records for checking the schema.… See the full description on the dataset page:\
+  \ https://huggingface.co/datasets/kkaurreyansh/project-document-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/kkaurreyansh/project-document-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/kkaurreyansh/project-document-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-08'
+  source_id: kkaurreyansh/project-document-ocr
+  source_metadata:
+    repository_id: kkaurreyansh/project-document-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: kkaurreyansh
+repository_id: kkaurreyansh/project-document-ocr
+usage: []
+annotations: []
+access: unknown
