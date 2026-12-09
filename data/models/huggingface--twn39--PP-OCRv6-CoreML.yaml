@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:twn39/PP-OCRv6-CoreML
+kind: model
+name: twn39/PP-OCRv6-CoreML
+released_at:
+  value: '2026-12-09'
+  precision: day
+added_at: '2026-12-09'
+last_verified_at: '2026-12-09'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/twn39/PP-OCRv6-CoreML
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/twn39/PP-OCRv6-CoreML
+  discovered_via: huggingface
+  discovered_at: '2026-12-09'
+  source_id: twn39/PP-OCRv6-CoreML
+  source_metadata:
+    repository_id: twn39/PP-OCRv6-CoreML
+    downloads: 3
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: twn39
+repository_id: twn39/PP-OCRv6-CoreML
+deployment: []

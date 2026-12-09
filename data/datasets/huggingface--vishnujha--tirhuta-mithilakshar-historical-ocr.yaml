@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:vishnujha/tirhuta-mithilakshar-historical-ocr
+kind: dataset
+name: vishnujha/tirhuta-mithilakshar-historical-ocr
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-09'
+last_verified_at: '2026-12-09'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tTirhuta (Mithilakshar) Synthetic Archival OCR Dataset & Locked Historical\
+  \ Benchmark\n\t\n\nOpen-source archival training dataset and locked real-manuscript evaluation benchmark\
+  \ for word- and line-level Optical Character Recognition of historical Tirhuta (Mithilakshar) manuscripts—the\
+  \ traditional script of the Maithili language.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Configurations\n\t\n\
+  \n\nhistorical_benchmark (Locked Real Manuscript Evaluation, N = 98 crops across 6 plates):\nadapt (N\
+  \ = 24): Few-shot… See the full description on the dataset page: https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-09'
+  source_id: vishnujha/tirhuta-mithilakshar-historical-ocr
+  source_metadata:
+    repository_id: vishnujha/tirhuta-mithilakshar-historical-ocr
+    downloads: 46
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: vishnujha
+repository_id: vishnujha/tirhuta-mithilakshar-historical-ocr
+usage: []
+annotations: []
+access: unknown

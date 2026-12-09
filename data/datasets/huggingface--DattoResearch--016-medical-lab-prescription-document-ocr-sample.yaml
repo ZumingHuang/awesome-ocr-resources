@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:DattoResearch/016-medical-lab-prescription-document-ocr-sample
+kind: dataset
+name: DattoResearch/016-medical-lab-prescription-document-ocr-sample
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-09'
+last_verified_at: '2026-12-09'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tMedical Lab & Prescription Document OCR (Synthetic, Non-PII)\n\t\n\n\
+  Sample: 100 of 4,020 rows. Full pack: 4,020 rows · 89.0 MB · catalog: medical-lab-prescription-document-ocr\n\
+  \n\t\n\t\t\n\n\n\n\n\t\t\nRows\n4,020\n\n\nAnnotations\n67,850\n\n\nPack size\n89.0 MB\n\n\nTask\ndocument_parsing\n\
+  \n\nCoordinates\n0–1000 normalized (origin top-left)\n\n\nLicense\nMIT (synthetic templates)\n\n\nColumn\
+  \ count\n17\n\n\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tSplits (deterministic, group-safe)\n\t\n\n\n\t\n\t\t\n\
+  split\nrows\nshare\n\n\n\t\t\ntest\n402\n10.0%\n\n\ntrain\n3,216\n80.0%… See the full description on\
+  \ the dataset page: https://huggingface.co/datasets/DattoResearch/016-medical-lab-prescription-document-ocr-sample."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/DattoResearch/016-medical-lab-prescription-document-ocr-sample
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/DattoResearch/016-medical-lab-prescription-document-ocr-sample
+  discovered_via: huggingface
+  discovered_at: '2026-12-09'
+  source_id: DattoResearch/016-medical-lab-prescription-document-ocr-sample
+  source_metadata:
+    repository_id: DattoResearch/016-medical-lab-prescription-document-ocr-sample
+    downloads: 33
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: DattoResearch
+repository_id: DattoResearch/016-medical-lab-prescription-document-ocr-sample
+usage: []
+annotations: []
+access: unknown

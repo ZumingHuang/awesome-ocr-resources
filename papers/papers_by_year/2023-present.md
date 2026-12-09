@@ -265,6 +265,10 @@ Parul Awasthy, Yahan Yang, Aashka Trivedi, Ken Barker, Yushu Yang, Martin Franz,
 Pius Horn, Janis Keuper
 \[formula-recognition\]\[document-parsing\]\[text-recognition\]
 
+**HalluciText: Mitigating Text Hallucinations in Diffusion-Based Image Restoration**
+Zhiming Hu, Angela Ye, Ran Zhang, Tristan Ty Aumentado-Armstrong, Samrudhdhi B. Rangrej, Faraz Ali, Dong Huo, Konstantinos Derpanis, Alex Levinshtein, Iqbal Mohomed
+\[text-spotting\]\[text-recognition\]
+
 **Handwritten Text Recognition Lives in the High-Pixel Variance Subspace**
 Carlos Garrido-Munoz, Jorge Calvo-Zaragoza
 \[handwriting-recognition\]\[text-recognition\]
@@ -303,6 +307,10 @@ Jimmy Mendez, Matteo Cargnelutti, David Lowry-Duda, Catherine Brobston, Salwa Is
 
 **Institutional Newspapers Pipeline: Deriving billions of high quality tokens from historical newspapers**
 Matteo Cargnelutti, Catherine Brobston, Eben English, Jake Sadow, Kacie Bailey, Greg Leppert, Amanda Watson, Jessica Chapel, Jonathan Zittrain
+\[text-recognition\]
+
+**IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models**
+Yirui Zhan, Ji Deng, Jun Gao
 \[text-recognition\]
 
 **Jina-OCR-v1: Efficient Document Parsing with Speculative Decoding and Dense Verifiable Rewards**
@@ -469,6 +477,10 @@ Akshata A Bhat, Sharath Naganna, Saiful Haq, Prashant Khatri, Krishna Chaitanya 
 Faxian Wan, Xiaocui Yang, Yifan Cao, Shi Feng, Daling Wang, Yifei Zhang
 \[text-recognition\]
 
+**Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats**
+Sai Yashwant, Siddhartha Jain, Shreyash Gupta, Aswin Samayapurathan, Shubham
+\[text-recognition\]
+
 **Select Sentences, Not Reasoning Chains: Efficient Evidence Completion via Selective Feedback Retrieval**
 Huang Hui, Zhu Haotian, Velcin Julien
 \[document-vqa\]
@@ -496,6 +508,10 @@ Xiubo Liang, Jinxing Han, Yuke Li, Haoqi Zhu, Yu Zhao, Hongzhi Wang
 **State-Conditioned Visual Evidence Retrieval for Fine-Grained Perception in Document Vision-Language Models**
 Mingxu Chai, Chenyu Liu, Ziyu Shen, Jiazheng Zhang, Kaidi Zhang, Ruoyu Chen, Jun Long, Jihua Kang, Tao Gui, Qi Zhang
 \[formula-recognition\]\[document-parsing\]
+
+**Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference and Policy Optimization for Complex Japanese Documents**
+Shi Chen, Hayato Aida, Makoto Morinaga, Kosuke Arima
+\[document-parsing\]\[handwriting-recognition\]\[text-recognition\]
 
 **SupGRPO: Enhancing GRPO with Matching-based Online SFT for Text Spotting**
 Xudong Xie, Yuzhe Li, Jing Shi, Zhifei Zhang, Curtis Wigington, Zhaowen Wang
