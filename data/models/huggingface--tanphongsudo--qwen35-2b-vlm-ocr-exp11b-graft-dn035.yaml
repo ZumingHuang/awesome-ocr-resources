@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:tanphongsudo/qwen35-2b-vlm-ocr-exp11b-graft-dn035
+kind: model
+name: tanphongsudo/qwen35-2b-vlm-ocr-exp11b-graft-dn035
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-10'
+last_verified_at: '2026-12-10'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/tanphongsudo/qwen35-2b-vlm-ocr-exp11b-graft-dn035
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/tanphongsudo/qwen35-2b-vlm-ocr-exp11b-graft-dn035
+  discovered_via: huggingface
+  discovered_at: '2026-12-10'
+  source_id: tanphongsudo/qwen35-2b-vlm-ocr-exp11b-graft-dn035
+  source_metadata:
+    repository_id: tanphongsudo/qwen35-2b-vlm-ocr-exp11b-graft-dn035
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: tanphongsudo
+repository_id: tanphongsudo/qwen35-2b-vlm-ocr-exp11b-graft-dn035
+deployment: []

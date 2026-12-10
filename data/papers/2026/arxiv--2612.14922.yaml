@@ -1,0 +1,61 @@
+schema_version: 1
+id: paper:arxiv:2612.14922
+kind: paper
+name: 'CzurDoc: A Two-Stage Multitask Pipeline for Document Rectification and Mode-Conditioned Enhancement'
+released_at:
+  value: '2026-12-09'
+  precision: day
+added_at: '2026-12-10'
+last_verified_at: '2026-12-10'
+summary: CzurDoc is a two-stage multitask, multimode system for document preprocessing, designed to assist
+  downstream optical character recognition (OCR) and provide page images for reading and retention. DocPriorNet
+  jointly predicts inverse UV coordinates, illumination, finger segmentation masks and image-level appearance
+  classes from 512x512 inputs. A common coordinate transform aligns these priors with RGB sampled from
+  the original image. CMUNet combines shared low-level processing, mode conditioning at all scales and
+  sparse mixture-of-experts modules to support different rendering objectives. Task-specific teachers
+  provide supervision; geometry and appearance teachers undergo pretraining and refinement with frozen
+  quality proxies fitted to human-reviewed ordinal labels before their outputs are distilled to students.
+  On Wild-OmniDocBench, using CzurDoc improves the overall scores of all tested OCR systems under the
+  reported evaluation protocols. In particular, PaddleOCR-VL-1.8 with CzurDoc achieves an overall score
+  of 91.81 under the OmniDocBench v1.5 evaluation protocol, ranking first among the publicly reported
+  methods compared under this protocol. Internal PSNR and SSIM measure fidelity to teacher references,
+  while selected RealDAE examples assess appearance qualitatively on unseen data. These complementary
+  evaluations distinguish recognition benefits from rendering quality. This report describes the architecture,
+  inference and training of the released Small model.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.14922
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.14922
+  discovered_via: arxiv
+  discovered_at: '2026-12-10'
+  source_id: '2612.14922'
+  source_metadata:
+    arxiv_id: '2612.14922'
+    doi: null
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Tianyu Huang
+- Haowei Li
+- Kaikai Pang
+- Nannan Teng
+- Zhiwei Wang
+- Chunyu Xi
+- Kang Zhou
+- Baozhu Zou
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.14922'
