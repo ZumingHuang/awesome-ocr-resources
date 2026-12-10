@@ -1,0 +1,63 @@
+schema_version: 1
+id: paper:arxiv:2612.12515
+kind: paper
+name: 'Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference and Policy
+  Optimization for Complex Japanese Documents'
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-09'
+last_verified_at: '2026-12-09'
+summary: 'We present Stockmark-OCR, a 0.8B-parameter end-to-end structured OCR model for complex Japanese
+  documents. Mixed vertical and horizontal writing, non-local reading orders induced by multi-column layouts
+  and two-page spreads, a very large mixed character set, and handwriting make Japanese documents a weak
+  spot of existing document parsing models. We address this with two methods. The first is failure-driven
+  render-as-annotation synthesis: a data engine describes pages as code and renders them, so that block
+  classes, bounding boxes, reading order, and text are all taken directly from the rendering process.
+  This natively covers vertical typesetting, tate-chu-yoko, warichu, furigana, two-page spreads, and synthetic
+  handwriting; what to synthesize is decided by the model''s failure patterns, and a difficulty grading
+  supports curriculum learning on about 600K synthetic pages. The second is verifiable preference and
+  policy optimization: using the text layer of born-digital PDFs as a verifiable reference, which removes
+  the need for human transcription of real pages, we first perform Verifiable Preference Optimization
+  with DPO on on-policy preference data, correcting the model''s greedy decoding path with its own good
+  samples, and then Verifiable Policy Optimization with DAPO, optimizing online a composite verifiable
+  reward that explicitly encodes typical failures of Japanese documents such as missed text, text swallowed
+  into figures, local repetition, and spread-order errors. Stockmark-OCR achieves an Overall score of
+  93.58 and a text edit distance of 0.0579 on OmniDocBench-JASyn, both the best among all compared models.
+  It obtains the lowest CER (0.0628) on the real vertical-document benchmark VJRODa, and a 1-CER of 0.8849
+  on JaWildText handwriting OCR, the highest among end-to-end document parsing models with up to 3B parameters.'
+tasks:
+- document-parsing
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.12515
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.12515
+  discovered_via: arxiv
+  discovered_at: '2026-12-09'
+  source_id: '2612.12515'
+  source_metadata:
+    arxiv_id: '2612.12515'
+    doi: null
+    query: all:"document parsing"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Shi Chen
+- Hayato Aida
+- Makoto Morinaga
+- Kosuke Arima
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.12515'

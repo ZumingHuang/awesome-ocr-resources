@@ -1,0 +1,67 @@
+schema_version: 1
+id: paper:arxiv:2612.12446
+kind: paper
+name: 'HalluciText: Mitigating Text Hallucinations in Diffusion-Based Image Restoration'
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-09'
+last_verified_at: '2026-12-09'
+summary: 'Diffusion-based image restoration models produce visually compelling results but systematically
+  hallucinate text, generating characters that appear sharp and legible yet are factually incorrect. As
+  text fidelity emerges as a key requirement for real-world image restoration, this failure mode poses
+  a fundamental barrier to wide deployments of diffusion-based models: a model that replaces degraded-but-faithful
+  text with sharp-but-wrong text misleads users and erodes trust. Recent text-aware models mitigate this
+  by feeding text extracted from intermediate outputs or low-resolution (LR) images into the prompt, but
+  they provide no mechanism to detect or correct the hallucinations that still commonly arise. In this
+  work, we present a systematic study on how to improve text restoration during denoising, demonstrating
+  that standard global conditioning alone is inadequate and that optical character recognition (OCR) confidence
+  scores reliably predict word-level correctness. Grounded in these findings, we propose HalluciText,
+  a training-free framework consisting of two complementary interventions: (i) Confidence-Weighted Classifier-Free
+  Guidance (CW-CFG), which concentrates guidance energy on text regions weighted by OCR confidence to
+  improve text recall; and (ii) VLM-Guided Test-Time Guidance (V-TTG), which leverages a vision-language
+  model (VLM) to identify hallucinated regions and corrects them towards a faithful reference, improving
+  text precision. Both operate solely on the noise prediction or latent representation, making them agnostic
+  to the diffusion backbone and text spotting model. We demonstrate the effectiveness of HalluciText on
+  state-of-the-art (SOTA) text-aware models, achieving up to 4.42 points of improvement in end-to-end
+  text recognition F1 on several datasets without degrading image quality.'
+tasks:
+- text-spotting
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.12446
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.12446
+  discovered_via: arxiv
+  discovered_at: '2026-12-09'
+  source_id: '2612.12446'
+  source_metadata:
+    arxiv_id: '2612.12446'
+    doi: null
+    query: all:"text spotting"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Zhiming Hu
+- Angela Ye
+- Ran Zhang
+- Tristan Ty Aumentado-Armstrong
+- Samrudhdhi B. Rangrej
+- Faraz Ali
+- Dong Huo
+- Konstantinos Derpanis
+- Alex Levinshtein
+- Iqbal Mohomed
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.12446'

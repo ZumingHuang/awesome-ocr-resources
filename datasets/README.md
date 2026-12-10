@@ -4,6 +4,37 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [vishnujha/tirhuta-mithilakshar-historical-ocr](https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		Tirhuta (Mithilakshar) Synthetic Archival OCR Dataset & Locked Historical Benchmark
+	
+
+Open-source archival training dataset and locked real-manuscript evaluation benchmark for word- and line-level Optical Character Recognition of historical Tirhuta (Mithilakshar) manuscripts—the traditional script of the Maithili language.
+
+	
+		
+	
+	
+		Dataset Configurations
+	
+
+
+historical_benchmark (Locked Real Manuscript Evaluation, N = 98 crops across 6 plates):
+adapt (N = 24): Few-shot… See the full description on the dataset page: https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr. |
+| [viai957/us-federal-fiscal-ocr](https://huggingface.co/datasets/viai957/us-federal-fiscal-ocr) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		US Treasury Bulletin Scans, 1939-1995
+	
+
+Page images of the US Treasury Bulletin (a monthly, later quarterly, statistical publication of the US Department of the Treasury), re-rendered from Internet Archive scans, with the Internet Archive's own OCR lines
+and a second, independent machine-OCR label set (PaddleOCR PP-OCRv6) with line polygons and confidences. Document-disjoint splits by year block, with an explicit exclusion of the OfficeQA benchmark documents.
+This repository is… See the full description on the dataset page: https://huggingface.co/datasets/viai957/us-federal-fiscal-ocr. |
 | [mad-dog/ocr-sample-dataset](https://huggingface.co/datasets/mad-dog/ocr-sample-dataset) | 2026-12-08 | text-recognition | candidate | 
 	
 		
@@ -87,6 +118,22 @@ A documented Document OCR data-preparation workflow for Text Tabular records. Th
 load_data.py — loading, cleaning, and split preparation code.
 dataset_infos.json — schema and split metadata.
 metadata_sample.jsonl — small, human-readable records for checking the schema.… See the full description on the dataset page: https://huggingface.co/datasets/kkaurreyansh/project-document-ocr. |
+| [khh0106/middle-eval-OCRBench](https://huggingface.co/datasets/khh0106/middle-eval-OCRBench) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		middle-eval-OCRBench
+	
+
+1000 records in default / test.
+Source: echo840/OCRBench
+at revision 92a54bd1384387c178d5a07140a2d85e0a3d12e1; source split contains 1000 records.
+The Parquet file embeds the original image bytes. Native fields, native IDs,
+answer order, choices and conversations are preserved. Additional fields:
+sample_id, source_index, source_revision, images, image_sha256, num_images.
+See manifest.json for source positions, selection order, feature schema,
+record/image… See the full description on the dataset page: https://huggingface.co/datasets/khh0106/middle-eval-OCRBench. |
 | [DattoResearch/retail-shelf-packaging-ocr-sample](https://huggingface.co/datasets/DattoResearch/retail-shelf-packaging-ocr-sample) | 2026-12-08 | text-recognition | candidate | 
 	
 		
@@ -205,6 +252,78 @@ Description
 sample_id
 string
 Stable unique row id… See the full description on the dataset page: https://huggingface.co/datasets/DattoResearch/invoice-receipt-document-parsing-sample. |
+| [DattoResearch/016-medical-lab-prescription-document-ocr-sample](https://huggingface.co/datasets/DattoResearch/016-medical-lab-prescription-document-ocr-sample) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		Medical Lab & Prescription Document OCR (Synthetic, Non-PII)
+	
+
+Sample: 100 of 4,020 rows. Full pack: 4,020 rows · 89.0 MB · catalog: medical-lab-prescription-document-ocr
+
+	
+		
+
+
+
+
+		
+Rows
+4,020
+
+
+Annotations
+67,850
+
+
+Pack size
+89.0 MB
+
+
+Task
+document_parsing
+
+
+Coordinates
+0–1000 normalized (origin top-left)
+
+
+License
+MIT (synthetic templates)
+
+
+Column count
+17
+
+
+	
+
+
+	
+		
+	
+	
+		Splits (deterministic, group-safe)
+	
+
+
+	
+		
+split
+rows
+share
+
+
+		
+test
+402
+10.0%
+
+
+train
+3,216
+80.0%… See the full description on the dataset page: https://huggingface.co/datasets/DattoResearch/016-medical-lab-prescription-document-ocr-sample. |
 | [Arko007/zenyx-vis-ocrcrops](https://huggingface.co/datasets/Arko007/zenyx-vis-ocrcrops) | 2026-12-08 | text-recognition | candidate | 
 	
 		

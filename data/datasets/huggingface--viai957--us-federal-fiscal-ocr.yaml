@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:viai957/us-federal-fiscal-ocr
+kind: dataset
+name: viai957/us-federal-fiscal-ocr
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-09'
+last_verified_at: '2026-12-09'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tUS Treasury Bulletin Scans, 1939-1995\n\t\n\nPage images of the US Treasury\
+  \ Bulletin (a monthly, later quarterly, statistical publication of the US Department of the Treasury),\
+  \ re-rendered from Internet Archive scans, with the Internet Archive's own OCR lines\nand a second,\
+  \ independent machine-OCR label set (PaddleOCR PP-OCRv6) with line polygons and confidences. Document-disjoint\
+  \ splits by year block, with an explicit exclusion of the OfficeQA benchmark documents.\nThis repository\
+  \ is… See the full description on the dataset page: https://huggingface.co/datasets/viai957/us-federal-fiscal-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/viai957/us-federal-fiscal-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/viai957/us-federal-fiscal-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-09'
+  source_id: viai957/us-federal-fiscal-ocr
+  source_metadata:
+    repository_id: viai957/us-federal-fiscal-ocr
+    downloads: 41
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: viai957
+repository_id: viai957/us-federal-fiscal-ocr
+usage: []
+annotations: []
+access: unknown
