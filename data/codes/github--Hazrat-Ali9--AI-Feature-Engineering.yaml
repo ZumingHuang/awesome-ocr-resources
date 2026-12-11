@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:Hazrat-Ali9/AI-Feature-Engineering
+kind: code
+name: Hazrat-Ali9/AI-Feature-Engineering
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: ⚽ Modern ⚾ applications 🥎 increasingly 🏀 integrate 🏐 AI 🏈 capabilities 🏉 such 🎳 as 🎮 intelligent
+  🏓 search 🧸 recommendation 🥋 systems 🕹 conversational 🎁 assistants 🎽 predictive 📒 analytics 📓 automated
+  📙 document 📘 processing 📗 personalized 📕 experiences 📔 autonomous 📖 workflows 📚
+tasks:
+- other
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Hazrat-Ali9/AI-Feature-Engineering
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Hazrat-Ali9/AI-Feature-Engineering
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWN53vg
+  source_metadata:
+    repository: Hazrat-Ali9/AI-Feature-Engineering
+    stars: 54
+    language: null
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Hazrat-Ali9/AI-Feature-Engineering
+landmark: false
+programming_languages: []
+maintenance_status: active

@@ -1,0 +1,44 @@
+schema_version: 1
+id: code:github:TTVfxcemxsk/ekyc-onboarding-sample-linux-id-ocr
+kind: code
+name: TTVfxcemxsk/ekyc-onboarding-sample-linux-id-ocr
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: eKYC Customer Onboarding on Linux Python ID OCR. Digital onboarding has to prove that the person
+  on camera is the person on the document. The live selfie is the capture and the document photo is the
+  reference, so the match step can be added once your backend is in place. FaceOnLive face recognition
+  and liveness on linux for ekyc.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/TTVfxcemxsk/ekyc-onboarding-sample-linux-id-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/TTVfxcemxsk/ekyc-onboarding-sample-linux-id-ocr
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWO75mg
+  source_metadata:
+    repository: TTVfxcemxsk/ekyc-onboarding-sample-linux-id-ocr
+    stars: 11
+    language: JavaScript
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: TTVfxcemxsk/ekyc-onboarding-sample-linux-id-ocr
+landmark: false
+programming_languages:
+- JavaScript
+maintenance_status: active

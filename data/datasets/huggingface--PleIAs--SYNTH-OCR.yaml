@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:PleIAs/SYNTH-OCR
+kind: dataset
+name: PleIAs/SYNTH-OCR
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tSYNTH-OCR\n\t\n\nSYNTH-OCR is a synthetic pretraining dataset for document\
+  \ processing comprising 104,973 pages generated from SYNTH, Pleias commercial product for designing\
+  \ synthetic data.\nSYNTH-OCR relies on generalized backtranslation: ground truth is known by construction,\
+  \ being initially created by a text generator through a set of conditional seeds. It includes a generated\
+  \ page, several core features and a training target in JSON covering both general document structure\
+  \ and… See the full description on the dataset page: https://huggingface.co/datasets/PleIAs/SYNTH-OCR."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/PleIAs/SYNTH-OCR
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/PleIAs/SYNTH-OCR
+  discovered_via: huggingface
+  discovered_at: '2026-12-11'
+  source_id: PleIAs/SYNTH-OCR
+  source_metadata:
+    repository_id: PleIAs/SYNTH-OCR
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: PleIAs
+repository_id: PleIAs/SYNTH-OCR
+usage: []
+annotations: []
+access: unknown

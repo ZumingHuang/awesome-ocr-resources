@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:justjavac/convert-anything
+kind: code
+name: justjavac/convert-anything
+released_at:
+  value: '2026-12-09'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: 'Local-first format conversion skill for AI agents: 98 canonical formats, 27 converters, cross-platform,
+  no network or models.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/justjavac/convert-anything
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/justjavac/convert-anything
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWMSzUg
+  source_metadata:
+    repository: justjavac/convert-anything
+    stars: 14
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: justjavac/convert-anything
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active

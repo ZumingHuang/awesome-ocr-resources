@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:matheuspereiratx/starter-windows-id-ocr-kiosk-passport
+kind: code
+name: matheuspereiratx/starter-windows-id-ocr-kiosk-passport
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: Passport Kiosk Self-Service Check on Windows .NET ID OCR. Browser -> Backend (C#, :8000) -> FaceOnLive
+  service (:8082) -> decision ``` FaceOnLive face recognition and liveness on ios for kiosk-passport.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/matheuspereiratx/starter-windows-id-ocr-kiosk-passport
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/matheuspereiratx/starter-windows-id-ocr-kiosk-passport
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWO8Liw
+  source_metadata:
+    repository: matheuspereiratx/starter-windows-id-ocr-kiosk-passport
+    stars: 10
+    language: C#
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: matheuspereiratx/starter-windows-id-ocr-kiosk-passport
+landmark: false
+programming_languages:
+- C#
+maintenance_status: active

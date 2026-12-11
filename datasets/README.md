@@ -4,6 +4,31 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [twmht/tw-ocr-pipeline-bench](https://huggingface.co/datasets/twmht/tw-ocr-pipeline-bench) | 2026-12-11 | document-layout-analysis, text-recognition | candidate | 
+	
+		
+	
+	
+		tw-ocr-pipeline-bench
+	
+
+A Traditional Chinese OCR benchmark for document pipelines, not just recognisers. Pages look like
+what an office actually scans: reports with phone chat screenshots pasted in, photos of signboards,
+copies of certificates, official letters sent by fax, tables photographed on a desk. Each page is a PDF,
+some born-digital (with a text layer) and some image-only, so a pipeline's routing, layout detection and
+cropping are tested together with the OCR model.… See the full description on the dataset page: https://huggingface.co/datasets/twmht/tw-ocr-pipeline-bench. |
+| [Jiayou124/halo-ft-nemotron-newspaper-ocr-data](https://huggingface.co/datasets/Jiayou124/halo-ft-nemotron-newspaper-ocr-data) | 2026-12-11 | text-recognition | candidate | 
+	
+		
+	
+	
+		Nemotron An Gaodhal OCR correction data
+	
+
+Made for the White Circle Halo Competition. Submission code
+The base model is nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16 at revision dfaf35de3e30f1867dd8dbc38a7fc9fb52d3914f. Pinned base model
+The source is An Gaodhal OCR Correction by ancatmara, distributed under CC BY-SA 4.0. The preparation filters overlapping lines and formats the raw OCR and corrected text as chat examples. The prepared data remains under CC BY-SA 4.0. Pinned An Gaodhal… See the full description on the dataset page: https://huggingface.co/datasets/Jiayou124/halo-ft-nemotron-newspaper-ocr-data. |
+| [AstroAadi/ocr_funsd_50](https://huggingface.co/datasets/AstroAadi/ocr_funsd_50) | 2026-12-11 | text-recognition | candidate | — |
 | [Zaideus/Raumania_OCR_AugmentedDataset](https://huggingface.co/datasets/Zaideus/Raumania_OCR_AugmentedDataset) | 2026-12-10 | text-recognition | candidate | 
 	
 		
@@ -25,6 +50,7 @@ If public-source rows are included, retain their required attribution. CORD is l
 The parquet files preserve the… See the full description on the dataset page: https://huggingface.co/datasets/Zaideus/Raumania_OCR_AugmentedDataset. |
 | [gia3or/vlm-ocr-v3-32domains](https://huggingface.co/datasets/gia3or/vlm-ocr-v3-32domains) | 2026-12-10 | text-recognition | candidate | — |
 | [gia3or/vlm-ocr-extra-30domains](https://huggingface.co/datasets/gia3or/vlm-ocr-extra-30domains) | 2026-12-10 | text-recognition | candidate | — |
+| [Anhabc123/vlm-ocr-synth-v2](https://huggingface.co/datasets/Anhabc123/vlm-ocr-synth-v2) | 2026-12-10 | text-recognition | candidate | — |
 | [vishnujha/tirhuta-mithilakshar-historical-ocr](https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr) | 2026-12-08 | text-recognition | candidate | 
 	
 		
@@ -56,6 +82,16 @@ adapt (N = 24): Few-shot… See the full description on the dataset page: https:
 Page images of the US Treasury Bulletin (a monthly, later quarterly, statistical publication of the US Department of the Treasury), re-rendered from Internet Archive scans, with the Internet Archive's own OCR lines
 and a second, independent machine-OCR label set (PaddleOCR PP-OCRv6) with line polygons and confidences. Document-disjoint splits by year block, with an explicit exclusion of the OfficeQA benchmark documents.
 This repository is… See the full description on the dataset page: https://huggingface.co/datasets/viai957/us-federal-fiscal-ocr. |
+| [PleIAs/SYNTH-OCR](https://huggingface.co/datasets/PleIAs/SYNTH-OCR) | 2026-12-08 | text-recognition | candidate | 
+	
+		
+	
+	
+		SYNTH-OCR
+	
+
+SYNTH-OCR is a synthetic pretraining dataset for document processing comprising 104,973 pages generated from SYNTH, Pleias commercial product for designing synthetic data.
+SYNTH-OCR relies on generalized backtranslation: ground truth is known by construction, being initially created by a text generator through a set of conditional seeds. It includes a generated page, several core features and a training target in JSON covering both general document structure and… See the full description on the dataset page: https://huggingface.co/datasets/PleIAs/SYNTH-OCR. |
 | [mad-dog/ocr-sample-dataset](https://huggingface.co/datasets/mad-dog/ocr-sample-dataset) | 2026-12-08 | text-recognition | candidate | 
 	
 		

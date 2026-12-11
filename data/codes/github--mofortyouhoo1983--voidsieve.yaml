@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:mofortyouhoo1983/voidsieve
+kind: code
+name: mofortyouhoo1983/voidsieve
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: 'Fissure reward overlay for Warframe: instant platinum and ducat prices for every relic reward,
+  relic value stats, Snap-it inventory scan and warframe.market link. Windows.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/mofortyouhoo1983/voidsieve
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/mofortyouhoo1983/voidsieve
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWLd2JA
+  source_metadata:
+    repository: mofortyouhoo1983/voidsieve
+    stars: 111
+    language: null
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: mofortyouhoo1983/voidsieve
+landmark: false
+programming_languages: []
+maintenance_status: active

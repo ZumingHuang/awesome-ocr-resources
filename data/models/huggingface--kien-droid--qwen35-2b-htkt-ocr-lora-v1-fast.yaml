@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast
+kind: model
+name: kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast
+  discovered_via: huggingface
+  discovered_at: '2026-12-11'
+  source_id: kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast
+  source_metadata:
+    repository_id: kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: kien-droid
+repository_id: kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast
+deployment: []

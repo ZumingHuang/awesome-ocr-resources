@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:cpolanski/wallet-login-kit-windows-id-ocr
+kind: code
+name: cpolanski/wallet-login-kit-windows-id-ocr
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: Mobile Wallet Face Login Windows .NET ID OCR, a small integration example. 1. Start the document
+  service on port 8082 and activate it. 2. Run `dotnet run`. 3. Open the frontend page on the port shown
+  in the console. FaceOnLive face recognition and liveness on windows for wallet-login.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/cpolanski/wallet-login-kit-windows-id-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/cpolanski/wallet-login-kit-windows-id-ocr
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWO8C9A
+  source_metadata:
+    repository: cpolanski/wallet-login-kit-windows-id-ocr
+    stars: 10
+    language: C#
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: cpolanski/wallet-login-kit-windows-id-ocr
+landmark: false
+programming_languages:
+- C#
+maintenance_status: active
