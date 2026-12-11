@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Manhphat0708/qwen2-vl-2b-ocr-lora
+kind: model
+name: Manhphat0708/qwen2-vl-2b-ocr-lora
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-10'
+last_verified_at: '2026-12-10'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Manhphat0708/qwen2-vl-2b-ocr-lora
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Manhphat0708/qwen2-vl-2b-ocr-lora
+  discovered_via: huggingface
+  discovered_at: '2026-12-10'
+  source_id: Manhphat0708/qwen2-vl-2b-ocr-lora
+  source_metadata:
+    repository_id: Manhphat0708/qwen2-vl-2b-ocr-lora
+    downloads: 1
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: Manhphat0708
+repository_id: Manhphat0708/qwen2-vl-2b-ocr-lora
+deployment: []

@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:mahiru0612/mini-ocr-qwen3vl-2b-v3-l4
+kind: model
+name: mahiru0612/mini-ocr-qwen3vl-2b-v3-l4
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-10'
+last_verified_at: '2026-12-10'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/mahiru0612/mini-ocr-qwen3vl-2b-v3-l4
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/mahiru0612/mini-ocr-qwen3vl-2b-v3-l4
+  discovered_via: huggingface
+  discovered_at: '2026-12-10'
+  source_id: mahiru0612/mini-ocr-qwen3vl-2b-v3-l4
+  source_metadata:
+    repository_id: mahiru0612/mini-ocr-qwen3vl-2b-v3-l4
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: mahiru0612
+repository_id: mahiru0612/mini-ocr-qwen3vl-2b-v3-l4
+deployment: []

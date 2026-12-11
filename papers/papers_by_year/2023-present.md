@@ -97,6 +97,10 @@ Mustafa Sertaç Türkel, Fatma Nur Korkmaz, Ahmet Tuğrul Bayrak
 Paulo Grane Gabriel Silva, Lorenz Bernard Marqueses, Joel Ilao
 \[formula-recognition\]\[handwriting-recognition\]
 
+**CzurDoc: A Two-Stage Multitask Pipeline for Document Rectification and Mode-Conditioned Enhancement**
+Tianyu Huang, Haowei Li, Kaikai Pang, Nannan Teng, Zhiwei Wang, Chunyu Xi, Kang Zhou, Baozhu Zou
+\[text-recognition\]
+
 **D$^2$RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis**
 Jiyu Zhuang, Yongkun Du, Cheng Cui, Tingquan Gao, Changda Zhou, Xueqing Wang, Ting Sun, Yi Liu, Pinxuan Chen, Zhixian Li, Zhineng Chen
 \[formula-recognition\]\[document-layout-analysis\]

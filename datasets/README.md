@@ -4,6 +4,27 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [Zaideus/Raumania_OCR_AugmentedDataset](https://huggingface.co/datasets/Zaideus/Raumania_OCR_AugmentedDataset) | 2026-12-10 | text-recognition | candidate | 
+	
+		
+	
+	
+		VLM OCR 2026 - Part 1
+	
+
+Dataset package version: v1. See manifest.json for split counts, provenance, image size ranges, and parquet checksums.
+
+	
+		
+	
+	
+		Public-data attribution
+	
+
+If public-source rows are included, retain their required attribution. CORD is licensed CC-BY-4.0 and requires attribution; SROIE is MIT and requires its license notice. Check the original dataset terms and include the appropriate source credits before redistribution.
+The parquet files preserve the… See the full description on the dataset page: https://huggingface.co/datasets/Zaideus/Raumania_OCR_AugmentedDataset. |
+| [gia3or/vlm-ocr-v3-32domains](https://huggingface.co/datasets/gia3or/vlm-ocr-v3-32domains) | 2026-12-10 | text-recognition | candidate | — |
+| [gia3or/vlm-ocr-extra-30domains](https://huggingface.co/datasets/gia3or/vlm-ocr-extra-30domains) | 2026-12-10 | text-recognition | candidate | — |
 | [vishnujha/tirhuta-mithilakshar-historical-ocr](https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr) | 2026-12-08 | text-recognition | candidate | 
 	
 		

@@ -1,0 +1,40 @@
+schema_version: 1
+id: dataset:huggingface:gia3or/vlm-ocr-extra-30domains
+kind: dataset
+name: gia3or/vlm-ocr-extra-30domains
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-10'
+last_verified_at: '2026-12-10'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/gia3or/vlm-ocr-extra-30domains
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/gia3or/vlm-ocr-extra-30domains
+  discovered_via: huggingface
+  discovered_at: '2026-12-10'
+  source_id: gia3or/vlm-ocr-extra-30domains
+  source_metadata:
+    repository_id: gia3or/vlm-ocr-extra-30domains
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: gia3or
+repository_id: gia3or/vlm-ocr-extra-30domains
+usage: []
+annotations: []
+access: unknown

@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:atonlee/Qoamo-OCR
+kind: model
+name: atonlee/Qoamo-OCR
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-10'
+last_verified_at: '2026-12-10'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/atonlee/Qoamo-OCR
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/atonlee/Qoamo-OCR
+  discovered_via: huggingface
+  discovered_at: '2026-12-10'
+  source_id: atonlee/Qoamo-OCR
+  source_metadata:
+    repository_id: atonlee/Qoamo-OCR
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: atonlee
+repository_id: atonlee/Qoamo-OCR
+deployment: []

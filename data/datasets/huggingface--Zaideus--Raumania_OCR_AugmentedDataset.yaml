@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:Zaideus/Raumania_OCR_AugmentedDataset
+kind: dataset
+name: Zaideus/Raumania_OCR_AugmentedDataset
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-10'
+last_verified_at: '2026-12-10'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tVLM OCR 2026 - Part 1\n\t\n\nDataset package version: v1. See manifest.json\
+  \ for split counts, provenance, image size ranges, and parquet checksums.\n\n\t\n\t\t\n\t\n\t\n\t\t\
+  Public-data attribution\n\t\n\nIf public-source rows are included, retain their required attribution.\
+  \ CORD is licensed CC-BY-4.0 and requires attribution; SROIE is MIT and requires its license notice.\
+  \ Check the original dataset terms and include the appropriate source credits before redistribution.\n\
+  The parquet files preserve the… See the full description on the dataset page: https://huggingface.co/datasets/Zaideus/Raumania_OCR_AugmentedDataset."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Zaideus/Raumania_OCR_AugmentedDataset
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Zaideus/Raumania_OCR_AugmentedDataset
+  discovered_via: huggingface
+  discovered_at: '2026-12-10'
+  source_id: Zaideus/Raumania_OCR_AugmentedDataset
+  source_metadata:
+    repository_id: Zaideus/Raumania_OCR_AugmentedDataset
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: Zaideus
+repository_id: Zaideus/Raumania_OCR_AugmentedDataset
+usage: []
+annotations: []
+access: unknown
