@@ -477,6 +477,10 @@ Mohamed Guechaoui, Mohamed Diaa Zellagui, Souleyman Chaib, Sahraoui Dhelim
 Akshata A Bhat, Sharath Naganna, Saiful Haq, Prashant Khatri, Krishna Chaitanya Reddy Tamataam, Neha Arun, Niyati Chhaya, Pushpak Bhattacharyya
 \[document-vqa\]\[text-recognition\]
 
+**Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter**
+Jiaxuan Luo, Xiangxi Shi, Yingxin Jia, Wenqi Zheng, Yuanyuan Tan, Fiona Gu
+\[text-recognition\]
+
 **SEAF: Selective Semantic Enrichment and Visual Evidence Fusion for Multimodal Sarcasm Detection**
 Faxian Wan, Xiaocui Yang, Yifan Cao, Shi Feng, Daling Wang, Yifei Zhang
 \[text-recognition\]

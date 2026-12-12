@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:Sami-svg-dev/acrobat-pro-fabeven
+kind: code
+name: Sami-svg-dev/acrobat-pro-fabeven
+released_at:
+  value: '2026-12-09'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: Edit, convert, sign, and redact PDFs with OCR in Acrobat Pro Fabeven.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Sami-svg-dev/acrobat-pro-fabeven
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Sami-svg-dev/acrobat-pro-fabeven
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWMQamQ
+  source_metadata:
+    repository: Sami-svg-dev/acrobat-pro-fabeven
+    stars: 108
+    language: HTML
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Sami-svg-dev/acrobat-pro-fabeven
+landmark: false
+programming_languages:
+- HTML
+maintenance_status: active

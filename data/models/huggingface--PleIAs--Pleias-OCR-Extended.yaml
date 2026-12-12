@@ -1,0 +1,39 @@
+schema_version: 1
+id: model:huggingface:PleIAs/Pleias-OCR-Extended
+kind: model
+name: PleIAs/Pleias-OCR-Extended
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: ''
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/PleIAs/Pleias-OCR-Extended
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/PleIAs/Pleias-OCR-Extended
+  discovered_via: huggingface
+  discovered_at: '2026-12-11'
+  source_id: PleIAs/Pleias-OCR-Extended
+  source_metadata:
+    repository_id: PleIAs/Pleias-OCR-Extended
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: PleIAs
+repository_id: PleIAs/Pleias-OCR-Extended
+deployment: []

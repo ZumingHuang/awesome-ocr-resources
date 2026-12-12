@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:Chisomalor/windows-id-ocr-event-gate-kit
+kind: code
+name: Chisomalor/windows-id-ocr-event-gate-kit
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: 'Windows .NET ID OCR project: Event Ticket Gate Verification with the FaceOnLive SDK. Browser
+  -> Backend (C#, :8000) -> FaceOnLive service (:8082) -> decision ``` FaceOnLive face recognition and
+  liveness on windows for event-gate.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Chisomalor/windows-id-ocr-event-gate-kit
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Chisomalor/windows-id-ocr-event-gate-kit
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWO-3Aw
+  source_metadata:
+    repository: Chisomalor/windows-id-ocr-event-gate-kit
+    stars: 10
+    language: C#
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Chisomalor/windows-id-ocr-event-gate-kit
+landmark: false
+programming_languages:
+- C#
+maintenance_status: active

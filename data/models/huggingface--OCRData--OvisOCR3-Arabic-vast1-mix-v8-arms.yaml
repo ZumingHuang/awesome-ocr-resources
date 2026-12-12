@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms
+kind: model
+name: OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms
+  discovered_via: huggingface
+  discovered_at: '2026-12-11'
+  source_id: OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms
+  source_metadata:
+    repository_id: OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: OCRData
+repository_id: OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms
+deployment: []

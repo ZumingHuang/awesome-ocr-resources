@@ -1,0 +1,40 @@
+schema_version: 1
+id: dataset:huggingface:AstroAadi/ocr_funsd_50
+kind: dataset
+name: AstroAadi/ocr_funsd_50
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/AstroAadi/ocr_funsd_50
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/AstroAadi/ocr_funsd_50
+  discovered_via: huggingface
+  discovered_at: '2026-12-11'
+  source_id: AstroAadi/ocr_funsd_50
+  source_metadata:
+    repository_id: AstroAadi/ocr_funsd_50
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: AstroAadi
+repository_id: AstroAadi/ocr_funsd_50
+usage: []
+annotations: []
+access: unknown

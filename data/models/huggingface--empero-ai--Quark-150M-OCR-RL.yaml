@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:empero-ai/Quark-150M-OCR-RL
+kind: model
+name: empero-ai/Quark-150M-OCR-RL
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/empero-ai/Quark-150M-OCR-RL
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/empero-ai/Quark-150M-OCR-RL
+  discovered_via: huggingface
+  discovered_at: '2026-12-11'
+  source_id: empero-ai/Quark-150M-OCR-RL
+  source_metadata:
+    repository_id: empero-ai/Quark-150M-OCR-RL
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: empero-ai
+repository_id: empero-ai/Quark-150M-OCR-RL
+deployment: []

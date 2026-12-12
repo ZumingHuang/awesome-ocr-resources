@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:tulitepar1986/genshin-impact-starsift-scanner
+kind: code
+name: tulitepar1986/genshin-impact-starsift-scanner
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: 'Artifact and inventory scanner for Genshin Impact: reads artifacts, characters, talents, weapons
+  and materials from the game window via OCR and exports one GOOD JSON file. Windows.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/tulitepar1986/genshin-impact-starsift-scanner
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/tulitepar1986/genshin-impact-starsift-scanner
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWLd6Pg
+  source_metadata:
+    repository: tulitepar1986/genshin-impact-starsift-scanner
+    stars: 113
+    language: null
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: tulitepar1986/genshin-impact-starsift-scanner
+landmark: false
+programming_languages: []
+maintenance_status: active

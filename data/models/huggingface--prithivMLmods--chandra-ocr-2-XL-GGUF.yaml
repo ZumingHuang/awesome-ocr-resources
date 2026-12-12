@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:prithivMLmods/chandra-ocr-2-XL-GGUF
+kind: model
+name: prithivMLmods/chandra-ocr-2-XL-GGUF
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/prithivMLmods/chandra-ocr-2-XL-GGUF
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/prithivMLmods/chandra-ocr-2-XL-GGUF
+  discovered_via: huggingface
+  discovered_at: '2026-12-11'
+  source_id: prithivMLmods/chandra-ocr-2-XL-GGUF
+  source_metadata:
+    repository_id: prithivMLmods/chandra-ocr-2-XL-GGUF
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: prithivMLmods
+repository_id: prithivMLmods/chandra-ocr-2-XL-GGUF
+deployment: []

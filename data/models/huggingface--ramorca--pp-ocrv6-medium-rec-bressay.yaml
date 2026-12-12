@@ -1,0 +1,39 @@
+schema_version: 1
+id: model:huggingface:ramorca/pp-ocrv6-medium-rec-bressay
+kind: model
+name: ramorca/pp-ocrv6-medium-rec-bressay
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: ''
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/ramorca/pp-ocrv6-medium-rec-bressay
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/ramorca/pp-ocrv6-medium-rec-bressay
+  discovered_via: huggingface
+  discovered_at: '2026-12-11'
+  source_id: ramorca/pp-ocrv6-medium-rec-bressay
+  source_metadata:
+    repository_id: ramorca/pp-ocrv6-medium-rec-bressay
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: ramorca
+repository_id: ramorca/pp-ocrv6-medium-rec-bressay
+deployment: []

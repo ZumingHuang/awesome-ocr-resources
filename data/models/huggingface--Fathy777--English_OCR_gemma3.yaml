@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Fathy777/English_OCR_gemma3
+kind: model
+name: Fathy777/English_OCR_gemma3
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Fathy777/English_OCR_gemma3
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Fathy777/English_OCR_gemma3
+  discovered_via: huggingface
+  discovered_at: '2026-12-11'
+  source_id: Fathy777/English_OCR_gemma3
+  source_metadata:
+    repository_id: Fathy777/English_OCR_gemma3
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: Fathy777
+repository_id: Fathy777/English_OCR_gemma3
+deployment: []

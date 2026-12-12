@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:AlexianRaguin/school-pickup-on-linux-id-ocr
+kind: code
+name: AlexianRaguin/school-pickup-on-linux-id-ocr
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: 'Linux Python ID OCR project: School Pickup Authorization with the FaceOnLive SDK. 1. Run `pip
+  install -r requirements.txt`. 2. Start the document service on port 8082 and activate it. 3. Run `uvicorn
+  main:app --port 8000`. FaceOnLive face recognition and liveness on linux for school-pickup.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/AlexianRaguin/school-pickup-on-linux-id-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/AlexianRaguin/school-pickup-on-linux-id-ocr
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWO_Iog
+  source_metadata:
+    repository: AlexianRaguin/school-pickup-on-linux-id-ocr
+    stars: 11
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: AlexianRaguin/school-pickup-on-linux-id-ocr
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active

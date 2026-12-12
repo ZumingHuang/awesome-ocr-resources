@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:prithivMLmods/OCRia-1-XL-GGUF
+kind: model
+name: prithivMLmods/OCRia-1-XL-GGUF
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/prithivMLmods/OCRia-1-XL-GGUF
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/prithivMLmods/OCRia-1-XL-GGUF
+  discovered_via: huggingface
+  discovered_at: '2026-12-11'
+  source_id: prithivMLmods/OCRia-1-XL-GGUF
+  source_metadata:
+    repository_id: prithivMLmods/OCRia-1-XL-GGUF
+    downloads: 16
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: prithivMLmods
+repository_id: prithivMLmods/OCRia-1-XL-GGUF
+deployment: []

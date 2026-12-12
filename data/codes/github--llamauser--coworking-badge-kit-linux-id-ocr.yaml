@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:llamauser/coworking-badge-kit-linux-id-ocr
+kind: code
+name: llamauser/coworking-badge-kit-linux-id-ocr
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: Coworking Badge Face Login using FaceOnLive SDK Linux Python ID OCR. Browser -> Backend (Python,
+  :8000) -> FaceOnLive service (:8082) -> decision ``` FaceOnLive face recognition and liveness on linux
+  for coworking-badge.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/llamauser/coworking-badge-kit-linux-id-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/llamauser/coworking-badge-kit-linux-id-ocr
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWO_Mbw
+  source_metadata:
+    repository: llamauser/coworking-badge-kit-linux-id-ocr
+    stars: 10
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: llamauser/coworking-badge-kit-linux-id-ocr
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active

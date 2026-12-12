@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:DiabeloDev/windows-id-ocr-casino-exclusion-kit
+kind: code
+name: DiabeloDev/windows-id-ocr-casino-exclusion-kit
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-11'
+last_verified_at: '2026-12-11'
+summary: Trying out FaceOnLive for Casino Self-Exclusion Identity Check on Windows .NET ID OCR. FaceOnLive
+  on-device face recognition, liveness detection and ID verification SDK example on windows for casino-exclusion.
+  Source code, setup steps and integration notes.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/DiabeloDev/windows-id-ocr-casino-exclusion-kit
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/DiabeloDev/windows-id-ocr-casino-exclusion-kit
+  discovered_via: github
+  discovered_at: '2026-12-11'
+  source_id: R_kgDOWO72AQ
+  source_metadata:
+    repository: DiabeloDev/windows-id-ocr-casino-exclusion-kit
+    stars: 10
+    language: C#
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: DiabeloDev/windows-id-ocr-casino-exclusion-kit
+landmark: false
+programming_languages:
+- C#
+maintenance_status: active
