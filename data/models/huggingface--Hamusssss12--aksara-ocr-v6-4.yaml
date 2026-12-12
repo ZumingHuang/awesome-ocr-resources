@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Hamusssss12/aksara-ocr-v6-4
+kind: model
+name: Hamusssss12/aksara-ocr-v6-4
+released_at:
+  value: '2026-12-12'
+  precision: day
+added_at: '2026-12-12'
+last_verified_at: '2026-12-12'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Hamusssss12/aksara-ocr-v6-4
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Hamusssss12/aksara-ocr-v6-4
+  discovered_via: huggingface
+  discovered_at: '2026-12-12'
+  source_id: Hamusssss12/aksara-ocr-v6-4
+  source_metadata:
+    repository_id: Hamusssss12/aksara-ocr-v6-4
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: Hamusssss12
+repository_id: Hamusssss12/aksara-ocr-v6-4
+deployment: []
