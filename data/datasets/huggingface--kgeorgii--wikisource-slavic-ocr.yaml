@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:kgeorgii/wikisource-slavic-ocr
+kind: dataset
+name: kgeorgii/wikisource-slavic-ocr
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-12'
+last_verified_at: '2026-12-12'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tWikisource pages in Slavic languages\n\t\n\nPage scans in Slavic languages\
+  \ with their proofread Wikisource transcriptions, built for the White Circle Halo\ncompetition (ft-mistral\
+  \ track) to train and test OCR that keeps each language's own letters and the page's spelling.\nThe\
+  \ adapter trained on it is kgeorgii/Mistral-Small-4-Slavic-OCR-LoRA.\n\n\t\n\t\t\n\t\n\t\n\t\tContents\n\
+  \t\n\n\n\t\n\t\t\nConfig\nSplit\nPages\nLanguages\n\n\n\t\t\nsft\ntrain\n1,984\nbe, cs, hr, pl, ru,\
+  \ ru-old (pre-1918 Russian), sl, sr, uk\n\n\nsft… See the full description on the dataset page: https://huggingface.co/datasets/kgeorgii/wikisource-slavic-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/kgeorgii/wikisource-slavic-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/kgeorgii/wikisource-slavic-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-12'
+  source_id: kgeorgii/wikisource-slavic-ocr
+  source_metadata:
+    repository_id: kgeorgii/wikisource-slavic-ocr
+    downloads: 19
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: kgeorgii
+repository_id: kgeorgii/wikisource-slavic-ocr
+usage: []
+annotations: []
+access: unknown
