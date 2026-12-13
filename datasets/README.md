@@ -4,6 +4,77 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [nepalgetonline/nepali-ocr-bills-40](https://huggingface.co/datasets/nepalgetonline/nepali-ocr-bills-40) | 2026-12-13 | text-recognition | candidate | 
+	
+		
+	
+	
+		Nepali OCR Bills & Documents 40 (nepalgetonline/nepali-ocr-bills-40)
+	
+
+Apache-2.0 · 40 Synthetic Nepali Document Pages · Markdown + IRD VAT JSON Ground Truth · Built in Pokhara by Nepal Get Online Pvt. Ltd.
+nepali-ocr-bills-40 is the exact 40-page synthetic evaluation split used to benchmark Devanagari + bilingual Nepali document OCR and structured IRD VAT receipt extraction across four everyday Nepal business document types:
+
+	
+		
+Document Type
+Pages
+Ground Truth Included… See the full description on the dataset page: https://huggingface.co/datasets/nepalgetonline/nepali-ocr-bills-40. |
+| [Lucasgitguy-co/Ultimate-OCR-6-Synthetic](https://huggingface.co/datasets/Lucasgitguy-co/Ultimate-OCR-6-Synthetic) | 2026-12-13 | handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		Ultimate-OCR-6 Synthetic
+	
+
+This collection contains 2,084 original rendered images with literal and spelling-corrected text. It covers Dutch, English, mixed sentences, arithmetic, invoices, symbols, crossed words and simulated noise. All names, examples and numbers were generated from templates. There are no photographs or personal corrections. Use it for OCR pipeline checks and spelling experiments. Scores on these images cannot establish accuracy on real handwriting.… See the full description on the dataset page: https://huggingface.co/datasets/Lucasgitguy-co/Ultimate-OCR-6-Synthetic. |
+| [foliokestrel/haarlem-1675-newspaper-ocr](https://huggingface.co/datasets/foliokestrel/haarlem-1675-newspaper-ocr) | 2026-12-13 | text-recognition | candidate | 
+	
+		
+	
+	
+		Haarlem newspaper OCR, 1675
+	
+
+Search or compare two machine readings of 50,187 lines from the Oprechte Haerlemsche courant. The corpus covers all 147 issues and 298 physical pages listed for this title and year in the KB open newspaper archive. Each line links to its source page. For a search box, month filter and offline copy, open the Haarlem edition.
+
+	
+		
+	
+	
+		Read a line and check the print
+	
+
+On 20 August, a shipping report names the St. Catharijn. The archive reader… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1675-newspaper-ocr. |
+| [vedraval/task3-invoice-ocr-demo](https://huggingface.co/datasets/vedraval/task3-invoice-ocr-demo) | 2026-12-12 | document-vqa, text-recognition | candidate | 
+	
+		
+	
+	
+		Task3 Invoice OCR Demo
+	
+
+Local Gradio demo for Donut document-question-answering model naver-clova-ix/donut-base-finetuned-docvqa.
+Upload a synthetic invoice image, ask total amount, invoice date, or supplier, and model answers in browser UI.
+Run locally: pip install -r requirements.txt, then python3 app.py, then open http://127.0.0.1:7860
+Hugging Face Gradio Space requires PRO paid plan, so this repo hosts Space-ready code and sample invoices as a free Dataset repo.
+Tested with… See the full description on the dataset page: https://huggingface.co/datasets/vedraval/task3-invoice-ocr-demo. |
+| [KordAI/thai-ocr-synthetic](https://huggingface.co/datasets/KordAI/thai-ocr-synthetic) | 2026-12-12 | text-recognition | candidate | — |
+| [vedraval/invoice-ocr-donut-eval](https://huggingface.co/datasets/vedraval/invoice-ocr-donut-eval) | 2026-12-11 | document-vqa, text-recognition | candidate | 
+	
+		
+	
+	
+		Invoice OCR Evaluation with Donut, Invoices 11 to 20
+	
+
+Model: navel-clova-ix/donut-base-fintuned-docvqa
+Dataset: Synthetic Spanish invoices from Kaggle, used invoices 11 to 20
+Method: Asked 3 questions per invoice, total amount, invoice date, supplier. Saved 30 answers to output/result_11_20.csv.
+Check: Compared total_amount answers to ground_truth_11_20.csv
+Accuracy: 9 out of 10 total_amount answers to ground_truth_11_20.csv.
+Failure example: invoice_015 total amount was 38474.62… See the full description on the dataset page: https://huggingface.co/datasets/vedraval/invoice-ocr-donut-eval. |
 | [twmht/tw-ocr-pipeline-bench](https://huggingface.co/datasets/twmht/tw-ocr-pipeline-bench) | 2026-12-11 | document-layout-analysis, text-recognition | candidate | 
 	
 		
@@ -17,6 +88,42 @@ what an office actually scans: reports with phone chat screenshots pasted in, ph
 copies of certificates, official letters sent by fax, tables photographed on a desk. Each page is a PDF,
 some born-digital (with a text layer) and some image-only, so a pipeline's routing, layout detection and
 cropping are tested together with the OCR model.… See the full description on the dataset page: https://huggingface.co/datasets/twmht/tw-ocr-pipeline-bench. |
+| [kgeorgii/wikisource-slavic-ocr](https://huggingface.co/datasets/kgeorgii/wikisource-slavic-ocr) | 2026-12-11 | text-recognition | candidate | 
+	
+		
+	
+	
+		Wikisource pages in Slavic languages
+	
+
+Page scans in Slavic languages with their proofread Wikisource transcriptions, built for the White Circle Halo
+competition (ft-mistral track) to train and test OCR that keeps each language's own letters and the page's spelling.
+The adapter trained on it is kgeorgii/Mistral-Small-4-Slavic-OCR-LoRA.
+
+	
+		
+	
+	
+		Contents
+	
+
+
+	
+		
+Config
+Split
+Pages
+Languages
+
+
+		
+sft
+train
+1,984
+be, cs, hr, pl, ru, ru-old (pre-1918 Russian), sl, sr, uk
+
+
+sft… See the full description on the dataset page: https://huggingface.co/datasets/kgeorgii/wikisource-slavic-ocr. |
 | [Jiayou124/halo-ft-nemotron-newspaper-ocr-data](https://huggingface.co/datasets/Jiayou124/halo-ft-nemotron-newspaper-ocr-data) | 2026-12-11 | text-recognition | candidate | 
 	
 		
@@ -48,6 +155,92 @@ Dataset package version: v1. See manifest.json for split counts, provenance, ima
 
 If public-source rows are included, retain their required attribution. CORD is licensed CC-BY-4.0 and requires attribution; SROIE is MIT and requires its license notice. Check the original dataset terms and include the appropriate source credits before redistribution.
 The parquet files preserve the… See the full description on the dataset page: https://huggingface.co/datasets/Zaideus/Raumania_OCR_AugmentedDataset. |
+| [ntnu-speech-ai/pts_ocr](https://huggingface.co/datasets/ntnu-speech-ai/pts_ocr) | 2026-12-10 | text-recognition | candidate | 
+	
+		
+	
+	
+		pts_ocr
+	
+
+節目字幕的華語、台語漢字平行語料，純文字，共 168,436 筆，來自約 966 支影片。
+
+	
+		
+項目
+說明
+
+
+		
+Format
+華語／台語漢字
+
+
+Quality
+Gold standard
+
+
+Status
+Public (Gated)
+
+
+	
+
+
+	
+		
+	
+	
+		欄位
+	
+
+
+	
+		
+欄位
+說明
+
+
+		
+id
+pts_ocr_影片代號_句次，句次是該影片在原始檔中的順序
+
+
+mandarin
+華語
+
+
+HAN
+台語漢字，部分外來詞以台羅書寫
+
+
+	
+
+{
+  "id": "pts_ocr_d02b-RYvWSY_00001",
+  "mandarin": "當時從彰化平原這裡出產的米",
+  "HAN": "彼个時陣佇咧彰化平原遮出產的米"
+}
+
+
+	
+		
+	
+	
+		使用方式
+	
+
+from datasets import load_dataset
+
+ds = load_dataset("ntnu-speech-ai/pts_ocr", split="train")
+
+
+	
+		
+	
+	
+		整理方式… See the full description on the dataset page: https://huggingface.co/datasets/ntnu-speech-ai/pts_ocr. |
+| [Mwelsherbiny/ocr-dataset](https://huggingface.co/datasets/Mwelsherbiny/ocr-dataset) | 2026-12-10 | text-recognition | candidate | — |
 | [gia3or/vlm-ocr-v3-32domains](https://huggingface.co/datasets/gia3or/vlm-ocr-v3-32domains) | 2026-12-10 | text-recognition | candidate | — |
 | [gia3or/vlm-ocr-extra-30domains](https://huggingface.co/datasets/gia3or/vlm-ocr-extra-30domains) | 2026-12-10 | text-recognition | candidate | — |
 | [Anhabc123/vlm-ocr-synth-v2](https://huggingface.co/datasets/Anhabc123/vlm-ocr-synth-v2) | 2026-12-10 | text-recognition | candidate | — |
@@ -82,6 +275,7 @@ adapt (N = 24): Few-shot… See the full description on the dataset page: https:
 Page images of the US Treasury Bulletin (a monthly, later quarterly, statistical publication of the US Department of the Treasury), re-rendered from Internet Archive scans, with the Internet Archive's own OCR lines
 and a second, independent machine-OCR label set (PaddleOCR PP-OCRv6) with line polygons and confidences. Document-disjoint splits by year block, with an explicit exclusion of the OfficeQA benchmark documents.
 This repository is… See the full description on the dataset page: https://huggingface.co/datasets/viai957/us-federal-fiscal-ocr. |
+| [rare-token/mmdocir-ocr](https://huggingface.co/datasets/rare-token/mmdocir-ocr) | 2026-12-08 | text-recognition | candidate | — |
 | [PleIAs/SYNTH-OCR](https://huggingface.co/datasets/PleIAs/SYNTH-OCR) | 2026-12-08 | text-recognition | candidate | 
 	
 		

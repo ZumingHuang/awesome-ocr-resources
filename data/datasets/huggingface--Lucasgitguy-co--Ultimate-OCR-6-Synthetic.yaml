@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:Lucasgitguy-co/Ultimate-OCR-6-Synthetic
+kind: dataset
+name: Lucasgitguy-co/Ultimate-OCR-6-Synthetic
+released_at:
+  value: '2026-12-13'
+  precision: day
+added_at: '2026-12-13'
+last_verified_at: '2026-12-13'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tUltimate-OCR-6 Synthetic\n\t\n\nThis collection contains 2,084 original\
+  \ rendered images with literal and spelling-corrected text. It covers Dutch, English, mixed sentences,\
+  \ arithmetic, invoices, symbols, crossed words and simulated noise. All names, examples and numbers\
+  \ were generated from templates. There are no photographs or personal corrections. Use it for OCR pipeline\
+  \ checks and spelling experiments. Scores on these images cannot establish accuracy on real handwriting.…\
+  \ See the full description on the dataset page: https://huggingface.co/datasets/Lucasgitguy-co/Ultimate-OCR-6-Synthetic."
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Lucasgitguy-co/Ultimate-OCR-6-Synthetic
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Lucasgitguy-co/Ultimate-OCR-6-Synthetic
+  discovered_via: huggingface
+  discovered_at: '2026-12-13'
+  source_id: Lucasgitguy-co/Ultimate-OCR-6-Synthetic
+  source_metadata:
+    repository_id: Lucasgitguy-co/Ultimate-OCR-6-Synthetic
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: Lucasgitguy-co
+repository_id: Lucasgitguy-co/Ultimate-OCR-6-Synthetic
+usage: []
+annotations: []
+access: unknown

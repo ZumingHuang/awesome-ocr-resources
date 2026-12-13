@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:nepalgetonline/nepali-ocr-bills-40
+kind: dataset
+name: nepalgetonline/nepali-ocr-bills-40
+released_at:
+  value: '2026-12-13'
+  precision: day
+added_at: '2026-12-13'
+last_verified_at: '2026-12-13'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tNepali OCR Bills & Documents 40 (nepalgetonline/nepali-ocr-bills-40)\n\
+  \t\n\nApache-2.0 · 40 Synthetic Nepali Document Pages · Markdown + IRD VAT JSON Ground Truth · Built\
+  \ in Pokhara by Nepal Get Online Pvt. Ltd.\nnepali-ocr-bills-40 is the exact 40-page synthetic evaluation\
+  \ split used to benchmark Devanagari + bilingual Nepali document OCR and structured IRD VAT receipt\
+  \ extraction across four everyday Nepal business document types:\n\n\t\n\t\t\nDocument Type\nPages\n\
+  Ground Truth Included… See the full description on the dataset page: https://huggingface.co/datasets/nepalgetonline/nepali-ocr-bills-40."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/nepalgetonline/nepali-ocr-bills-40
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/nepalgetonline/nepali-ocr-bills-40
+  discovered_via: huggingface
+  discovered_at: '2026-12-13'
+  source_id: nepalgetonline/nepali-ocr-bills-40
+  source_metadata:
+    repository_id: nepalgetonline/nepali-ocr-bills-40
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: nepalgetonline
+repository_id: nepalgetonline/nepali-ocr-bills-40
+usage: []
+annotations: []
+access: unknown

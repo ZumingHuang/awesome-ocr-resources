@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:vedraval/task3-invoice-ocr-demo
+kind: dataset
+name: vedraval/task3-invoice-ocr-demo
+released_at:
+  value: '2026-12-12'
+  precision: day
+added_at: '2026-12-13'
+last_verified_at: '2026-12-13'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tTask3 Invoice OCR Demo\n\t\n\nLocal Gradio demo for Donut document-question-answering\
+  \ model naver-clova-ix/donut-base-finetuned-docvqa.\nUpload a synthetic invoice image, ask total amount,\
+  \ invoice date, or supplier, and model answers in browser UI.\nRun locally: pip install -r requirements.txt,\
+  \ then python3 app.py, then open http://127.0.0.1:7860\nHugging Face Gradio Space requires PRO paid\
+  \ plan, so this repo hosts Space-ready code and sample invoices as a free Dataset repo.\nTested with…\
+  \ See the full description on the dataset page: https://huggingface.co/datasets/vedraval/task3-invoice-ocr-demo."
+tasks:
+- document-vqa
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/vedraval/task3-invoice-ocr-demo
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/vedraval/task3-invoice-ocr-demo
+  discovered_via: huggingface
+  discovered_at: '2026-12-13'
+  source_id: vedraval/task3-invoice-ocr-demo
+  source_metadata:
+    repository_id: vedraval/task3-invoice-ocr-demo
+    downloads: 27
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: vedraval
+repository_id: vedraval/task3-invoice-ocr-demo
+usage: []
+annotations: []
+access: unknown

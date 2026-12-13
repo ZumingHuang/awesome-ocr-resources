@@ -1,0 +1,40 @@
+schema_version: 1
+id: dataset:huggingface:Mwelsherbiny/ocr-dataset
+kind: dataset
+name: Mwelsherbiny/ocr-dataset
+released_at:
+  value: '2026-12-10'
+  precision: day
+added_at: '2026-12-13'
+last_verified_at: '2026-12-13'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Mwelsherbiny/ocr-dataset
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Mwelsherbiny/ocr-dataset
+  discovered_via: huggingface
+  discovered_at: '2026-12-13'
+  source_id: Mwelsherbiny/ocr-dataset
+  source_metadata:
+    repository_id: Mwelsherbiny/ocr-dataset
+    downloads: 32
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: Mwelsherbiny
+repository_id: Mwelsherbiny/ocr-dataset
+usage: []
+annotations: []
+access: unknown

@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:shreyamm/ocr-v3
+kind: model
+name: shreyamm/ocr-v3
+released_at:
+  value: '2026-12-13'
+  precision: day
+added_at: '2026-12-13'
+last_verified_at: '2026-12-13'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/shreyamm/ocr-v3
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/shreyamm/ocr-v3
+  discovered_via: huggingface
+  discovered_at: '2026-12-13'
+  source_id: shreyamm/ocr-v3
+  source_metadata:
+    repository_id: shreyamm/ocr-v3
+    downloads: 25
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: shreyamm
+repository_id: shreyamm/ocr-v3
+deployment: []

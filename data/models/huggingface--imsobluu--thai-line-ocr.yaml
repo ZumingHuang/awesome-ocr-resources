@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:imsobluu/thai-line-ocr
+kind: model
+name: imsobluu/thai-line-ocr
+released_at:
+  value: '2026-12-13'
+  precision: day
+added_at: '2026-12-13'
+last_verified_at: '2026-12-13'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/imsobluu/thai-line-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/imsobluu/thai-line-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-13'
+  source_id: imsobluu/thai-line-ocr
+  source_metadata:
+    repository_id: imsobluu/thai-line-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: imsobluu
+repository_id: imsobluu/thai-line-ocr
+deployment: []

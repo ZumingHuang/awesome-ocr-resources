@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:saturngod/surya-ocr-2.5-shan
+kind: model
+name: saturngod/surya-ocr-2.5-shan
+released_at:
+  value: '2026-12-13'
+  precision: day
+added_at: '2026-12-13'
+last_verified_at: '2026-12-13'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/saturngod/surya-ocr-2.5-shan
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/saturngod/surya-ocr-2.5-shan
+  discovered_via: huggingface
+  discovered_at: '2026-12-13'
+  source_id: saturngod/surya-ocr-2.5-shan
+  source_metadata:
+    repository_id: saturngod/surya-ocr-2.5-shan
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: saturngod
+repository_id: saturngod/surya-ocr-2.5-shan
+deployment: []
