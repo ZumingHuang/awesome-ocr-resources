@@ -1,0 +1,40 @@
+schema_version: 1
+id: dataset:huggingface:rare-token/mmdocir-ocr
+kind: dataset
+name: rare-token/mmdocir-ocr
+released_at:
+  value: '2026-12-08'
+  precision: day
+added_at: '2026-12-12'
+last_verified_at: '2026-12-12'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/rare-token/mmdocir-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/rare-token/mmdocir-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-12'
+  source_id: rare-token/mmdocir-ocr
+  source_metadata:
+    repository_id: rare-token/mmdocir-ocr
+    downloads: 12
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: rare-token
+repository_id: rare-token/mmdocir-ocr
+usage: []
+annotations: []
+access: unknown

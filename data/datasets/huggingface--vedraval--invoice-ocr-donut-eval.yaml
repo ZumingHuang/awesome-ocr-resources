@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:vedraval/invoice-ocr-donut-eval
+kind: dataset
+name: vedraval/invoice-ocr-donut-eval
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-12'
+last_verified_at: '2026-12-12'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tInvoice OCR Evaluation with Donut, Invoices 11 to 20\n\t\n\nModel: navel-clova-ix/donut-base-fintuned-docvqa\n\
+  Dataset: Synthetic Spanish invoices from Kaggle, used invoices 11 to 20\nMethod: Asked 3 questions per\
+  \ invoice, total amount, invoice date, supplier. Saved 30 answers to output/result_11_20.csv.\nCheck:\
+  \ Compared total_amount answers to ground_truth_11_20.csv\nAccuracy: 9 out of 10 total_amount answers\
+  \ to ground_truth_11_20.csv.\nFailure example: invoice_015 total amount was 38474.62… See the full description\
+  \ on the dataset page: https://huggingface.co/datasets/vedraval/invoice-ocr-donut-eval."
+tasks:
+- document-vqa
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/vedraval/invoice-ocr-donut-eval
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/vedraval/invoice-ocr-donut-eval
+  discovered_via: huggingface
+  discovered_at: '2026-12-12'
+  source_id: vedraval/invoice-ocr-donut-eval
+  source_metadata:
+    repository_id: vedraval/invoice-ocr-donut-eval
+    downloads: 27
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: vedraval
+repository_id: vedraval/invoice-ocr-donut-eval
+usage: []
+annotations: []
+access: unknown
