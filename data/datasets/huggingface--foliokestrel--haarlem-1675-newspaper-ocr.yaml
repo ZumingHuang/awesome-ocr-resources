@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:foliokestrel/haarlem-1675-newspaper-ocr
+kind: dataset
+name: foliokestrel/haarlem-1675-newspaper-ocr
+released_at:
+  value: '2026-12-13'
+  precision: day
+added_at: '2026-12-14'
+last_verified_at: '2026-12-14'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tHaarlem newspaper OCR, 1675\n\t\n\nSearch or compare two machine readings\
+  \ of 50,187 lines from the Oprechte Haerlemsche courant. The corpus covers all 147 issues and 298 physical\
+  \ pages listed for this title and year in the KB open newspaper archive. Each line links to its source\
+  \ page. For a search box, month filter and offline copy, open the Haarlem edition.\nTo check a search\
+  \ result against the print, open the October line containing versch. Choose Show printed line to inspect\
+  \ its… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1675-newspaper-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/foliokestrel/haarlem-1675-newspaper-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/foliokestrel/haarlem-1675-newspaper-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-14'
+  source_id: foliokestrel/haarlem-1675-newspaper-ocr
+  source_metadata:
+    repository_id: foliokestrel/haarlem-1675-newspaper-ocr
+    downloads: 68
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: foliokestrel
+repository_id: foliokestrel/haarlem-1675-newspaper-ocr
+usage: []
+annotations: []
+access: unknown

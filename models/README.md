@@ -4,6 +4,32 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [UdmOcrPostcorrectionTeam/udmurt-ocr-postcorrection-qwen3.5-2b-sft](https://huggingface.co/UdmOcrPostcorrectionTeam/udmurt-ocr-postcorrection-qwen3.5-2b-sft) | 2026-12-14 | text-recognition | candidate | — |
+| [UdmOcrPostcorrectionTeam/udmurt-ocr-postcorrection-gemma4-e2b-it-sft](https://huggingface.co/UdmOcrPostcorrectionTeam/udmurt-ocr-postcorrection-gemma4-e2b-it-sft) | 2026-12-14 | text-recognition | candidate | — |
+| [saturngod/surya-ocr-2.5-shan-gguf](https://huggingface.co/saturngod/surya-ocr-2.5-shan-gguf) | 2026-12-14 | text-recognition | candidate | — |
+| [oneiron-dev/ocr-comparator](https://huggingface.co/oneiron-dev/ocr-comparator) | 2026-12-14 | text-recognition | candidate | — |
+| [mradermacher/Ultimate-OCR-6-GGUF](https://huggingface.co/mradermacher/Ultimate-OCR-6-GGUF) | 2026-12-14 | text-recognition | candidate | — |
+| [mradermacher/Ultimate-OCR-6-Autocorrect-GGUF](https://huggingface.co/mradermacher/Ultimate-OCR-6-Autocorrect-GGUF) | 2026-12-14 | text-recognition | candidate | — |
+| [medalion-tech/pl-ocr-quality-gate](https://huggingface.co/medalion-tech/pl-ocr-quality-gate) | 2026-12-14 | text-recognition | candidate | — |
+| [Kotomiya07/sumi-ocr-web](https://huggingface.co/Kotomiya07/sumi-ocr-web) | 2026-12-14 | text-recognition | candidate | — |
+| [iapp/OpenThai2.2-OCR-Markdown-20261127-GGUF](https://huggingface.co/iapp/OpenThai2.2-OCR-Markdown-20261127-GGUF) | 2026-12-14 | text-recognition | candidate | — |
+| [chhatramani/akshar-ocr-tiny](https://huggingface.co/chhatramani/akshar-ocr-tiny) | 2026-12-14 | handwriting-recognition, text-recognition | candidate | — |
+| [saturngod/surya-ocr-2.5-shan](https://huggingface.co/saturngod/surya-ocr-2.5-shan) | 2026-12-13 | text-recognition | candidate | — |
+| [NTRanch/manga-ocr-base](https://huggingface.co/NTRanch/manga-ocr-base) | 2026-12-13 | text-recognition | candidate | — |
+| [metrika-labs/PP-OCRv6_small_rec_cyrillic_safetensors](https://huggingface.co/metrika-labs/PP-OCRv6_small_rec_cyrillic_safetensors) | 2026-12-13 | text-recognition | candidate | — |
+| [metrika-labs/PP-OCRv6_small_rec_cyrillic_onnx](https://huggingface.co/metrika-labs/PP-OCRv6_small_rec_cyrillic_onnx) | 2026-12-13 | text-recognition | candidate | — |
+| [metrika-labs/PP-OCRv6_small_rec_cyrillic](https://huggingface.co/metrika-labs/PP-OCRv6_small_rec_cyrillic) | 2026-12-13 | text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-6-Autocorrect](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-6-Autocorrect) | 2026-12-13 | text-recognition | candidate | — |
+| [Lucasgitguy-co/Ultimate-OCR-6](https://huggingface.co/Lucasgitguy-co/Ultimate-OCR-6) | 2026-12-13 | text-recognition | candidate | — |
+| [imsobluu/thai-line-ocr](https://huggingface.co/imsobluu/thai-line-ocr) | 2026-12-13 | text-recognition | candidate | — |
+| [imsobluu/english-line-ocr](https://huggingface.co/imsobluu/english-line-ocr) | 2026-12-13 | text-recognition | candidate | — |
+| [foliokestrel/haarlem-1675-line-ocr](https://huggingface.co/foliokestrel/haarlem-1675-line-ocr) | 2026-12-13 | text-recognition | candidate | — |
+| [ciddwd/baberu-ocr-v1.2-vision-int8-pc](https://huggingface.co/ciddwd/baberu-ocr-v1.2-vision-int8-pc) | 2026-12-13 | text-recognition | candidate | — |
+| [ashish-soni08/muse-glimmer-30b-ocr-lora](https://huggingface.co/ashish-soni08/muse-glimmer-30b-ocr-lora) | 2026-12-13 | text-recognition | candidate | — |
+| [anusoft/openthai2.2-ocr-line-coreml-fp16](https://huggingface.co/anusoft/openthai2.2-ocr-line-coreml-fp16) | 2026-12-13 | text-recognition | candidate | — |
+| [AceVikings/system-one-qwen3.5-9b-ocr-layout-refined-fp8](https://huggingface.co/AceVikings/system-one-qwen3.5-9b-ocr-layout-refined-fp8) | 2026-12-13 | text-recognition | candidate | — |
+| [AceVikings/system-one-qwen3.5-9b-ocr-layout-fp8](https://huggingface.co/AceVikings/system-one-qwen3.5-9b-ocr-layout-fp8) | 2026-12-13 | text-recognition | candidate | — |
+| [AceVikings/system-one-qwen3.5-9b-ocr-layout](https://huggingface.co/AceVikings/system-one-qwen3.5-9b-ocr-layout) | 2026-12-13 | text-recognition | candidate | — |
 | [Ywooo/carplate-ocr](https://huggingface.co/Ywooo/carplate-ocr) | 2026-12-12 | text-recognition | candidate | — |
 | [SS-AI-Advance/Stockmark-OCR-GGUF](https://huggingface.co/SS-AI-Advance/Stockmark-OCR-GGUF) | 2026-12-12 | text-recognition | candidate | — |
 | [mradermacher/Ultimate-OCR-5-Autocorrect-GGUF](https://huggingface.co/mradermacher/Ultimate-OCR-5-Autocorrect-GGUF) | 2026-12-12 | handwriting-recognition, text-recognition | candidate | — |

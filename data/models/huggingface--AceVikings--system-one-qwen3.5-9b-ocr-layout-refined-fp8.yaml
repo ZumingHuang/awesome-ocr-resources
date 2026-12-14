@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:AceVikings/system-one-qwen3.5-9b-ocr-layout-refined-fp8
+kind: model
+name: AceVikings/system-one-qwen3.5-9b-ocr-layout-refined-fp8
+released_at:
+  value: '2026-12-13'
+  precision: day
+added_at: '2026-12-14'
+last_verified_at: '2026-12-14'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/AceVikings/system-one-qwen3.5-9b-ocr-layout-refined-fp8
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/AceVikings/system-one-qwen3.5-9b-ocr-layout-refined-fp8
+  discovered_via: huggingface
+  discovered_at: '2026-12-14'
+  source_id: AceVikings/system-one-qwen3.5-9b-ocr-layout-refined-fp8
+  source_metadata:
+    repository_id: AceVikings/system-one-qwen3.5-9b-ocr-layout-refined-fp8
+    downloads: 24
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: AceVikings
+repository_id: AceVikings/system-one-qwen3.5-9b-ocr-layout-refined-fp8
+deployment: []

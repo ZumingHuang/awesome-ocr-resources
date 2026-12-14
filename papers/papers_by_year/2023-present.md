@@ -197,6 +197,10 @@ Xuanyu Meng, Jiashuo Sun, Jash Rajesh Parekh, Jiawei Han
 Jumana Alsubhi, Ahmed Alhusayni, Abdulrahman Gharawi, Israa Hamdine, Khadija Alansari, Alshaymaa Allahim, Lamees Alhumaid, Ahmad Shabana
 \[formula-recognition\]\[text-recognition\]
 
+**Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy**
+Faith Sang, Mina Gabriel, Pei Wang
+\[formula-recognition\]
+
 **Evaluating Open-Weight LLMs for Turkish Domain Documents Under Retrieval and Hardware Constraints**
 Imtiaz Ul Hassan, Öykü Akbulut, Onur Kaya, Ardhendu Behera, Swagat Kumar, Peter Matthew, Yonghuai Liu
 \[document-vqa\]

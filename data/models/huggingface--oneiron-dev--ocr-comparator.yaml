@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:oneiron-dev/ocr-comparator
+kind: model
+name: oneiron-dev/ocr-comparator
+released_at:
+  value: '2026-12-14'
+  precision: day
+added_at: '2026-12-14'
+last_verified_at: '2026-12-14'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/oneiron-dev/ocr-comparator
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/oneiron-dev/ocr-comparator
+  discovered_via: huggingface
+  discovered_at: '2026-12-14'
+  source_id: oneiron-dev/ocr-comparator
+  source_metadata:
+    repository_id: oneiron-dev/ocr-comparator
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: oneiron-dev
+repository_id: oneiron-dev/ocr-comparator
+deployment: []
