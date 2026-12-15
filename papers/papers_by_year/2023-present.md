@@ -153,6 +153,10 @@ Yunhao Wang, Binghong Wu, Zhenyu Huang, Jiacheng Shi, Shuo Huang, Tinghao Yu, Fe
 Zihan Huang, Junle Liu, Zhonghao Ye, Yuyi Zhang, Peirong Zhang, Hanlin Li, Yongxin Shi, Lianwen Jin
 \[document-parsing\]
 
+**DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding**
+Wenyu Ruan, Hao Yan, Yuyi Zhang, Xiaojin Zhang, Minghui Liao, Yuliang Liu, Wei Chen, Xiang Bai
+\[document-vqa\]\[document-parsing\]\[text-recognition\]
+
 **DocSkill: Skill-Integrated Agentic Reasoning for Multilingual Multi-Hop Document Question Answering**
 Jing Huang, Zhiya Tan, Changtao Miao, Shutao Gong, Yang Wang, Joey Tianyi Zhou, Jianshu Li, Ying Yan
 \[document-vqa\]
@@ -293,6 +297,10 @@ Brian Tang, Kang G. Shin
 Qian Chen, Xianyin Zhang, Lifan Guo, Chi Zhang
 \[document-parsing\]\[text-recognition\]
 
+**HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?**
+Krishna Rani, Jennifer D'Souza
+\[text-recognition\]
+
 **Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA**
 Wenxin Zhao, Jiachuan Wang, Xinyi Zhu, Jiake Ge, Haoyang Li, Yongqi Zhang, Shuangyin Li, Lei Chen
 \[document-vqa\]\[formula-recognition\]
@@ -424,6 +432,10 @@ Rui Tang, Wentao Yang, Peirong Zhang, Yongxin Shi, Shun Zhang, Huiguo He, Lianwe
 **Open Vocabulary Word Recognition From Transcribed Bangla Texts**
 Faias Satter, Sk. Md. Masudul Ahsan
 \[handwriting-recognition\]\[text-recognition\]
+
+**OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems**
+Xingsong Ye, Yongkun Du, Yuchen Su, Yanglin Huang, Zhixian Li, Cong Xu, Leyu Zhou, Conghan Yue, Zuxuan Wu, Yu-Gang Jiang, Zhineng Chen
+\[text-spotting\]\[text-detection\]\[text-recognition\]
 
 **P2TPO: Structure-Aligned Page-to-Token Credit Assignment for Full-Page Document Parsing**
 Yong Zu, Ninghua Yang, Zezhong Tan, Xinhong Ma, Ziqiang Dong, Yang Yang
@@ -636,6 +648,10 @@ Jun Zhang, Qiao Zhao, Cheng Cui, Jianying Qu, Zhongkai Sun, Jianwen Yang, Changd
 **Xiaomi-OCR-0 Technical Report**
 Xin Chen, Anan Du, Feng Feng, Pei Fu, Jian Luan, Longwei Xu, Shaojie Zhang, Hang Li, Heng Qu, Cheng Tan
 \[document-parsing\]\[text-recognition\]
+
+**YoDAN: Non-autoregressive Handwritten Paragraph Recognition with Line-level Queries**
+Denis Coquenet
+\[handwriting-recognition\]\[text-recognition\]
 
 ## 2024
 **An Empirical Study of Scaling Law for Scene Text Recognition**

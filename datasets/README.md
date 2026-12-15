@@ -4,6 +4,22 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [Mavigal/rag3-ocr-data](https://huggingface.co/datasets/Mavigal/rag3-ocr-data) | 2026-12-15 | text-recognition | candidate | — |
+| [emgena/ocr_table_cell_reading_order_sort_guard_teaser](https://huggingface.co/datasets/emgena/ocr_table_cell_reading_order_sort_guard_teaser) | 2026-12-15 | text-recognition | candidate | 
+	
+		
+	
+	
+		OCR Document Table-Cell Reading-Order Guard MCP (Open-Core Community Teaser)
+	
+
+
+Dual-Licensing Notice: This free Hugging Face teaser (server_free.py, max 5 scans, & 50-sample train.parquet) is licensed under CC-BY-NC-4.0 (non-commercial research & local evaluation only).
+Commercial use, CI/CD SARIF integration (--scan --sarif --fail-on-critical), and the full 500-sample AST-mutated corpus + 30-incident knowledge_base.json require a commercial license.
+
+👉 Upgrade to Pro (20% Off… See the full description on the dataset page: https://huggingface.co/datasets/emgena/ocr_table_cell_reading_order_sort_guard_teaser. |
+| [Asmadiya100/surya-ocr-2-ocr-paragraphs-sft](https://huggingface.co/datasets/Asmadiya100/surya-ocr-2-ocr-paragraphs-sft) | 2026-12-15 | text-recognition | candidate | — |
+| [Asmadiya100/surya-ocr-2-ocr-paragraphs-rlhf](https://huggingface.co/datasets/Asmadiya100/surya-ocr-2-ocr-paragraphs-rlhf) | 2026-12-15 | text-recognition | candidate | — |
 | [sttBalan/tamil_synthetic_ocr](https://huggingface.co/datasets/sttBalan/tamil_synthetic_ocr) | 2026-12-14 | text-recognition | candidate | 
 	
 		
@@ -31,6 +47,35 @@ Anek_Tamil
 
 The dataset consists of images of Tamil text, with each image containing a single line of Tamil text. The text is derived from Opus OpenSubtitles. The images were generated using a variety of popular Tamil fonts to enhance diversity for tasks like OCR.
 Paper:… See the full description on the dataset page: https://huggingface.co/datasets/sttBalan/tamil_synthetic_ocr. |
+| [duc130406cp/fin-ocrfix-data](https://huggingface.co/datasets/duc130406cp/fin-ocrfix-data) | 2026-12-14 | text-recognition | candidate | 
+	
+		
+	
+	
+		fin-ocrfix data
+	
+
+Dữ liệu của dự án fin-ocrfix: hậu xử lý lỗi OCR cho báo cáo tài chính tiếng Việt và tiếng Anh. Thư mục data/ giữ đúng bố cục của repo, evaluation/ chứa dự đoán của lượt đánh giá chính thức.
+
+	
+		
+Cấu hình
+Tập
+Số dòng
+Nội dung
+
+
+		
+ocr_train
+train, valtrain
+207.066, 34.419
+Cặp (dòng OCR, dòng gốc) để huấn luyện
+
+
+ocr_eval
+validation, test, test_extra
+1.200, 3.000, 2.100
+Tập đánh giá sửa lỗi OCR, nhiễu nặng và nhẹ; test_extra là báo cáo của các công ty khác, bổ… See the full description on the dataset page: https://huggingface.co/datasets/duc130406cp/fin-ocrfix-data. |
 | [nepalgetonline/nepali-ocr-bills-40](https://huggingface.co/datasets/nepalgetonline/nepali-ocr-bills-40) | 2026-12-13 | text-recognition | candidate | 
 	
 		

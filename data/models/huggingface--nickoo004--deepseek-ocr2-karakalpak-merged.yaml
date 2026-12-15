@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:nickoo004/deepseek-ocr2-karakalpak-merged
+kind: model
+name: nickoo004/deepseek-ocr2-karakalpak-merged
+released_at:
+  value: '2026-12-15'
+  precision: day
+added_at: '2026-12-15'
+last_verified_at: '2026-12-15'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/nickoo004/deepseek-ocr2-karakalpak-merged
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/nickoo004/deepseek-ocr2-karakalpak-merged
+  discovered_via: huggingface
+  discovered_at: '2026-12-15'
+  source_id: nickoo004/deepseek-ocr2-karakalpak-merged
+  source_metadata:
+    repository_id: nickoo004/deepseek-ocr2-karakalpak-merged
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: nickoo004
+repository_id: nickoo004/deepseek-ocr2-karakalpak-merged
+deployment: []

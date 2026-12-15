@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:whuanle/Maomi-OCR-CPU
+kind: model
+name: whuanle/Maomi-OCR-CPU
+released_at:
+  value: '2026-12-15'
+  precision: day
+added_at: '2026-12-15'
+last_verified_at: '2026-12-15'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/whuanle/Maomi-OCR-CPU
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/whuanle/Maomi-OCR-CPU
+  discovered_via: huggingface
+  discovered_at: '2026-12-15'
+  source_id: whuanle/Maomi-OCR-CPU
+  source_metadata:
+    repository_id: whuanle/Maomi-OCR-CPU
+    downloads: 22
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: whuanle
+repository_id: whuanle/Maomi-OCR-CPU
+deployment: []

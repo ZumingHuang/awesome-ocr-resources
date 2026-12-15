@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:duc130406cp/fin-ocrfix-data
+kind: dataset
+name: duc130406cp/fin-ocrfix-data
+released_at:
+  value: '2026-12-14'
+  precision: day
+added_at: '2026-12-15'
+last_verified_at: '2026-12-15'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tfin-ocrfix data\n\t\n\nDữ liệu của dự án fin-ocrfix: hậu xử lý lỗi OCR\
+  \ cho báo cáo tài chính tiếng Việt và tiếng Anh. Thư mục data/ giữ đúng bố cục của repo, evaluation/\
+  \ chứa dự đoán của lượt đánh giá chính thức.\n\n\t\n\t\t\nCấu hình\nTập\nSố dòng\nNội dung\n\n\n\t\t\
+  \nocr_train\ntrain, valtrain\n207.066, 34.419\nCặp (dòng OCR, dòng gốc) để huấn luyện\n\n\nocr_eval\n\
+  validation, test, test_extra\n1.200, 3.000, 2.100\nTập đánh giá sửa lỗi OCR, nhiễu nặng và nhẹ; test_extra\
+  \ là báo cáo của các công ty khác, bổ… See the full description on the dataset page: https://huggingface.co/datasets/duc130406cp/fin-ocrfix-data."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/duc130406cp/fin-ocrfix-data
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/duc130406cp/fin-ocrfix-data
+  discovered_via: huggingface
+  discovered_at: '2026-12-15'
+  source_id: duc130406cp/fin-ocrfix-data
+  source_metadata:
+    repository_id: duc130406cp/fin-ocrfix-data
+    downloads: 83
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: duc130406cp
+repository_id: duc130406cp/fin-ocrfix-data
+usage: []
+annotations: []
+access: unknown

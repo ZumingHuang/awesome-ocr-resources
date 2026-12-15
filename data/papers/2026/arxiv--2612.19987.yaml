@@ -1,0 +1,59 @@
+schema_version: 1
+id: paper:arxiv:2612.19987
+kind: paper
+name: 'DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding'
+released_at:
+  value: '2026-12-12'
+  precision: day
+added_at: '2026-12-15'
+last_verified_at: '2026-12-15'
+summary: OCR-free multi-page document question answering requires a model to both route evidence across
+  pages and ground answers to fine-grained visual regions. Existing post-training methods for this setting
+  often rely on question-answer supervision or teacher-distilled reasoning traces, which are costly to
+  obtain and may transfer poorly beyond the training task. We propose DocRLVR, a self-supervised reinforcement
+  learning framework that derives verifiable rewards directly from unlabeled document images. Instead
+  of using VQA labels, DocRLVR constructs structure-induced training episodes from intrinsic document
+  regularities and optimizes the model with deterministic verifiers. Experiments on five vision-language
+  backbones and five multi-page document VQA benchmarks show that DocRLVR consistently improves downstream
+  performance using only 2k unlabeled training documents. Further analysis shows that DocRLVR improves
+  both cross-page reasoning and fine-grained grounding, and transfers better out of domain than several
+  QA-centered post-training baselines.
+tasks:
+- document-vqa
+- document-parsing
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.19987
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.19987
+  discovered_via: arxiv
+  discovered_at: '2026-12-15'
+  source_id: '2612.19987'
+  source_metadata:
+    arxiv_id: '2612.19987'
+    doi: null
+    query: all:"document question answering"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Wenyu Ruan
+- Hao Yan
+- Yuyi Zhang
+- Xiaojin Zhang
+- Minghui Liao
+- Yuliang Liu
+- Wei Chen
+- Xiang Bai
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.19987'
