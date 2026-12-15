@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:medalion-tech/pl-ocr-quality-gate
+kind: model
+name: medalion-tech/pl-ocr-quality-gate
+released_at:
+  value: '2026-12-14'
+  precision: day
+added_at: '2026-12-14'
+last_verified_at: '2026-12-14'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/medalion-tech/pl-ocr-quality-gate
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/medalion-tech/pl-ocr-quality-gate
+  discovered_via: huggingface
+  discovered_at: '2026-12-14'
+  source_id: medalion-tech/pl-ocr-quality-gate
+  source_metadata:
+    repository_id: medalion-tech/pl-ocr-quality-gate
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: medalion-tech
+repository_id: medalion-tech/pl-ocr-quality-gate
+deployment: []

@@ -1,0 +1,58 @@
+schema_version: 1
+id: paper:arxiv:2612.18742
+kind: paper
+name: 'Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy'
+released_at:
+  value: '2026-12-11'
+  precision: day
+added_at: '2026-12-14'
+last_verified_at: '2026-12-14'
+summary: 'Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language
+  into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The
+  reliability of these systems depends on how accurately the generated formulas preserve the meaning of
+  the original statements. However, it remains unclear whether commonly used evaluation metrics, such
+  as surface similarity and prover accuracy, effectively measure translation quality. We evaluate eight
+  open-weight LLMs on 203 FOLIO problems using Prover9. Our results show that BLEU-2 similarity between
+  generated and reference formulas poorly predicts answer correctness (ROC-AUC of 0.45 to 0.64, where
+  0.50 represents chance). Six models achieve similar BLEU scores (0.521 to 0.545), yet their prover accuracy
+  ranges from 66.5% to 78.3%. These findings remain consistent across different similarity measurements,
+  prompts, random seeds, corrected FOLIO references, and 300 ProverQA problems. We also identify three
+  limitations of prover accuracy: parsing choices can change accuracy by up to 11.8 percentage points,
+  incorrect or inconsistent translations can produce correct answers, and benchmark annotation errors
+  can distort model comparisons. In particular, reference-formula accuracy increases from 68.0% on original
+  FOLIO to 97.0% on corrected FOLIO. Our findings demonstrate that neither surface similarity nor answer
+  correctness alone guarantees faithful logical translation. We recommend complementing prover accuracy
+  with answer-type accuracy, execution rates, premise consistency, documented parsing conventions, and
+  corrected benchmark references.'
+tasks:
+- formula-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.18742
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.18742
+  discovered_via: arxiv
+  discovered_at: '2026-12-14'
+  source_id: '2612.18742'
+  source_metadata:
+    arxiv_id: '2612.18742'
+    doi: null
+    query: all:"document parsing"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Faith Sang
+- Mina Gabriel
+- Pei Wang
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.18742'
