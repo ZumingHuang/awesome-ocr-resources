@@ -1,0 +1,48 @@
+schema_version: 1
+id: paper:arxiv:2612.20086
+kind: paper
+name: 'HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?'
+released_at:
+  value: '2026-12-12'
+  precision: day
+added_at: '2026-12-15'
+last_verified_at: '2026-12-15'
+summary: We introduce HighSchoolBench, a multimodal benchmark of 9,856 authentic multiple-choice and open-ended
+  questions from 24 Grades 9--12 assessments and competitions across 11 subjects. It preserves required
+  passages, equations, diagrams, charts, maps, and tables; 30.0\% are open-ended and 26.7\% require images.
+  A reusable pipeline combines optical character recognition, source-specific preprocessing, large language
+  model-based information extraction, and human validation. We evaluate 22 instruction-tuned and reasoning
+  language and vision-language models in zero- and few-shot settings. Reasoning models lead on multiple-choice
+  questions, but open-ended, image-based, and worked-solution tasks remain difficult, with inconsistent
+  few-shot gains.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.20086
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.20086
+  discovered_via: arxiv
+  discovered_at: '2026-12-15'
+  source_id: '2612.20086'
+  source_metadata:
+    arxiv_id: '2612.20086'
+    doi: null
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Krishna Rani
+- Jennifer D'Souza
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.20086'
