@@ -653,6 +653,11 @@ Xin Chen, Anan Du, Feng Feng, Pei Fu, Jian Luan, Longwei Xu, Shaojie Zhang, Hang
 Denis Coquenet
 \[handwriting-recognition\]\[text-recognition\]
 
+## 2025
+**MMESGBench: Pioneering Multimodal Understanding and Complex Reasoning Benchmark for ESG Tasks**
+Lei Zhang, Xin Zhou, Chaoyue He, Di Wang, Yi Wu, Hong Xu, Wei Liu, Chunyan Miao
+\[[code](https://github.com/Zhanglei1103/MMESGBench)\]\[document-vqa\]
+
 ## 2024
 **An Empirical Study of Scaling Law for Scene Text Recognition**
 Miao Rang, Zhenni Bi, Chuanjian Liu, Yunhe Wang, Kai Han

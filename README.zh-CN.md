@@ -12,7 +12,7 @@
 
 | 分类 | 数量 | 说明 |
 | --- | ---: | --- |
-| [论文](papers/README.md) | 395 | OCR、文档解析、版面分析和文档理解研究 |
+| [论文](papers/README.md) | 396 | OCR、文档解析、版面分析和文档理解研究 |
 | [模型](models/README.md) | 1612 | 具有模型卡、权重、API 或正式发布页的模型 |
 | [数据集](datasets/README.md) | 660 | 训练、预训练和评测数据集 |
 | [代码](codes/README.md) | 292 | 著名 OCR 与 Document AI 项目 |
