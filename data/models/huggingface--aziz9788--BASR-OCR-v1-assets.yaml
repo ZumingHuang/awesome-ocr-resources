@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:aziz9788/BASR-OCR-v1-assets
+kind: model
+name: aziz9788/BASR-OCR-v1-assets
+released_at:
+  value: '2026-12-16'
+  precision: day
+added_at: '2026-12-16'
+last_verified_at: '2026-12-16'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/aziz9788/BASR-OCR-v1-assets
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/aziz9788/BASR-OCR-v1-assets
+  discovered_via: huggingface
+  discovered_at: '2026-12-16'
+  source_id: aziz9788/BASR-OCR-v1-assets
+  source_metadata:
+    repository_id: aziz9788/BASR-OCR-v1-assets
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: aziz9788
+repository_id: aziz9788/BASR-OCR-v1-assets
+deployment: []

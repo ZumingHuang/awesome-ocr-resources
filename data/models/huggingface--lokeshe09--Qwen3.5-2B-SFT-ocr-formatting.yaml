@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:lokeshe09/Qwen3.5-2B-SFT-ocr-formatting
+kind: model
+name: lokeshe09/Qwen3.5-2B-SFT-ocr-formatting
+released_at:
+  value: '2026-12-15'
+  precision: day
+added_at: '2026-12-16'
+last_verified_at: '2026-12-16'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/lokeshe09/Qwen3.5-2B-SFT-ocr-formatting
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/lokeshe09/Qwen3.5-2B-SFT-ocr-formatting
+  discovered_via: huggingface
+  discovered_at: '2026-12-16'
+  source_id: lokeshe09/Qwen3.5-2B-SFT-ocr-formatting
+  source_metadata:
+    repository_id: lokeshe09/Qwen3.5-2B-SFT-ocr-formatting
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: lokeshe09
+repository_id: lokeshe09/Qwen3.5-2B-SFT-ocr-formatting
+deployment: []

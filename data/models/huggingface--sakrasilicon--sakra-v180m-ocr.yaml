@@ -1,0 +1,39 @@
+schema_version: 1
+id: model:huggingface:sakrasilicon/sakra-v180m-ocr
+kind: model
+name: sakrasilicon/sakra-v180m-ocr
+released_at:
+  value: '2026-12-16'
+  precision: day
+added_at: '2026-12-16'
+last_verified_at: '2026-12-16'
+summary: ''
+tasks:
+- document-vqa
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/sakrasilicon/sakra-v180m-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/sakrasilicon/sakra-v180m-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-16'
+  source_id: sakrasilicon/sakra-v180m-ocr
+  source_metadata:
+    repository_id: sakrasilicon/sakra-v180m-ocr
+    downloads: 22
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: sakrasilicon
+repository_id: sakrasilicon/sakra-v180m-ocr
+deployment: []

@@ -389,6 +389,10 @@ Jingping Zhu, Hongping Wang, Xiaoqi Li
 Chutong Meng, Alec J. Bateman, Antonios Anastasopoulos
 \[text-recognition\]
 
+**Modular OCR Using Web Scraping Data**
+Guy Gisfan, Eli O. David, Nathan S. Netanyahu
+\[text-recognition\]
+
 **MUDDLE: Measuring Understanding of Documents under Distractor and Length Effects**
 Jason Luo, Saibilila Abudukelimu, Judy Song, Andrew Feng, Shivank Garg, Vasu Sharma, Kevin Zhu
 \[document-vqa\]

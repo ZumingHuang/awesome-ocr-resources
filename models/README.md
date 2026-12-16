@@ -4,10 +4,22 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [xaphdev/chanpaai-lao-ocr](https://huggingface.co/xaphdev/chanpaai-lao-ocr) | 2026-12-16 | text-recognition | candidate | — |
+| [todo1111/drawing-ocr-reader-z28b](https://huggingface.co/todo1111/drawing-ocr-reader-z28b) | 2026-12-16 | text-recognition | candidate | — |
+| [sharonjunjun/Lingee-OCR](https://huggingface.co/sharonjunjun/Lingee-OCR) | 2026-12-16 | text-recognition | candidate | — |
+| [sakrasilicon/sakra-v180m-ocr](https://huggingface.co/sakrasilicon/sakra-v180m-ocr) | 2026-12-16 | document-vqa, text-recognition | candidate | — |
+| [S-ukhanov/RU-NCM-9-OCR](https://huggingface.co/S-ukhanov/RU-NCM-9-OCR) | 2026-12-16 | text-recognition | candidate | — |
+| [nuvoid/radiance-unlimited-ocr-bf16](https://huggingface.co/nuvoid/radiance-unlimited-ocr-bf16) | 2026-12-16 | text-recognition | candidate | — |
+| [Methmii/sripage-surya-ocr2-handwritten](https://huggingface.co/Methmii/sripage-surya-ocr2-handwritten) | 2026-12-16 | handwriting-recognition, text-recognition | candidate | — |
+| [defendrite/paddle-ocr](https://huggingface.co/defendrite/paddle-ocr) | 2026-12-16 | text-recognition | candidate | — |
+| [BitesBytesLab/Surya-OCR-2.5-CoreML](https://huggingface.co/BitesBytesLab/Surya-OCR-2.5-CoreML) | 2026-12-16 | text-recognition | candidate | — |
+| [aziz9788/BASR-OCR-v1-assets](https://huggingface.co/aziz9788/BASR-OCR-v1-assets) | 2026-12-16 | text-recognition | candidate | — |
 | [whuanle/Maomi-OCR-CPU](https://huggingface.co/whuanle/Maomi-OCR-CPU) | 2026-12-15 | text-recognition | candidate | — |
 | [todo1111/drawing-ocr-reader-z27](https://huggingface.co/todo1111/drawing-ocr-reader-z27) | 2026-12-15 | text-recognition | candidate | — |
 | [nickoo004/deepseek-ocr2-karakalpak-merged](https://huggingface.co/nickoo004/deepseek-ocr2-karakalpak-merged) | 2026-12-15 | text-recognition | candidate | — |
 | [Nary-ocr/nary-ocr-small](https://huggingface.co/Nary-ocr/nary-ocr-small) | 2026-12-15 | text-recognition | candidate | — |
+| [mlboydaisuke/Pleias-OCR-LiteRT](https://huggingface.co/mlboydaisuke/Pleias-OCR-LiteRT) | 2026-12-15 | text-recognition | candidate | — |
+| [lokeshe09/Qwen3.5-2B-SFT-ocr-formatting](https://huggingface.co/lokeshe09/Qwen3.5-2B-SFT-ocr-formatting) | 2026-12-15 | text-recognition | candidate | — |
 | [HarfStudio/Unlimited-OCR-2-GGUF](https://huggingface.co/HarfStudio/Unlimited-OCR-2-GGUF) | 2026-12-15 | text-recognition | candidate | — |
 | [enjalot/inkling-phase2-m2-slot25-int8-slot24base-ie-g2-ocrsafe-seg64](https://huggingface.co/enjalot/inkling-phase2-m2-slot25-int8-slot24base-ie-g2-ocrsafe-seg64) | 2026-12-15 | text-recognition | candidate | — |
 | [duc130406cp/fin-ocrfix-qwen3.5-0.8b](https://huggingface.co/duc130406cp/fin-ocrfix-qwen3.5-0.8b) | 2026-12-15 | text-recognition | candidate | — |

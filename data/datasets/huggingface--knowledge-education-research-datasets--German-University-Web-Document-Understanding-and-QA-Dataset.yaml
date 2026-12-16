@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset
+kind: dataset
+name: knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset
+released_at:
+  value: '2026-12-16'
+  precision: day
+added_at: '2026-12-16'
+last_verified_at: '2026-12-16'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tGerman University Web Document Understanding and QA Dataset\n\t\n\n\
+  This dataset contains German university webpage text covering course descriptions, application guidance,\
+  \ examination regulations, and international student guides, paired with tasks for eligibility assessment,\
+  \ deadline extraction, procedural explanation, and document question answering. It comprises 5,818 records\
+  \ and has a file size of 0.25 GB. Focused on academic German reading scenarios common among advanced\
+  \ learners… See the full description on the dataset page: https://huggingface.co/datasets/knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset."
+tasks:
+- document-vqa
+- document-parsing
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset
+  discovered_via: huggingface
+  discovered_at: '2026-12-16'
+  source_id: knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset
+  source_metadata:
+    repository_id: knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset
+    downloads: 0
+    likes: 0
+    query: document understanding
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: knowledge-education-research-datasets
+repository_id: knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset
+usage: []
+annotations: []
+access: unknown

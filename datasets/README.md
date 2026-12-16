@@ -4,6 +4,24 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [knowledge-education-research-datasets/Korean-University-and-Campus-Document-Understanding-Dataset](https://huggingface.co/datasets/knowledge-education-research-datasets/Korean-University-and-Campus-Document-Understanding-Dataset) | 2026-12-16 | document-parsing | candidate | 
+	
+		
+	
+	
+		Korean University and Campus Document Understanding Dataset
+	
+
+This dataset covers Korean university and campus documents, including course notices, registration instructions, scholarship announcements, dormitory rules, exam schedules, and club recruitment materials. It contains 4862 records and has a file size of 0.41 GB, with JSON entries pairing source documents and questions with structured answers and evidence-based explanations. It supports training and evaluation for campus… See the full description on the dataset page: https://huggingface.co/datasets/knowledge-education-research-datasets/Korean-University-and-Campus-Document-Understanding-Dataset. |
+| [knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset](https://huggingface.co/datasets/knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset) | 2026-12-16 | document-vqa, document-parsing | candidate | 
+	
+		
+	
+	
+		German University Web Document Understanding and QA Dataset
+	
+
+This dataset contains German university webpage text covering course descriptions, application guidance, examination regulations, and international student guides, paired with tasks for eligibility assessment, deadline extraction, procedural explanation, and document question answering. It comprises 5,818 records and has a file size of 0.25 GB. Focused on academic German reading scenarios common among advanced learners… See the full description on the dataset page: https://huggingface.co/datasets/knowledge-education-research-datasets/German-University-Web-Document-Understanding-and-QA-Dataset. |
 | [Mavigal/rag3-ocr-data](https://huggingface.co/datasets/Mavigal/rag3-ocr-data) | 2026-12-15 | text-recognition | candidate | — |
 | [emgena/ocr_table_cell_reading_order_sort_guard_teaser](https://huggingface.co/datasets/emgena/ocr_table_cell_reading_order_sort_guard_teaser) | 2026-12-15 | text-recognition | candidate | 
 	
