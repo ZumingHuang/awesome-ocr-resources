@@ -12,7 +12,7 @@ A structured and human-curated collection of OCR and Document AI resources. Auto
 
 | Category | Count | Description |
 | --- | ---: | --- |
-| [Papers](papers/README.md) | 395 | Research on OCR, document parsing, layout analysis, and document understanding |
+| [Papers](papers/README.md) | 396 | Research on OCR, document parsing, layout analysis, and document understanding |
 | [Models](models/README.md) | 1612 | Public model cards, weights, APIs, and official model releases |
 | [Datasets](datasets/README.md) | 660 | Training datasets and evaluation benchmarks |
 | [Codes](codes/README.md) | 292 | Notable OCR and Document AI codebases |

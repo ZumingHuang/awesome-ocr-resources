@@ -1,0 +1,66 @@
+schema_version: 1
+id: paper:arxiv:2507.18932
+kind: paper
+name: 'MMESGBench: Pioneering Multimodal Understanding and Complex Reasoning Benchmark for ESG Tasks'
+released_at:
+  value: '2025-07-25'
+  precision: day
+added_at: '2026-12-16'
+last_verified_at: '2026-12-16'
+summary: Environmental, Social, and Governance (ESG) reports are essential for evaluating sustainability
+  practices, ensuring regulatory compliance, and promoting financial transparency. However, these
+  documents are often lengthy, structurally diverse, and multimodal, comprising dense text, structured
+  tables, complex figures, and layout-dependent semantics. Existing AI systems often struggle to perform
+  reliable document-level reasoning in such settings, and no dedicated benchmark currently exists in ESG
+  domain. To fill the gap, we introduce MMESGBench, a first-of-its-kind benchmark dataset targeted to
+  evaluate multimodal understanding and complex reasoning across structurally diverse and multi-source
+  ESG documents. This dataset is constructed via a human-AI collaborative, multi-stage pipeline. First, a
+  multimodal LLM generates candidate question-answer (QA) pairs by jointly interpreting rich textual,
+  tabular, and visual information from layout-aware document pages. Second, an LLM verifies the semantic
+  accuracy, completeness, and reasoning complexity of each QA pair. This automated process is followed by
+  an expert-in-the-loop validation, where domain specialists validate and calibrate QA pairs to ensure
+  quality, relevance, and diversity. MMESGBench comprises 933 validated QA pairs derived from 45 ESG
+  documents, spanning across seven distinct document types and three major ESG source categories.
+  Questions are categorized as single-page, cross-page, or unanswerable, with each accompanied by
+  fine-grained multimodal evidence. Initial experiments validate that multimodal and retrieval-augmented
+  models substantially outperform text-only baselines, particularly on visually grounded and cross-page
+  tasks. MMESGBench is publicly available as an open-source dataset at
+  https://github.com/Zhanglei1103/MMESGBench.
+tasks:
+- document-vqa
+modalities:
+- image
+- text
+languages:
+- en
+links:
+  canonical: https://arxiv.org/abs/2507.18932
+  code: https://github.com/Zhanglei1103/MMESGBench
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2507.18932
+  discovered_via: pull-request
+  discovered_at: '2026-12-16'
+  source_id: '2507.18932'
+  source_metadata:
+    arxiv_id: '2507.18932'
+    doi: 10.1145/3746027.3758225
+  legacy_duplicates: []
+curation:
+  status: candidate
+authors:
+- Lei Zhang
+- Xin Zhou
+- Chaoyue He
+- Di Wang
+- Yi Wu
+- Hong Xu
+- Wei Liu
+- Chunyan Miao
+year: 2025
+venue: ACM MM
+publication_status: published
+arxiv_id: '2507.18932'
+doi: 10.1145/3746027.3758225
