@@ -349,6 +349,10 @@ Yongbin Choi, Yongwoo Song, Mujeen Sung
 Taiga Ikeda, Daisuke Miyashita, Jun Deguchi
 \[document-vqa\]
 
+**Label-Free Adaptation of Indic Printed OCR**
+Akash Manna, Radha Krishna Deshpande, Ajoy Mondal, C. V. Jawahar
+\[text-recognition\]
+
 **LayoutMamba: Efficient Document Layout Analysis with Hybrid Mamba-Transformer Networks**
 Kehua Chen, Mingyi Chen
 \[document-layout-analysis\]
