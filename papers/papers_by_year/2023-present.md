@@ -337,6 +337,10 @@ Alejandro Barón García, Feng Wang, Emilia Garcia Casademont, Han Xiao
 Tasmiad Hasan, Arafat Zaman Ratul, Sarker Sadman Saalim, S. M. Shah Nawaz Hossain, Khan Raiyan Ibne Reza, Sumaiya Tabassum Nimi
 \[document-vqa\]\[handwriting-recognition\]\[text-recognition\]
 
+**Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers**
+Sam Isac Aegerter, Lorenz K. Müller, Jiawei Zhuang, Lukas Cavigelli
+\[document-vqa\]
+
 **KoViDoRe: Korean Visual Document Retrieval**
 Yongbin Choi, Yongwoo Song, Mujeen Sung
 \[document-parsing\]
@@ -387,6 +391,10 @@ Jingping Zhu, Hongping Wang, Xiaoqi Li
 
 **Mobilizing the Archive: Bitext Extraction at Scale from Archival Documents for Extremely Low-resource Languages**
 Chutong Meng, Alec J. Bateman, Antonios Anastasopoulos
+\[text-recognition\]
+
+**Modular OCR Using Web Scraping Data**
+Guy Gisfan, Eli O. David, Nathan S. Netanyahu
 \[text-recognition\]
 
 **MUDDLE: Measuring Understanding of Documents under Distractor and Length Effects**

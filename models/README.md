@@ -4,10 +4,39 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [todo1111/drawing-ocr-reader-z29a](https://huggingface.co/todo1111/drawing-ocr-reader-z29a) | 2026-12-17 | text-recognition | candidate | — |
+| [tester2k2/OCRX1-SATRN-Small-VNLP-E50](https://huggingface.co/tester2k2/OCRX1-SATRN-Small-VNLP-E50) | 2026-12-17 | text-recognition | candidate | — |
+| [loom-draft/ggml-org-GLM-OCR-loom](https://huggingface.co/loom-draft/ggml-org-GLM-OCR-loom) | 2026-12-17 | text-recognition | candidate | — |
+| [BitesBytesLab/PP-OCRv6-Small-CoreML](https://huggingface.co/BitesBytesLab/PP-OCRv6-Small-CoreML) | 2026-12-17 | text-recognition | candidate | — |
+| [yasas/Unlimited-OCR-2-MLX-bf16](https://huggingface.co/yasas/Unlimited-OCR-2-MLX-bf16) | 2026-12-16 | text-recognition | candidate | — |
+| [yasas/Unlimited-OCR-2-MLX-8bit](https://huggingface.co/yasas/Unlimited-OCR-2-MLX-8bit) | 2026-12-16 | text-recognition | candidate | — |
+| [yasas/Unlimited-OCR-2-MLX-4bit](https://huggingface.co/yasas/Unlimited-OCR-2-MLX-4bit) | 2026-12-16 | text-recognition | candidate | — |
+| [xaphdev/chanpaai-lao-ocr](https://huggingface.co/xaphdev/chanpaai-lao-ocr) | 2026-12-16 | text-recognition | candidate | — |
+| [strangelab/MiniCPM-OCR-1.0-mmproj-Q5_K_M-GGUF](https://huggingface.co/strangelab/MiniCPM-OCR-1.0-mmproj-Q5_K_M-GGUF) | 2026-12-16 | text-recognition | candidate | — |
+| [sharonjunjun/Lingee-OCR](https://huggingface.co/sharonjunjun/Lingee-OCR) | 2026-12-16 | text-recognition | candidate | — |
+| [saai-sa/ATHR-OCR-v1](https://huggingface.co/saai-sa/ATHR-OCR-v1) | 2026-12-16 | text-recognition | candidate | — |
+| [S-ukhanov/RU-NCM-9-OCR](https://huggingface.co/S-ukhanov/RU-NCM-9-OCR) | 2026-12-16 | text-recognition | candidate | — |
+| [prithivMLmods/Stockmark-OCR-GGUF](https://huggingface.co/prithivMLmods/Stockmark-OCR-GGUF) | 2026-12-16 | text-recognition | candidate | — |
+| [patriciamarti/ocr-freeform-int4-2024](https://huggingface.co/patriciamarti/ocr-freeform-int4-2024) | 2026-12-16 | text-recognition | candidate | — |
+| [paiml/pleias-ocr-code-apr](https://huggingface.co/paiml/pleias-ocr-code-apr) | 2026-12-16 | text-recognition | candidate | — |
+| [nuvoid/radiance-unlimited-ocr-bf16](https://huggingface.co/nuvoid/radiance-unlimited-ocr-bf16) | 2026-12-16 | text-recognition | candidate | — |
+| [nakamura196/tonggu-ocr-gguf](https://huggingface.co/nakamura196/tonggu-ocr-gguf) | 2026-12-16 | text-recognition | candidate | — |
+| [mradermacher/Xiaomi-OCR-0-GGUF](https://huggingface.co/mradermacher/Xiaomi-OCR-0-GGUF) | 2026-12-16 | text-recognition | candidate | — |
+| [Methmii/sripage-surya-ocr2-handwritten](https://huggingface.co/Methmii/sripage-surya-ocr2-handwritten) | 2026-12-16 | handwriting-recognition, text-recognition | candidate | — |
+| [Loliyukie/my-paddle-ocr](https://huggingface.co/Loliyukie/my-paddle-ocr) | 2026-12-16 | text-recognition | candidate | — |
+| [ehzawad/chandra-ocr-2-GGUF](https://huggingface.co/ehzawad/chandra-ocr-2-GGUF) | 2026-12-16 | text-recognition | candidate | — |
+| [dekthedev/PP-OCRv5-mobile-rec-vi-synth-RK3588](https://huggingface.co/dekthedev/PP-OCRv5-mobile-rec-vi-synth-RK3588) | 2026-12-16 | text-recognition | candidate | — |
+| [defendrite/paddle-ocr](https://huggingface.co/defendrite/paddle-ocr) | 2026-12-16 | text-recognition | candidate | — |
+| [byte-ai-sa/ByteAI-OCR-NANO](https://huggingface.co/byte-ai-sa/ByteAI-OCR-NANO) | 2026-12-16 | text-recognition | candidate | — |
+| [BitesBytesLab/Surya-OCR-2.5-CoreML](https://huggingface.co/BitesBytesLab/Surya-OCR-2.5-CoreML) | 2026-12-16 | text-recognition | candidate | — |
+| [bartvanvulpen/qwen3.5-0.8b-lpcnr-ocr](https://huggingface.co/bartvanvulpen/qwen3.5-0.8b-lpcnr-ocr) | 2026-12-16 | text-recognition | candidate | — |
+| [aziz9788/BASR-OCR-v1-assets](https://huggingface.co/aziz9788/BASR-OCR-v1-assets) | 2026-12-16 | text-recognition | candidate | — |
+| [anrihaglund/hayai-ocr-v2.7-supernova](https://huggingface.co/anrihaglund/hayai-ocr-v2.7-supernova) | 2026-12-16 | text-recognition | candidate | — |
 | [whuanle/Maomi-OCR-CPU](https://huggingface.co/whuanle/Maomi-OCR-CPU) | 2026-12-15 | text-recognition | candidate | — |
 | [todo1111/drawing-ocr-reader-z27](https://huggingface.co/todo1111/drawing-ocr-reader-z27) | 2026-12-15 | text-recognition | candidate | — |
 | [nickoo004/deepseek-ocr2-karakalpak-merged](https://huggingface.co/nickoo004/deepseek-ocr2-karakalpak-merged) | 2026-12-15 | text-recognition | candidate | — |
 | [Nary-ocr/nary-ocr-small](https://huggingface.co/Nary-ocr/nary-ocr-small) | 2026-12-15 | text-recognition | candidate | — |
+| [Jata-AI/jata-ocr-mini](https://huggingface.co/Jata-AI/jata-ocr-mini) | 2026-12-15 | text-recognition | candidate | — |
 | [HarfStudio/Unlimited-OCR-2-GGUF](https://huggingface.co/HarfStudio/Unlimited-OCR-2-GGUF) | 2026-12-15 | text-recognition | candidate | — |
 | [enjalot/inkling-phase2-m2-slot25-int8-slot24base-ie-g2-ocrsafe-seg64](https://huggingface.co/enjalot/inkling-phase2-m2-slot25-int8-slot24base-ie-g2-ocrsafe-seg64) | 2026-12-15 | text-recognition | candidate | — |
 | [duc130406cp/fin-ocrfix-qwen3.5-0.8b](https://huggingface.co/duc130406cp/fin-ocrfix-qwen3.5-0.8b) | 2026-12-15 | text-recognition | candidate | — |
@@ -22,6 +51,7 @@
 | [mradermacher/Ultimate-OCR-6-Autocorrect-GGUF](https://huggingface.co/mradermacher/Ultimate-OCR-6-Autocorrect-GGUF) | 2026-12-14 | text-recognition | candidate | — |
 | [medalion-tech/pl-ocr-quality-gate](https://huggingface.co/medalion-tech/pl-ocr-quality-gate) | 2026-12-14 | text-recognition | candidate | — |
 | [Kotomiya07/sumi-ocr-web](https://huggingface.co/Kotomiya07/sumi-ocr-web) | 2026-12-14 | text-recognition | candidate | — |
+| [klaracase/beleg-ocr-0.8b](https://huggingface.co/klaracase/beleg-ocr-0.8b) | 2026-12-14 | text-recognition | candidate | — |
 | [iapp/OpenThai2.2-OCR-Markdown-20261127-GGUF](https://huggingface.co/iapp/OpenThai2.2-OCR-Markdown-20261127-GGUF) | 2026-12-14 | text-recognition | candidate | — |
 | [excpt/GLM-OCR-FP8](https://huggingface.co/excpt/GLM-OCR-FP8) | 2026-12-14 | text-recognition | candidate | — |
 | [duc130406cp/fin-ocrfix-byt5-base](https://huggingface.co/duc130406cp/fin-ocrfix-byt5-base) | 2026-12-14 | text-recognition | candidate | — |
@@ -62,6 +92,7 @@
 | [Ramkan7/DeepSeek-OCR-2-Indic](https://huggingface.co/Ramkan7/DeepSeek-OCR-2-Indic) | 2026-12-11 | handwriting-recognition, text-recognition | candidate | — |
 | [Ramkan7/DeepSeek-OCR-2-Hindi](https://huggingface.co/Ramkan7/DeepSeek-OCR-2-Hindi) | 2026-12-11 | text-recognition | candidate | — |
 | [prithivMLmods/chandra-ocr-2-XL-GGUF](https://huggingface.co/prithivMLmods/chandra-ocr-2-XL-GGUF) | 2026-12-11 | text-recognition | candidate | — |
+| [prithivMLmods/chandra-ocr-2-IQ-GGUF](https://huggingface.co/prithivMLmods/chandra-ocr-2-IQ-GGUF) | 2026-12-11 | text-recognition | candidate | — |
 | [OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms](https://huggingface.co/OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms) | 2026-12-11 | text-recognition | candidate | — |
 | [minhcomscihcmut/qwen3-vl-2b-ocr-lora-v5](https://huggingface.co/minhcomscihcmut/qwen3-vl-2b-ocr-lora-v5) | 2026-12-11 | text-recognition | candidate | — |
 | [mahiru0612/mini-ocr-qwen3vl-2b-v4-ablation_p1_5050](https://huggingface.co/mahiru0612/mini-ocr-qwen3vl-2b-v4-ablation_p1_5050) | 2026-12-11 | text-recognition | candidate | — |
