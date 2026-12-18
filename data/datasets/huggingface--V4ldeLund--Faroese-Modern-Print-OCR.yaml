@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:V4ldeLund/Faroese-Modern-Print-OCR
+kind: dataset
+name: V4ldeLund/Faroese-Modern-Print-OCR
+released_at:
+  value: '2026-12-17'
+  precision: day
+added_at: '2026-12-18'
+last_verified_at: '2026-12-18'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tFaroese Modern Print OCR\n\t\n\nThe test set pairs 24 full-page images\
+  \ with Faroese transcriptions. It covers three body pages from each of eight articles in Fróðskaparrit,\
+  \ volumes 71 (2025) and 72 (2026).\nEach row has a page ID (id), a 300 dpi page image (image) and its\
+  \ transcription (text). For example, frit-901-p98 is printed page 98 of article 901. Transcriptions\
+  \ include the running header, body text and page number.\nfrom datasets import load_dataset\n\npages\
+  \ =… See the full description on the dataset page: https://huggingface.co/datasets/V4ldeLund/Faroese-Modern-Print-OCR."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/V4ldeLund/Faroese-Modern-Print-OCR
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/V4ldeLund/Faroese-Modern-Print-OCR
+  discovered_via: huggingface
+  discovered_at: '2026-12-18'
+  source_id: V4ldeLund/Faroese-Modern-Print-OCR
+  source_metadata:
+    repository_id: V4ldeLund/Faroese-Modern-Print-OCR
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: V4ldeLund
+repository_id: V4ldeLund/Faroese-Modern-Print-OCR
+usage: []
+annotations: []
+access: unknown
