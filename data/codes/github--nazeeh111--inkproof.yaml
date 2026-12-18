@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:nazeeh111/inkproof
+kind: code
+name: nazeeh111/inkproof
+released_at:
+  value: '2026-12-17'
+  precision: day
+added_at: '2026-12-18'
+last_verified_at: '2026-12-18'
+summary: Local-first OCR transcription verification with pixel-level counterfactuals, replayable evidence, and a public numerical-table benchmark.
+tasks:
+- benchmark
+- table-recognition
+- text-recognition
+modalities:
+- scanned-document
+- table
+languages:
+- en
+links:
+  canonical: https://github.com/nazeeh111/inkproof
+license:
+  name: Apache-2.0
+relations: []
+provenance:
+  canonical_source: https://github.com/nazeeh111/inkproof
+  discovered_via: github
+  discovered_at: '2026-12-18'
+  source_id: R_kgDOWWtoqw
+  source_metadata:
+    repository: nazeeh111/inkproof
+    stars: 0
+    language: Python
+    archived: false
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: nazeeh111/inkproof
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active
