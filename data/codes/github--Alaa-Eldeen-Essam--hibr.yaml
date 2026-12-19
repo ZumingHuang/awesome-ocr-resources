@@ -1,0 +1,44 @@
+schema_version: 1
+id: code:github:Alaa-Eldeen-Essam/hibr
+kind: code
+name: Alaa-Eldeen-Essam/hibr
+released_at:
+  value: '2026-12-17'
+  precision: day
+added_at: '2026-12-19'
+last_verified_at: '2026-12-19'
+summary: 'Like Ollama, but for OCR: pull, run and compare 25+ local OCR engines and models (Tesseract, PaddleOCR,
+  EasyOCR, Surya, GGUF vision models such as GLM-OCR and dots.ocr) in every language, through a CLI, REST API,
+  Python library and desktop app.'
+tasks:
+- text-recognition
+- document-parsing
+- table-recognition
+modalities:
+- image
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Alaa-Eldeen-Essam/hibr
+license:
+  name: Apache-2.0
+relations: []
+provenance:
+  canonical_source: https://github.com/Alaa-Eldeen-Essam/hibr
+  discovered_via: project-authorized-self-submission
+  discovered_at: '2026-12-19'
+  source_id: R_kgDOWXNHyA
+  source_metadata:
+    repository: Alaa-Eldeen-Essam/hibr
+    language: Python
+    archived: false
+  legacy_duplicates: []
+curation:
+  status: candidate
+repository: Alaa-Eldeen-Essam/hibr
+landmark: false
+programming_languages:
+- Python
+- TypeScript
+- Rust
+maintenance_status: active
