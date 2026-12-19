@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Mwelsherbiny/qwen3-vl-8b-ocr-lora-merged
+kind: model
+name: Mwelsherbiny/qwen3-vl-8b-ocr-lora-merged
+released_at:
+  value: '2026-12-17'
+  precision: day
+added_at: '2026-12-19'
+last_verified_at: '2026-12-19'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Mwelsherbiny/qwen3-vl-8b-ocr-lora-merged
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Mwelsherbiny/qwen3-vl-8b-ocr-lora-merged
+  discovered_via: huggingface
+  discovered_at: '2026-12-19'
+  source_id: Mwelsherbiny/qwen3-vl-8b-ocr-lora-merged
+  source_metadata:
+    repository_id: Mwelsherbiny/qwen3-vl-8b-ocr-lora-merged
+    downloads: 25
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: Mwelsherbiny
+repository_id: Mwelsherbiny/qwen3-vl-8b-ocr-lora-merged
+deployment: []
