@@ -12,15 +12,16 @@ A structured and human-curated collection of OCR and Document AI resources. Auto
 
 | Category | Count | Description |
 | --- | ---: | --- |
-| [Papers](papers/README.md) | 398 | Research on OCR, document parsing, layout analysis, and document understanding |
-| [Models](models/README.md) | 1643 | Public model cards, weights, APIs, and official model releases |
-| [Datasets](datasets/README.md) | 663 | Training datasets and evaluation benchmarks |
+| [Papers](papers/README.md) | 399 | Research on OCR, document parsing, layout analysis, and document understanding |
+| [Models](models/README.md) | 1664 | Public model cards, weights, APIs, and official model releases |
+| [Datasets](datasets/README.md) | 671 | Training datasets and evaluation benchmarks |
 | [Codes](codes/README.md) | 292 | Notable OCR and Document AI codebases |
 | [Skills](skills/README.md) | 320 | Installable agent skills for OCR and document workflows |
 | [Platforms](platforms/README.md) | 2 | Domestic and international OCR platforms and services |
 
 ## Latest Updates
 
+- [2026-12-19](updates/2026/2026-12-19.md)
 - [2026-12-17](updates/2026/2026-12-17.md)
 - [2026-12-15](updates/2026/2026-12-15.md)
 - [2026-12-14](updates/2026/2026-12-14.md)
@@ -30,7 +31,6 @@ A structured and human-curated collection of OCR and Document AI resources. Auto
 - [2026-12-09](updates/2026/2026-12-09.md)
 - [2026-12-08](updates/2026/2026-12-08.md)
 - [2026-12-05](updates/2026/2026-12-05.md)
-- [2026-12-04](updates/2026/2026-12-04.md)
 
 ## Maintenance
 
