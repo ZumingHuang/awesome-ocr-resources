@@ -1,0 +1,55 @@
+schema_version: 1
+id: paper:arxiv:2612.28429
+kind: paper
+name: Label-Free Adaptation of Indic Printed OCR
+released_at:
+  value: '2026-12-17'
+  precision: day
+added_at: '2026-12-20'
+last_verified_at: '2026-12-20'
+summary: Optical Character Recognition (OCR) for Indic scripts faces severe performance drops when models
+  are deployed in domains with unseen fonts, degraded print quality, or complex background common in historical
+  and low-resource archives. Annotating new data for each domain is costly and often impractical. We present
+  a label-free adaptation framework for Indic printed OCR requiring zero manual annotations. Our method
+  uses an iterative semi-supervised training pipeline, starting from a pre-trained OCR model and refining
+  it with high-confidence pseudo-labels from large unlabeled word-image corpora. A confidence-based selection
+  mechanism filters noisy predictions, enabling effective domain adaptation even under heavy image degradation.
+  Our adapted OCR demonstrates superior performance on degraded, historically significant documents featuring
+  diverse printed fonts and multiple Indic languages. The proposed approach enables scalable and efficient
+  OCR adaptation across varied domains and archive conditions by eliminating the need for manual annotations.
+  It is particularly suited for large-scale digitization projects in multilingual, resource-constrained
+  settings. All code and models will be publicly released to foster further research and real-world adoption.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.28429
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.28429
+  discovered_via: arxiv
+  discovered_at: '2026-12-20'
+  source_id: '2612.28429'
+  source_metadata:
+    arxiv_id: '2612.28429'
+    doi: 10.1145/3774521.377453
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Akash Manna
+- Radha Krishna Deshpande
+- Ajoy Mondal
+- C. V. Jawahar
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.28429'
+doi: 10.1145/3774521.377453

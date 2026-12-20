@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:docling-project/doclang-synth-ocr
+kind: dataset
+name: docling-project/doclang-synth-ocr
+released_at:
+  value: '2026-12-17'
+  precision: day
+added_at: '2026-12-20'
+last_verified_at: '2026-12-20'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tSYNTH-OCR (DocLang)\n\t\n\nThis conversion of PleIAs/SYNTH-OCR\ncontains\
+  \ 104,973 pages in the original train split.\nEach row contains a DocLang 0.12 document in dclg, its\
+  \ original page\nimage as a Hugging Face Image in image, and the source metadata and\nannotation columns,\
+  \ including page_id. Locations are normalized to a\n512 × 512 grid using the source image dimensions.\
+  \ Text regions store geometry\nat block level, with a quad fitted to their source lines when possible.\
+  \ Matched\nheadings… See the full description on the dataset page: https://huggingface.co/datasets/docling-project/doclang-synth-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/docling-project/doclang-synth-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/docling-project/doclang-synth-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-20'
+  source_id: docling-project/doclang-synth-ocr
+  source_metadata:
+    repository_id: docling-project/doclang-synth-ocr
+    downloads: 791
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: docling-project
+repository_id: docling-project/doclang-synth-ocr
+usage: []
+annotations: []
+access: unknown

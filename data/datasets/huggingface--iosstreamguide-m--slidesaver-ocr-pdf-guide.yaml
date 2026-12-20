@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:iosstreamguide-m/slidesaver-ocr-pdf-guide
+kind: dataset
+name: iosstreamguide-m/slidesaver-ocr-pdf-guide
+released_at:
+  value: '2026-12-19'
+  precision: day
+added_at: '2026-12-20'
+last_verified_at: '2026-12-20'
+summary: "\n\n\t\n\t\t\n\t\n\t\n\t\tSlideSaver: OCR PDF Guide\n\t\n\n\nDisclosure: This guide is affiliated\
+  \ with SlideSaver and contains a promotional link to its OCR PDF tool.\n\nMake a scanned PDF searchable\
+  \ with the OCR PDF tool. Optical character recognition reads the text in page images so you can search,\
+  \ copy, and quote from scans that were only pictures before.\n\n\t\n\t\t\n\t\n\t\n\t\tHow to use it\n\
+  \t\n\n\nAdd the scanned PDF.\nPick the document language if the tool asks for one.\nRun OCR and wait\
+  \ for every page to be read.\nDownload… See the full description on the dataset page: https://huggingface.co/datasets/iosstreamguide-m/slidesaver-ocr-pdf-guide."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/iosstreamguide-m/slidesaver-ocr-pdf-guide
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/iosstreamguide-m/slidesaver-ocr-pdf-guide
+  discovered_via: huggingface
+  discovered_at: '2026-12-20'
+  source_id: iosstreamguide-m/slidesaver-ocr-pdf-guide
+  source_metadata:
+    repository_id: iosstreamguide-m/slidesaver-ocr-pdf-guide
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: iosstreamguide-m
+repository_id: iosstreamguide-m/slidesaver-ocr-pdf-guide
+usage: []
+annotations: []
+access: unknown

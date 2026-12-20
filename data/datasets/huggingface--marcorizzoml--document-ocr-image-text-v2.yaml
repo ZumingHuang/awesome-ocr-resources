@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:marcorizzoml/document-ocr-image-text-v2
+kind: dataset
+name: marcorizzoml/document-ocr-image-text-v2
+released_at:
+  value: '2026-12-18'
+  precision: day
+added_at: '2026-12-20'
+last_verified_at: '2026-12-20'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tDocument OCR Image Text Data Notes\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset\
+  \ summary\n\t\n\nThis repository contains a preparation pipeline and a small metadata sample for Document\
+  \ OCR work with Image Text inputs. It does not claim to be a complete benchmark release; the loader\
+  \ documents how source data is normalized and validated.\n\n\t\n\t\t\n\t\n\t\n\t\tIncluded material\n\
+  \t\n\n\nprepare.py — loading, cleaning, and split preparation code.\ndataset_infos.json — schema and\
+  \ split metadata.\nmetadata_sample.jsonl — small… See the full description on the dataset page: https://huggingface.co/datasets/marcorizzoml/document-ocr-image-text-v2."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/marcorizzoml/document-ocr-image-text-v2
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/marcorizzoml/document-ocr-image-text-v2
+  discovered_via: huggingface
+  discovered_at: '2026-12-20'
+  source_id: marcorizzoml/document-ocr-image-text-v2
+  source_metadata:
+    repository_id: marcorizzoml/document-ocr-image-text-v2
+    downloads: 29
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: marcorizzoml
+repository_id: marcorizzoml/document-ocr-image-text-v2
+usage: []
+annotations: []
+access: unknown

@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:solpbc/solstone-ocr-burmese
+kind: model
+name: solpbc/solstone-ocr-burmese
+released_at:
+  value: '2026-12-20'
+  precision: day
+added_at: '2026-12-20'
+last_verified_at: '2026-12-20'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/solpbc/solstone-ocr-burmese
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/solpbc/solstone-ocr-burmese
+  discovered_via: huggingface
+  discovered_at: '2026-12-20'
+  source_id: solpbc/solstone-ocr-burmese
+  source_metadata:
+    repository_id: solpbc/solstone-ocr-burmese
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: solpbc
+repository_id: solpbc/solstone-ocr-burmese
+deployment: []

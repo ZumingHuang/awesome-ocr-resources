@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:BDRC/tibetan-ocr-synthetic-v6
+kind: dataset
+name: BDRC/tibetan-ocr-synthetic-v6
+released_at:
+  value: '2026-12-16'
+  precision: day
+added_at: '2026-12-20'
+last_verified_at: '2026-12-20'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tTibetan OCR synthetic pages, version 6 (BECSynthetic_06)\n\t\n\n39,889\
+  \ synthetic Tibetan page images with page-level transcriptions, created by the Buddhist Digital\nResource\
+  \ Center (BDRC) for the BDRC Etext Corpus project. Text comes from the\nOpenPecha BoCorpus; fonts and\
+  \ rendering code are in\nthe OpenPecha Tibetan Fonts repository. Version 5 is\nBDRC/tibetan-ocr-synthetic.\n\
+  Licence: CC0 1.0.\n\n\t\n\t\t\n\t\n\t\n\t\tSplits\n\t\n\nSplits are by font: each of the 165 fonts appears\
+  \ in only one split.… See the full description on the dataset page: https://huggingface.co/datasets/BDRC/tibetan-ocr-synthetic-v6."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/BDRC/tibetan-ocr-synthetic-v6
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/BDRC/tibetan-ocr-synthetic-v6
+  discovered_via: huggingface
+  discovered_at: '2026-12-20'
+  source_id: BDRC/tibetan-ocr-synthetic-v6
+  source_metadata:
+    repository_id: BDRC/tibetan-ocr-synthetic-v6
+    downloads: 63
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: BDRC
+repository_id: BDRC/tibetan-ocr-synthetic-v6
+usage: []
+annotations: []
+access: unknown
