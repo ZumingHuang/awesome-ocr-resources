@@ -1,0 +1,18 @@
+schema_version: 1
+id: platform:xtraocr:xtra-ocr-api
+kind: platform
+name: xtra-ocr
+released_at: {value: 2026-12, precision: month}
+added_at: 2026-12-20
+last_verified_at: 2026-12-20
+summary: "Hosted API that converts PDFs, scans and images to Markdown, with text and word positions, for LLM and RAG pipelines. Self-serve API key, free tier of 200 pages per month, then 1 USD per 1,000 pages. Documents are not stored after processing."
+tasks: [document-parsing, text-recognition]
+modalities: []
+languages: []
+links: {canonical: "https://xtraocr.com", homepage: "https://xtraocr.com", documentation: "https://xtraocr.com/docs"}
+license: {name: NOASSERTION}
+provenance: {canonical_source: "https://xtraocr.com", discovered_via: project-authorized-self-submission, discovered_at: 2026-12-20, source_metadata: {evidence: "https://xtraocr.com/v1/pricing", disclosure: "Submitted from the xtra-ocr team account; no third-party API calls were made."}}
+curation: {status: candidate}
+provider: xtra-ocr
+regions: [Global]
+delivery_modes: [api]
