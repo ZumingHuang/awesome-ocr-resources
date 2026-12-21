@@ -230,7 +230,7 @@
 | [nutszebra/ocr](https://huggingface.co/nutszebra/ocr) | 2026-12-04 | text-recognition | candidate | — |
 | [mradermacher/Uzhi-OCR-Luma-3.1-GGUF](https://huggingface.co/mradermacher/Uzhi-OCR-Luma-3.1-GGUF) | 2026-12-04 | text-recognition | candidate | — |
 | [koleslena/sanskrit-ocr-corrector](https://huggingface.co/koleslena/sanskrit-ocr-corrector) | 2026-12-04 | text-recognition | candidate | — |
-| [iw4p/ketab-ocr](https://huggingface.co/iw4p/ketab-ocr) | 2026-12-04 | text-recognition | candidate | — |
+| [iw4p/ketab-ocr](https://huggingface.co/iw4p/ketab-ocr) | 2026-12-04 | text-recognition, text-detection, document-layout-analysis, table-recognition | candidate | ONNX models of Ketab OCR (Persian text-line reader, line detector, layout, table and couplet models), with benchmarks against the printed page. |
 | [ememdev/emem-indic-ocr-v1-split](https://huggingface.co/ememdev/emem-indic-ocr-v1-split) | 2026-12-04 | text-recognition | candidate | — |
 | [ememdev/emem-indic-ocr-v1](https://huggingface.co/ememdev/emem-indic-ocr-v1) | 2026-12-04 | text-recognition | candidate | — |
 | [Celarvel/BetterRecall-OCR-1.0-Lite](https://huggingface.co/Celarvel/BetterRecall-OCR-1.0-Lite) | 2026-12-04 | text-recognition | candidate | — |
