@@ -17,7 +17,7 @@ A structured and human-curated collection of OCR and Document AI resources. Auto
 | [Datasets](datasets/README.md) | 663 | Training datasets and evaluation benchmarks |
 | [Codes](codes/README.md) | 294 | Notable OCR and Document AI codebases |
 | [Skills](skills/README.md) | 320 | Installable agent skills for OCR and document workflows |
-| [Platforms](platforms/README.md) | 2 | Domestic and international OCR platforms and services |
+| [Platforms](platforms/README.md) | 3 | Domestic and international OCR platforms and services |
 
 ## Latest Updates
 
