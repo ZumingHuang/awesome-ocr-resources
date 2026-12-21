@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:strangelab/Waraqa-Arabic-Book-OCR-Compact-ONNX
+kind: model
+name: strangelab/Waraqa-Arabic-Book-OCR-Compact-ONNX
+released_at:
+  value: '2026-12-18'
+  precision: day
+added_at: '2026-12-21'
+last_verified_at: '2026-12-21'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/strangelab/Waraqa-Arabic-Book-OCR-Compact-ONNX
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/strangelab/Waraqa-Arabic-Book-OCR-Compact-ONNX
+  discovered_via: huggingface
+  discovered_at: '2026-12-21'
+  source_id: strangelab/Waraqa-Arabic-Book-OCR-Compact-ONNX
+  source_metadata:
+    repository_id: strangelab/Waraqa-Arabic-Book-OCR-Compact-ONNX
+    downloads: 31
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 92
+provider: strangelab
+repository_id: strangelab/Waraqa-Arabic-Book-OCR-Compact-ONNX
+deployment: []

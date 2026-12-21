@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:mojtabazarrrreh/industrial-seven-segment-ocr
+kind: dataset
+name: mojtabazarrrreh/industrial-seven-segment-ocr
+released_at:
+  value: '2026-12-20'
+  precision: day
+added_at: '2026-12-21'
+last_verified_at: '2026-12-21'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tIndustrial Seven-Segment OCR\n\t\n\nReading numerical displays in real-world\
+  \ industrial environments.\n   \n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nIndustrial Seven-Segment OCR\
+  \ is an image-to-text dataset designed for recognizing numerical readings from seven-segment displays\
+  \ used in industrial equipment.\nUnlike synthetic digit datasets, this collection focuses on real-world\
+  \ visual conditions encountered on factory floors, where differences in display appearance, illumination,\
+  \ viewing angle, image… See the full description on the dataset page: https://huggingface.co/datasets/mojtabazarrrreh/industrial-seven-segment-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/mojtabazarrrreh/industrial-seven-segment-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/mojtabazarrrreh/industrial-seven-segment-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-21'
+  source_id: mojtabazarrrreh/industrial-seven-segment-ocr
+  source_metadata:
+    repository_id: mojtabazarrrreh/industrial-seven-segment-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: mojtabazarrrreh
+repository_id: mojtabazarrrreh/industrial-seven-segment-ocr
+usage: []
+annotations: []
+access: unknown

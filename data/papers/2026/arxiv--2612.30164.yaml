@@ -1,0 +1,63 @@
+schema_version: 1
+id: paper:arxiv:2612.30164
+kind: paper
+name: 'DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling'
+released_at:
+  value: '2026-12-18'
+  precision: day
+added_at: '2026-12-21'
+last_verified_at: '2026-12-21'
+summary: While autoregressive (AR) Multimodal Large Language Models (MLLMs) excel at complex document-to-markup
+  generation, their sequential decoding causes severe latency. Conversely, existing parallel and diffusion-based
+  methods accelerate inference but often struggle to maintain strict structural dependencies, resulting
+  in significantly higher parsing errors. To bridge this gap, we propose DARL (Diffusion AutoRegression
+  with Look-ahead), a novel hybrid decoding framework. DARL introduces a Sliding Diffusion Block (SDB)
+  that maintains a verified AR prefix for strict syntactic correctness while speculatively generating
+  a localized window of future tokens in parallel. To optimize these discrete diffusion trajectories,
+  we introduce Online Monte Carlo Trajectory Generation (OMTG) and Diffusion Trajectory Preference Optimization
+  (DTPO). OMTG dynamically samples candidate paths based on the model's real-time state, effectively mitigating
+  the exposure bias inherent in static heuristics. DTPO integrates immediate and look-ahead rewards to
+  optimize current accuracy and facilitate future correctness, ensuring stable and rapid convergence of
+  the predictive trajectory space. Experiments on OmniDocBench-1.5 and olmOCR-Bench demonstrate that DARL
+  establishes a new Pareto frontier in document parsing. It achieves up to a 2.3x speedup while matching
+  or exceeding the state-of-the-art accuracy of AR baselines. The code and model are available at https://github.com/SCUT-DLVCLab/DARL.
+tasks:
+- document-parsing
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.30164
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.30164
+  discovered_via: arxiv
+  discovered_at: '2026-12-21'
+  source_id: '2612.30164'
+  source_metadata:
+    arxiv_id: '2612.30164'
+    doi: null
+    query: all:"document parsing"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Wentao Yang
+- Yongxin Shi
+- Rui Tang
+- Peirong Zhang
+- Shihang Wu
+- Huiguo He
+- Zheng Huang
+- Dezhi Peng
+- Minghui Liao
+- Lianwen Jin
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.30164'

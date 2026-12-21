@@ -4,6 +4,34 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [todo1111/drawing-ocr-reader-z38](https://huggingface.co/todo1111/drawing-ocr-reader-z38) | 2026-12-21 | text-recognition | candidate | — |
+| [queuedog/Unlimited-OCR-oQ8e](https://huggingface.co/queuedog/Unlimited-OCR-oQ8e) | 2026-12-21 | text-recognition | candidate | — |
+| [ntun1203/moncrnn128-ocr](https://huggingface.co/ntun1203/moncrnn128-ocr) | 2026-12-21 | text-recognition | candidate | — |
+| [Bharath0209/PP-OCR-GGUF](https://huggingface.co/Bharath0209/PP-OCR-GGUF) | 2026-12-21 | text-recognition | candidate | — |
+| [zoria-lm/Zoria-OCR](https://huggingface.co/zoria-lm/Zoria-OCR) | 2026-12-20 | handwriting-recognition, text-recognition | candidate | — |
+| [Xylolabs/Unlimited-OCR-2-QC](https://huggingface.co/Xylolabs/Unlimited-OCR-2-QC) | 2026-12-20 | text-recognition | candidate | — |
+| [Xylolabs/MiniCPM-OCR-1.0-GGUF](https://huggingface.co/Xylolabs/MiniCPM-OCR-1.0-GGUF) | 2026-12-20 | text-recognition | candidate | — |
+| [thearatheara/PP-OCRv5-Mobile-Khmer-Handwritten](https://huggingface.co/thearatheara/PP-OCRv5-Mobile-Khmer-Handwritten) | 2026-12-20 | handwriting-recognition, text-recognition | candidate | — |
+| [super-blimp/lab6-ocr](https://huggingface.co/super-blimp/lab6-ocr) | 2026-12-20 | text-recognition | candidate | — |
+| [strangelab/MiniCPM-OCR-Jev-mmproj-Q5_K_M-GGUF](https://huggingface.co/strangelab/MiniCPM-OCR-Jev-mmproj-Q5_K_M-GGUF) | 2026-12-20 | text-recognition | candidate | — |
+| [solpbc/solstone-ocr-burmese](https://huggingface.co/solpbc/solstone-ocr-burmese) | 2026-12-20 | text-recognition | candidate | — |
+| [sheoth/apparens-ocr-models](https://huggingface.co/sheoth/apparens-ocr-models) | 2026-12-20 | text-recognition | candidate | — |
+| [rwx9032/Genshin-PP-OCRv6-small-rec](https://huggingface.co/rwx9032/Genshin-PP-OCRv6-small-rec) | 2026-12-20 | text-recognition | candidate | — |
+| [rootxsu/surya-ocr-burmese-8bit-MLX](https://huggingface.co/rootxsu/surya-ocr-burmese-8bit-MLX) | 2026-12-20 | text-recognition | candidate | — |
+| [rootxsu/surya-ocr-burmese-8bit-GGUF](https://huggingface.co/rootxsu/surya-ocr-burmese-8bit-GGUF) | 2026-12-20 | text-recognition | candidate | — |
+| [pardis-studio/ocr](https://huggingface.co/pardis-studio/ocr) | 2026-12-20 | text-recognition | candidate | — |
+| [Okoge-keys/ocr_compare](https://huggingface.co/Okoge-keys/ocr_compare) | 2026-12-20 | text-recognition | candidate | — |
+| [NikitHamal/glyph-ocr](https://huggingface.co/NikitHamal/glyph-ocr) | 2026-12-20 | handwriting-recognition, text-recognition | candidate | — |
+| [mojtabazarrrreh/PP-OCRv6-Medium-Industrial](https://huggingface.co/mojtabazarrrreh/PP-OCRv6-Medium-Industrial) | 2026-12-20 | text-recognition | candidate | — |
+| [buddhist-nlp/mitra-sanskrit-ocr-htr](https://huggingface.co/buddhist-nlp/mitra-sanskrit-ocr-htr) | 2026-12-20 | text-recognition | candidate | — |
+| [vamskrish/shamverse-native-vision-ocr](https://huggingface.co/vamskrish/shamverse-native-vision-ocr) | 2026-12-19 | text-recognition | candidate | — |
+| [nakamura196/tonggu-ocr-layout-onnx](https://huggingface.co/nakamura196/tonggu-ocr-layout-onnx) | 2026-12-19 | text-recognition | candidate | — |
+| [cruziii/ppocr-historical-ocr-onnx](https://huggingface.co/cruziii/ppocr-historical-ocr-onnx) | 2026-12-19 | text-recognition | candidate | — |
+| [chartreuse-verte/myna-ocr-min](https://huggingface.co/chartreuse-verte/myna-ocr-min) | 2026-12-19 | text-recognition | candidate | — |
+| [tuliovianna/chess-book-ocr](https://huggingface.co/tuliovianna/chess-book-ocr) | 2026-12-18 | text-recognition | candidate | — |
+| [strangelab/Waraqa-Arabic-Book-OCR-Compact-ONNX](https://huggingface.co/strangelab/Waraqa-Arabic-Book-OCR-Compact-ONNX) | 2026-12-18 | text-recognition | candidate | — |
+| [garfunkul/vintage-ocr-lightonocr3-0.8b](https://huggingface.co/garfunkul/vintage-ocr-lightonocr3-0.8b) | 2026-12-18 | text-recognition | candidate | — |
+| [garfunkul/vintage-ocr-chandra2-fp8](https://huggingface.co/garfunkul/vintage-ocr-chandra2-fp8) | 2026-12-18 | text-recognition | candidate | — |
 | [todo1111/drawing-ocr-reader-z29a](https://huggingface.co/todo1111/drawing-ocr-reader-z29a) | 2026-12-17 | text-recognition | candidate | — |
 | [tester2k2/OCRX1-SATRN-Small-VNLP-E50](https://huggingface.co/tester2k2/OCRX1-SATRN-Small-VNLP-E50) | 2026-12-17 | text-recognition | candidate | — |
 | [loom-draft/ggml-org-GLM-OCR-loom](https://huggingface.co/loom-draft/ggml-org-GLM-OCR-loom) | 2026-12-17 | text-recognition | candidate | — |

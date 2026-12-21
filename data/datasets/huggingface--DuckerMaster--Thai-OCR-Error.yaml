@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:DuckerMaster/Thai-OCR-Error
+kind: dataset
+name: DuckerMaster/Thai-OCR-Error
+released_at:
+  value: '2026-12-19'
+  precision: day
+added_at: '2026-12-21'
+last_verified_at: '2026-12-21'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tThai-OCR-Error: Authentic Thai OCR Error Restoration Dataset (4,000\
+  \ Pairs)\n\t\n\nThai-OCR-Error is a curated dataset of 4,000 authentic Thai OCR error-correction line\
+  \ pairs, extracted and aligned from real scanned document images in typhoon-ai/ThaiOCRBench using the\
+  \ iapp/OpenThai2.0-OCR-Text engine. It is specifically designed to train and benchmark byte-level and\
+  \ character-level models for Thai Post-OCR Error Restoration across four high-value enterprise domains:\
+  \ Government, Finance… See the full description on the dataset page: https://huggingface.co/datasets/DuckerMaster/Thai-OCR-Error."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/DuckerMaster/Thai-OCR-Error
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/DuckerMaster/Thai-OCR-Error
+  discovered_via: huggingface
+  discovered_at: '2026-12-21'
+  source_id: DuckerMaster/Thai-OCR-Error
+  source_metadata:
+    repository_id: DuckerMaster/Thai-OCR-Error
+    downloads: 36
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: DuckerMaster
+repository_id: DuckerMaster/Thai-OCR-Error
+usage: []
+annotations: []
+access: unknown

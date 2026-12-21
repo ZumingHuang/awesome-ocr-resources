@@ -1,0 +1,43 @@
+schema_version: 1
+id: dataset:huggingface:arbo-team/jawa-ocr-synth-45k
+kind: dataset
+name: arbo-team/jawa-ocr-synth-45k
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-21'
+last_verified_at: '2026-12-21'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tjawa-ocr-synth-45k\n\t\n\nSynthetic and real-augmented Unicode Javanese\
+  \ (Aksara Jawa) OCR dataset built for training lightweight PP-OCRv6 Small recognition models.\n\nSplits:\
+  \ Deduplicated train and validation (val_v2) splits with Unicode Javanese text labels\nModel: arbo-team/jawa-ppocrv6-small\n\
+  Code & Live WASM Demo: ARBO-TEAM/jawa-ppocrv6-small\n\n"
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/arbo-team/jawa-ocr-synth-45k
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/arbo-team/jawa-ocr-synth-45k
+  discovered_via: huggingface
+  discovered_at: '2026-12-21'
+  source_id: arbo-team/jawa-ocr-synth-45k
+  source_metadata:
+    repository_id: arbo-team/jawa-ocr-synth-45k
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: arbo-team
+repository_id: arbo-team/jawa-ocr-synth-45k
+usage: []
+annotations: []
+access: unknown

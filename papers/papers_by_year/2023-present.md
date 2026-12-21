@@ -105,6 +105,10 @@ Tianyu Huang, Haowei Li, Kaikai Pang, Nannan Teng, Zhiwei Wang, Chunyu Xi, Kang 
 Jiyu Zhuang, Yongkun Du, Cheng Cui, Tingquan Gao, Changda Zhou, Xueqing Wang, Ting Sun, Yi Liu, Pinxuan Chen, Zhixian Li, Zhineng Chen
 \[formula-recognition\]\[document-layout-analysis\]
 
+**DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling**
+Wentao Yang, Yongxin Shi, Rui Tang, Peirong Zhang, Shihang Wu, Huiguo He, Zheng Huang, Dezhi Peng, Minghui Liao, Lianwen Jin
+\[document-parsing\]\[text-recognition\]
+
 **Dataset Distillation for Handwritten Text Recognition: An Empirical Study**
 Félix Fuentes-Hurtado, Aric Ayllón, Juan C. Alfaro
 \[handwriting-recognition\]\[text-recognition\]
@@ -348,6 +352,10 @@ Yongbin Choi, Yongwoo Song, Mujeen Sung
 **KV-Repurpose: A Testbed for Evaluating Non-Prefix KV-Cache Reuse**
 Taiga Ikeda, Daisuke Miyashita, Jun Deguchi
 \[document-vqa\]
+
+**Label-Free Adaptation of Indic Printed OCR**
+Akash Manna, Radha Krishna Deshpande, Ajoy Mondal, C. V. Jawahar
+\[text-recognition\]
 
 **LayoutMamba: Efficient Document Layout Analysis with Hybrid Mamba-Transformer Networks**
 Kehua Chen, Mingyi Chen
