@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:GenerateRealData/scanned-invoices-ocr
+kind: dataset
+name: GenerateRealData/scanned-invoices-ocr
+released_at:
+  value: '2026-12-20'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tScanned Invoices OCR Dataset with Ground Truth\n\t\n\nSynthetic invoices\
+  \ as clean and scanned-looking pages, with the true value of every field and the box where it is printed.\n\
+  \nMade with GenerateRealData. GenerateRealData makes realistic synthetic data of every kind for testing,\
+  \ demos and AI: SQL databases with many linked tables, NoSQL collections, knowledge graphs, time series,\
+  \ PDF and Word documents, AI-written text, and AI/ML training data with known truth. Describe what you\
+  \ need… See the full description on the dataset page: https://huggingface.co/datasets/GenerateRealData/scanned-invoices-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/GenerateRealData/scanned-invoices-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/GenerateRealData/scanned-invoices-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-22'
+  source_id: GenerateRealData/scanned-invoices-ocr
+  source_metadata:
+    repository_id: GenerateRealData/scanned-invoices-ocr
+    downloads: 11
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: GenerateRealData
+repository_id: GenerateRealData/scanned-invoices-ocr
+usage: []
+annotations: []
+access: unknown

@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:Jbed/pdf-ocr-markdown-bench
+kind: dataset
+name: Jbed/pdf-ocr-markdown-bench
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tPDF & OCR to Clean Markdown Benchmark (Jbed/pdf-ocr-markdown-bench)\n\
+  \t\n\nA multi-domain benchmark and supervised fine-tuning dataset pairing real-world PDF/OCR extraction\
+  \ corruptions—including genuine Markdown -> ReportLab PDF -> pypdf 1-column, 2-column, and table round-trips—with\
+  \ clean, structurally faithful GitHub-Flavored Markdown targets.\n\n\t\n\t\t\n\t\n\t\n\t\tSplits (Strictly\
+  \ Disjoint by Source doc_id)\n\t\n\n\n\t\n\t\t\nSplit\nExamples\nPurpose\n\n\n\t\t\ntrain\n4,000\nSupervised\
+  \ fine-tuning & RPO-anchored… See the full description on the dataset page: https://huggingface.co/datasets/Jbed/pdf-ocr-markdown-bench."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Jbed/pdf-ocr-markdown-bench
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Jbed/pdf-ocr-markdown-bench
+  discovered_via: huggingface
+  discovered_at: '2026-12-22'
+  source_id: Jbed/pdf-ocr-markdown-bench
+  source_metadata:
+    repository_id: Jbed/pdf-ocr-markdown-bench
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: Jbed
+repository_id: Jbed/pdf-ocr-markdown-bench
+usage: []
+annotations: []
+access: unknown

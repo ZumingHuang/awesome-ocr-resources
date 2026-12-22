@@ -1,0 +1,62 @@
+schema_version: 1
+id: paper:arxiv:2612.31527
+kind: paper
+name: 'Advances in Visual Document Retrieval: Architectures, Benchmarks, and Challenges'
+released_at:
+  value: '2026-12-18'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: Visually rich documents, such as annual reports or scientific papers, encode meaning not only
+  in text, but also in layout, tables, and figures, whose information is not completely extracted with
+  OCR (Optical Character Recognition) inclusive pipelines. Traditional retrieval pipelines that depend
+  on OCR, layout detection, and text chunking are inherently lossy, discarding or distorting exactly the
+  visual evidence that users need. This book chapter discusses the emerging field of Visual Document Retrieval
+  (VDR), which bypasses OCR entirely by embedding document page images directly through vision-language
+  models. We trace the progression from text embeddings through layout-aware models (LayoutLM), contrastive
+  vision-language alignment (CLIP), OCR-free document understanding (Donut), and few-shot multimodal reasoning
+  (Flamingo). We then present a detailed analysis of three architectural approaches that define the current
+  design space. Multi-vector late interaction (ColPali and derivatives) retains per-patch embeddings for
+  fine-grained matching. Dense single-vector embedding (DSE family) compresses each page into a single
+  vector, and unified dual-mode retrieval (jina-embeddings-v4) supports both from a single model. We compare
+  these models on the different benchmarks. We identify persistent challenges, including limited sub-page
+  grounding, multilingual degradation, and a significant gap between visual and textual reranking effectiveness.
+  We conclude by surveying six research frontiers likely to shape the next generation of visual document
+  retrieval.
+tasks:
+- document-layout-analysis
+- document-parsing
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.31527
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.31527
+  discovered_via: arxiv
+  discovered_at: '2026-12-22'
+  source_id: '2612.31527'
+  source_metadata:
+    arxiv_id: '2612.31527'
+    doi: null
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Pranshu Chaurasia
+- Bhupati Bhupen Singh Mohanta
+- Rohan Antony Viji
+- Nilanjan Adhikari
+- Praveen Kumar Gupta
+- Prashant Kumar Gupta
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.31527'
