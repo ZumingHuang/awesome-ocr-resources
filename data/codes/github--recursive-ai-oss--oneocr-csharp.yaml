@@ -1,0 +1,48 @@
+schema_version: 1
+id: code:github:recursive-ai-oss/oneocr-csharp
+kind: code
+name: recursive-ai-oss/oneocr-csharp
+released_at:
+  value: '2026-10-31'
+  precision: day
+added_at: '2026-12-21'
+last_verified_at: '2026-12-21'
+summary: 'Local OCR and document understanding for .NET, in pure C# with small models of its own: reads images
+  and PDFs into text, a page model with boxes and calibrated confidences, Markdown, or invoice and receipt
+  fields, with no native binaries, no tessdata and no network.'
+tasks:
+- text-recognition
+- text-detection
+- table-recognition
+- key-information-extraction
+- multilingual-ocr
+modalities:
+- image
+- scanned-document
+- born-digital-document
+languages:
+- unspecified
+links:
+  canonical: https://github.com/recursive-ai-oss/oneocr-csharp
+  homepage: https://recursiveai.org/oneocr/
+  documentation: https://recursiveai.org/oneocr/docs/
+license:
+  name: MIT OR Apache-2.0
+relations: []
+provenance:
+  canonical_source: https://github.com/recursive-ai-oss/oneocr-csharp
+  discovered_via: project-authorized-self-submission
+  discovered_at: '2026-12-21'
+  source_id: R_kgDOVdx81g
+  source_metadata:
+    repository: recursive-ai-oss/oneocr-csharp
+    language: C#
+    archived: false
+  legacy_duplicates: []
+curation:
+  status: candidate
+repository: recursive-ai-oss/oneocr-csharp
+landmark: false
+programming_languages:
+- C#
+maintenance_status: active
