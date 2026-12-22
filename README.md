@@ -49,5 +49,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [CURATION.md](CURATION.md) before sub
 - [Awesome Scene Text Recognition](https://github.com/chongyangtao/Awesome-Scene-Text-Recognition)
 
 ## License
+- [Image to Excel](https://imagetoexcel.io/) - Layout-aware AI OCR web app for turning images, invoices, and scanned PDFs into structured Excel (`.xlsx`) and CSV spreadsheets.
 
 Metadata and editorial content are dedicated to the public domain under [CC0-1.0](LICENSE-CONTENT). Maintenance code is licensed under [MIT](LICENSE-CODE). Third-party resources retain their own licenses.
