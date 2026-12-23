@@ -1,0 +1,61 @@
+schema_version: 1
+id: paper:arxiv:2612.36904
+kind: paper
+name: 'HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal
+  Educational Content Generation'
+released_at:
+  value: '2026-12-22'
+  precision: day
+added_at: '2026-12-23'
+last_verified_at: '2026-12-23'
+summary: Transforming academic documents into classroom-ready materials remains a labor-intensive process
+  that limits the scalability of personalized education. Existing AI-powered tools address isolated stages
+  of this pipeline, slide design, narration, or assessment generation, but none integrate these capabilities
+  into a single cohesive workflow. This paper presents HikmaProf, an end-to-end AI platform that automatically
+  converts uploaded documents into structured slide presentations, narrated video lectures, multi-speaker
+  educational podcasts, interactive assessments, and an on-demand document-intelligence suite comprising
+  a grounded AI tutor, structured summarization, and certified-assessment generation. The system integrates
+  document parsing, large language model-driven content structuring, programmatic PowerPoint rendering,
+  multilingual text-to-speech synthesis with voice cloning, AI presenter-avatar compositing, and quiz,
+  true/false, and flashcard generation within one unified pipeline. HikmaProf leverages DeepSeek language
+  models for content generation, XTTS v2 for personalized voice synthesis, and FFmpeg for video compositing.
+  A structured feature-based evaluation against six competing platforms, Beautiful.ai, Gamma, Presentations.AI,
+  Canva AI, Kimi Slides, and NotebookLM, demonstrates that while each competitor excels in narrow capabilities,
+  none offers full-pipeline integration within the evaluated configurations. HikmaProf achieves complete
+  coverage across all ten evaluated feature dimensions, establishing a practical foundation for scalable,
+  personalized AI-driven educational content production.
+tasks:
+- document-parsing
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.36904
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.36904
+  discovered_via: arxiv
+  discovered_at: '2026-12-23'
+  source_id: '2612.36904'
+  source_metadata:
+    arxiv_id: '2612.36904'
+    doi: null
+    query: all:"document parsing"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Ahmed Sheikh
+- Hima Umayya
+- Ahmed El-Naggar
+- Zain Ul Abideen Tariq
+- Farhan Chak
+- Mowafahouseh
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.36904'

@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:perennialtech/hayai-ocr-v2.7-supernova-zh
+kind: model
+name: perennialtech/hayai-ocr-v2.7-supernova-zh
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-23'
+last_verified_at: '2026-12-23'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/perennialtech/hayai-ocr-v2.7-supernova-zh
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/perennialtech/hayai-ocr-v2.7-supernova-zh
+  discovered_via: huggingface
+  discovered_at: '2026-12-23'
+  source_id: perennialtech/hayai-ocr-v2.7-supernova-zh
+  source_metadata:
+    repository_id: perennialtech/hayai-ocr-v2.7-supernova-zh
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: perennialtech
+repository_id: perennialtech/hayai-ocr-v2.7-supernova-zh
+deployment: []

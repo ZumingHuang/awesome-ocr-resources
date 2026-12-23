@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:gtm08/khmer-ocr-results
+kind: dataset
+name: gtm08/khmer-ocr-results
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-23'
+last_verified_at: '2026-12-23'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tKhmer OCR leaderboard results\n\t\n\nScores behind the Khmer OCR leaderboard\
+  \ Space: one JSON file per tool in results/. Each file holds the\nsettings used (config) and the scores\
+  \ (results). Rows with config.row_kind == \"variant\" are tuned\nsettings or combinations of tools;\
+  \ the leaderboard shows them in an unranked tab.\n\n\t\n\t\t\n\t\n\t\n\t\tWhat is measured\n\t\n\nEvery\
+  \ tool gets a whole picture and must return lines of text with their boxes, the way someone would use\n\
+  it. Pictures come from KHOB… See the full description on the dataset page: https://huggingface.co/datasets/gtm08/khmer-ocr-results."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/gtm08/khmer-ocr-results
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/gtm08/khmer-ocr-results
+  discovered_via: huggingface
+  discovered_at: '2026-12-23'
+  source_id: gtm08/khmer-ocr-results
+  source_metadata:
+    repository_id: gtm08/khmer-ocr-results
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: gtm08
+repository_id: gtm08/khmer-ocr-results
+usage: []
+annotations: []
+access: unknown
