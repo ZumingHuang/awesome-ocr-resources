@@ -1,0 +1,50 @@
+schema_version: 1
+id: platform:juntaklabs:juntak-parse
+kind: platform
+name: Juntak Parse
+released_at:
+  value: '2026-12'
+  precision: month
+added_at: '2026-12-24'
+last_verified_at: '2026-12-24'
+summary: >-
+  In-house document parsing and OCR API for PDFs, scans, faxes, DOCX, and HWPX
+  returning Markdown, multi-sheet Excel tables, and exact cell and callout
+  bounding-box coordinates (source_bbox), plus contract revision diff and PDF
+  fake-redaction leak audit. Self-serve API key with a 200 req/month free
+  sandbox; MIT-licensed MCP server and n8n templates in the linked repository.
+tasks:
+  - document-parsing
+  - document-layout-analysis
+  - text-recognition
+  - table-recognition
+modalities:
+  - born-digital-document
+  - scanned-document
+  - table
+languages:
+  - en
+  - ko
+  - ja
+links:
+  canonical: https://juntaklabs.com/en/developers
+  homepage: https://juntaklabs.com/en
+  documentation: https://juntaklabs.com/en/developers
+  code: https://github.com/juntak45/juntak-api-starter
+license:
+  name: NOASSERTION
+provenance:
+  canonical_source: https://juntaklabs.com/en/developers
+  discovered_via: project-authorized-self-submission
+  discovered_at: '2026-12-24'
+  source_metadata:
+    evidence: https://juntaklabs.com/openapi.json
+    disclosure: Submitted by the Juntak Labs maintainer; MIT MCP server source linked in links.code.
+curation:
+  status: candidate
+provider: Juntak Labs
+regions:
+  - Global
+delivery_modes:
+  - api
+  - saas
