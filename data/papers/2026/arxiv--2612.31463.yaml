@@ -1,0 +1,56 @@
+schema_version: 1
+id: paper:arxiv:2612.31463
+kind: paper
+name: 'A crash dataset of vehicles using L2+ driver assistance: time series and scene semantics'
+released_at:
+  value: '2026-12-18'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: The growing use of L2+ driver assistance systems has raised concerns about system performance
+  and driver supervision during crashes. Limited access to vehicle data makes it difficult to reconstruct
+  human-machine interactions before impact. This study presents a structured dataset of 326 real-world
+  assisted-driving crashes collected from dashcam videos shared on social media. To our knowledge, this
+  is the first crash dataset to provide vehicle motion time series and driver assistance status extracted
+  directly from vehicle displays and aligned to first impact. Object detection and optical character recognition
+  (OCR) methods were used to extract speed, driving mode and pedal states frame by frame. Speed readings
+  came directly from the vehicle display without estimation from video footage. A large multimodal model
+  extracted 15 scene semantics fields. The dataset contains 24,269 frame-level records, including automatic
+  emergency braking status for 80 cases. Two researchers independently verified all records. The dataset
+  supports risk modelling, human-machine interaction analysis and crash reconstruction validation.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.31463
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.31463
+  discovered_via: arxiv
+  discovered_at: '2026-12-22'
+  source_id: '2612.31463'
+  source_metadata:
+    arxiv_id: '2612.31463'
+    doi: null
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Yijun Zhang
+- Hui Zhang
+- James Haworth
+- Zhenfeng Ma
+- Zhen Gu
+- Yitai Cheng
+- Kai Tian
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.31463'

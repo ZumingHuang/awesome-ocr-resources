@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:yuserabv/az-ocr-cyrillic-scans
+kind: dataset
+name: yuserabv/az-ocr-cyrillic-scans
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tAzerbaijani OCR benchmark, real scans (Cyrillic)\n\t\n\n586 real scanned\
+  \ pages of Azerbaijani books printed in the Cyrillic alphabet, in two batches:\n\n\t\n\t\t\nbatch\n\
+  pages\nbooks\nwhat\n\n\n\t\t\nv1\n110\n22\nthe first set (details below)\n\n\nv2\n476\n35\npages picked\
+  \ for layout variety: dictionaries and two-column glossaries, tables, tables of contents, verse, drama,\
+  \ footnote-heavy academic prose, bibliographies, title pages and covers, typewritten pages, pre-1958\
+  \ orthography, Russian/Persian/Latin… See the full description on the dataset page: https://huggingface.co/datasets/yuserabv/az-ocr-cyrillic-scans."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/yuserabv/az-ocr-cyrillic-scans
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/yuserabv/az-ocr-cyrillic-scans
+  discovered_via: huggingface
+  discovered_at: '2026-12-22'
+  source_id: yuserabv/az-ocr-cyrillic-scans
+  source_metadata:
+    repository_id: yuserabv/az-ocr-cyrillic-scans
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: yuserabv
+repository_id: yuserabv/az-ocr-cyrillic-scans
+usage: []
+annotations: []
+access: unknown

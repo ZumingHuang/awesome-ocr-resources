@@ -1,0 +1,62 @@
+schema_version: 1
+id: paper:arxiv:2612.35240
+kind: paper
+name: 'StarInfer: Pooling Memory at Rack Scale for Inference in Large Scale-Up Domains'
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: Large scale-up domains (e.g. NVIDIA's NVL72, AMD's Helios) are increasingly deployed for inference
+  workloads, typically hosting multiple model replicas. Unfortunately, existing inference engines are
+  designed so that each replica independently handles requests with no awareness of other replicas, storing
+  duplicated model weights and KV cache. They also lack communication management in the scale-up domain,
+  such as ensuring traffic priority or eliminating head-of-line blocking. We argue that, given the bandwidth
+  between GPUs has significantly outpaced the memory capacity, inference engines should actively pool
+  and deduplicate memory at rack scale by leveraging scale-up domain bandwidth between model replicas;
+  and to do so efficiently, we need software-based management for concurrent communication. We present
+  StarInfer, with three designs. First, StarInfer enables cross-replica cache fetching and accounts for
+  prefix reuse whose required state remains available across replicas and their host memory. Second, we
+  propose deadline-aware chunking to interleave concurrent transfers and minimize interference based on
+  traffic readiness and deadlines. Third, the prefill replicas retain a different subset of model weights
+  and rely on fetching missing layers from other replicas. We evaluate across a GB200 NVL16 rack and a
+  GB300 NVL72 rack serving multiple replicas of DeepSeek-V3.2, GLM-5.3, Kimi K3 and Qwen3.8; StarInfer
+  reaches up to 6.5x the peak throughput of the best host-memory baseline on long-document question answering
+  and up to 3.5x on agentic coding traces.
+tasks:
+- document-vqa
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.35240
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.35240
+  discovered_via: arxiv
+  discovered_at: '2026-12-22'
+  source_id: '2612.35240'
+  source_metadata:
+    arxiv_id: '2612.35240'
+    doi: null
+    query: all:"document question answering"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Ziming Mao
+- Zhongjie Chen
+- Jiaxiang Yu
+- William X. Zheng
+- Yifan Qiao
+- Yang Zhou
+- Scott Shenker
+- Ion Stoica
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.35240'

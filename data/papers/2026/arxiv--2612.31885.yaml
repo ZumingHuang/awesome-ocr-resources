@@ -1,0 +1,64 @@
+schema_version: 1
+id: paper:arxiv:2612.31885
+kind: paper
+name: 'DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich
+  Document Question Answering'
+released_at:
+  value: '2026-12-19'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: Visually rich document question answering requires fine-grained evidence from text, figures,
+  tables, and cross-page structures in long documents, often requiring a model to compose page retrieval,
+  region cropping, and OCR actions with explicit prerequisites. Because high-quality expert tool-use trajectories
+  are costly and non-unique, cold-start reinforcement learning driven only by final-answer rewards tends
+  to produce invalid calls and inefficient exploration. We introduce DFAR, a reinforcement learning framework
+  for visually rich document question answering that requires no expert tool-use trajectories. DFAR formulates
+  the task as an evidence-constrained multi-step decision process in which local perception actions may
+  operate only on pages exposed by prior interactions, ensuring both executability and consistent evidence
+  provenance. DFAR further employs a curriculum reward that progresses from action executability to evidence
+  relevance and answer correctness, guiding the policy from valid interaction to effective evidence acquisition
+  and answering. Experiments on ViDoSeek, SlideVQA, and MMLongBench show that DFAR achieves the best compared
+  results on all three benchmarks, improving over the Qwen3-VL-8B backbone by an average of 16.72% and
+  surpassing the strongest compared baseline by 2.17%.
+tasks:
+- document-vqa
+- formula-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.31885
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.31885
+  discovered_via: arxiv
+  discovered_at: '2026-12-22'
+  source_id: '2612.31885'
+  source_metadata:
+    arxiv_id: '2612.31885'
+    doi: null
+    query: all:"document question answering"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Wenxuan Zhao
+- Xin Wei
+- Zhiyu Lin
+- Rongkang Wang
+- Hongbo Sun
+- Han Fang
+- Jinglin Xu
+- Ye Yuan
+- Zhongjiang He
+- Hao Sun
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.31885'

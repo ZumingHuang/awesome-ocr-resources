@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:jiaowenjun/kxzd-ocr
+kind: dataset
+name: jiaowenjun/kxzd-ocr
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\t《康熙字典》武英殿本 OCR 数据集\n\t\n\n数据版本 v0.0.2。各分集版本见对应的 manifest.json。\n共 13\
+  \ 个分集，7,738 个页目，7,658 张原扫描图，6,824 份单页标注。\n每个分集可以单独加载。每行对应一张扫描图，包含原书页码、转写文字、标注状态和标注路径。\n数据适合古籍 OCR、版面分析、异体字研究、全文检索和数字化阅读。\n\
+  查看器支持原图、排版正文、OCR 文本和标注图层联动。\n\n左侧是原始扫描图，右侧是根据单页 JSON 绘制的标注层示意。实际使用请以仓库中的 JPG 和 JSON 为准。\n\n\t\n\t\t\n\
+  分集\n配置名\n页目\n原图\n标注\n\n\n\t\t\n子集\nzi\n783\n774\n471\n\n\n丑集\nchou\n516\n510\n466\n\n\n寅集\nyin\n486\n\
+  480\n430\n\n\n卯集\nmao\n538\n532\n491\n\n\n辰集\nchen\n550\n544\n498\n\n\n巳集\nsi\n582\n576\n535\n\n\n午集\n\
+  wu\n726\n720\n674\n\n\n未集\nwei\n680\n674\n628\n\n\n申集\nshen\n552\n546\n502\n\n\n酉集… See the full description\
+  \ on the dataset page: https://huggingface.co/datasets/jiaowenjun/kxzd-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/jiaowenjun/kxzd-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/jiaowenjun/kxzd-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-22'
+  source_id: jiaowenjun/kxzd-ocr
+  source_metadata:
+    repository_id: jiaowenjun/kxzd-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: jiaowenjun
+repository_id: jiaowenjun/kxzd-ocr
+usage: []
+annotations: []
+access: unknown

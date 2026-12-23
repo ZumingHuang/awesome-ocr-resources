@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:htoomyattun/burvision-burmese-ocr-lines-2m
+kind: dataset
+name: htoomyattun/burvision-burmese-ocr-lines-2m
+released_at:
+  value: '2026-12-17'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tBurVision Synthetic Burmese + English OCR Lines (2M) — by Htoo Myat\
+  \ Tun (htoomyattun)\n\t\n\nA synthetic Burmese (Myanmar Unicode) + English text-line dataset designed\
+  \ to look like real scanned and phone-photographed Burmese book pages and filled-in forms.\n\nFormat:\
+  \ 8-bit grayscale line images (48 px height, width ≤ 960 px), NFC Myanmar Unicode labels (no Zawgyi),\
+  \ stored as Parquet shards (6.92 GB total, avg 3.32 KB/image).\nRealism: Aged paper, ink bleed/erosion,\
+  \ mirrored back-page… See the full description on the dataset page: https://huggingface.co/datasets/htoomyattun/burvision-burmese-ocr-lines-2m."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/htoomyattun/burvision-burmese-ocr-lines-2m
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/htoomyattun/burvision-burmese-ocr-lines-2m
+  discovered_via: huggingface
+  discovered_at: '2026-12-22'
+  source_id: htoomyattun/burvision-burmese-ocr-lines-2m
+  source_metadata:
+    repository_id: htoomyattun/burvision-burmese-ocr-lines-2m
+    downloads: 11
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: htoomyattun
+repository_id: htoomyattun/burvision-burmese-ocr-lines-2m
+usage: []
+annotations: []
+access: unknown

@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:yuserabv/az-ocr-latin-scans
+kind: dataset
+name: yuserabv/az-ocr-latin-scans
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tAzerbaijani OCR benchmark, real scans (Latin)\n\t\n\n206 real scanned\
+  \ pages of Azerbaijani books printed in the Latin alphabet, in two batches:\n\n\t\n\t\t\nbatch\npages\n\
+  books\nwhat\n\n\n\t\t\nv1\n78\n3\nthe first set (details below)\n\n\nv2\n128\n18\npages picked for layout\
+  \ variety: ruled and comparison tables (incl. aruz metre scansion), a name grid, dictionaries, an index,\
+  \ a table of contents, two-, three- and four-column encyclopedia pages with info boxes, forms, verse,\
+  \ music-notation and formula pages… See the full description on the dataset page: https://huggingface.co/datasets/yuserabv/az-ocr-latin-scans."
+tasks:
+- formula-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/yuserabv/az-ocr-latin-scans
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/yuserabv/az-ocr-latin-scans
+  discovered_via: huggingface
+  discovered_at: '2026-12-22'
+  source_id: yuserabv/az-ocr-latin-scans
+  source_metadata:
+    repository_id: yuserabv/az-ocr-latin-scans
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: yuserabv
+repository_id: yuserabv/az-ocr-latin-scans
+usage: []
+annotations: []
+access: unknown

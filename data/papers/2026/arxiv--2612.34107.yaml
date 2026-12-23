@@ -1,0 +1,64 @@
+schema_version: 1
+id: paper:arxiv:2612.34107
+kind: paper
+name: 'Perceiving Before Cognizing: Agentic Visual Enhancement for Robust Document Parsing'
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: Modern document parsing models perform well on clean images but remain vulnerable to real-world
+  visual degradations, motivating input enhancement to improve robustness across parsers. Yet document-dependent
+  enhancement effects and potentially erroneous tool choices call for adaptive policies that can reassess
+  intermediate results and explore alternative paths. We propose Perceiving Before Cognizing, which defines
+  visual enhancement before parsing as an independently learnable interactive decision-making task, using
+  parsing utility to guide optimization and improve the accessibility of task-relevant visual evidence.
+  We introduce the AgenticDoc framework to support the reuse of this enhancement capability across parsers.
+  To support policy learning for this task, we introduce Action-to-Token On-Policy Distillation (A2T-OPD),
+  which bridges the gap between action-level teacher supervision and token-level generative policy learning.
+  AgenticDoc improves all 13 evaluated parsers on Wild-OmniDocBench by 7.15 on average, including an average
+  gain of 7.44 across nine parsers not used for training feedback. Overall performance on OmniDocBench
+  v1.6 documents is preserved, with an average score change of +0.41. On PureDocBench, average gains across
+  ten parsers reach 2.48 across the three scenarios.
+tasks:
+- document-parsing
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.34107
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.34107
+  discovered_via: arxiv
+  discovered_at: '2026-12-22'
+  source_id: '2612.34107'
+  source_metadata:
+    arxiv_id: '2612.34107'
+    doi: null
+    query: all:"document parsing"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Boming Chen
+- Yuanqi Shao
+- Zining Wang
+- Da Zhang
+- Zhentao Guo
+- Haijie Yuan
+- Yiming Zhang
+- Xiao-Hui Li
+- Fei Yin
+- Jianqiang Liu
+- Kai Zhou
+- Xiaoming Wei
+- Cheng-Lin Liu
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.34107'

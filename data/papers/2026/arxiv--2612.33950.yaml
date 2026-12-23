@@ -1,0 +1,62 @@
+schema_version: 1
+id: paper:arxiv:2612.33950
+kind: paper
+name: 'BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs'
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-22'
+last_verified_at: '2026-12-22'
+summary: 'High-resolution document parsing VLMs typically encode thousands of visual tokens per page,
+  yet the content of a document page is highly non-uniform: text, formulas, and tables carry most of the
+  semantic information, while blank margins and background regions occupy large portions of the page.
+  Existing compression strategies -- fixed downsampling, token pruning, and fixed-ratio merging -- either
+  overlook this density heterogeneity or discard tokens outright, making it hard to reach high compression
+  rates without degrading fine-grained OCR performance. We propose BlackHoleMerge, a training-based, content-adaptive
+  method for visual-token compression in document parsing VLMs. Our approach stems from a simple observation:
+  a pretrained document parsing VLM already embeds an annotation-free density signal within its own internal
+  representations -- the L2 norm of its ViT Key (K) vectors -- which reflects the text and structural
+  density of each page region. BlackHoleMerge translates this intrinsic signal directly into compression
+  decisions inside the visual encoder. It preserves text- and structure-dense regions at fine granularity,
+  while folding blank and redundant regions into these informative tokens so that information is compressed
+  rather than discarded. We then train the model to adapt to the resulting shortened visual sequences.
+  As a result, the model dynamically reallocates its visual budget according to document density, requiring
+  neither external detectors nor predefined compression ratios. We validate BlackHoleMerge on multiple
+  end-to-end OCR backbones: on OmniDocBench v1.6, it achieves almost 70% average visual-token compression
+  while maintaining nearly lossless parsing accuracy relative to the uncompressed models.'
+tasks:
+- formula-recognition
+- document-parsing
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.33950
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.33950
+  discovered_via: arxiv
+  discovered_at: '2026-12-22'
+  source_id: '2612.33950'
+  source_metadata:
+    arxiv_id: '2612.33950'
+    doi: null
+    query: all:"document parsing"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Mengyu Wu
+- Cheng Cui
+- Ting Sun
+- Suyin Liang
+- Yi Liu
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.33950'
