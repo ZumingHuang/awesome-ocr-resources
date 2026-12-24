@@ -4,11 +4,23 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [litteraturbanken/fenrir-ocr](https://huggingface.co/litteraturbanken/fenrir-ocr) | 2026-12-24 | text-recognition | candidate | — |
+| [XiajieGuo/vyutpatti-tangut-vlm-ocr-3b](https://huggingface.co/XiajieGuo/vyutpatti-tangut-vlm-ocr-3b) | 2026-12-23 | text-recognition | candidate | — |
+| [XiajieGuo/vyutpatti-tangut-cursive-ocr](https://huggingface.co/XiajieGuo/vyutpatti-tangut-cursive-ocr) | 2026-12-23 | text-recognition | candidate | — |
 | [UyghurReferenceTexts/uyghur-indra-ocr](https://huggingface.co/UyghurReferenceTexts/uyghur-indra-ocr) | 2026-12-23 | text-recognition | candidate | — |
 | [Shin056/Ocr](https://huggingface.co/Shin056/Ocr) | 2026-12-23 | text-recognition | candidate | — |
+| [sharonjunjun/Lingee-OCR-v1.1](https://huggingface.co/sharonjunjun/Lingee-OCR-v1.1) | 2026-12-23 | text-recognition | candidate | — |
+| [saikchan/surya-mon-ocr](https://huggingface.co/saikchan/surya-mon-ocr) | 2026-12-23 | text-recognition | candidate | — |
+| [ProtonKicker/glm-ocr-gguf-quantizations](https://huggingface.co/ProtonKicker/glm-ocr-gguf-quantizations) | 2026-12-23 | text-recognition | candidate | — |
 | [ProtonKicker/glm-ocr-1blk-tq1](https://huggingface.co/ProtonKicker/glm-ocr-1blk-tq1) | 2026-12-23 | text-recognition | candidate | — |
+| [Phillo26/ocr-checkpoints-xlmr-large](https://huggingface.co/Phillo26/ocr-checkpoints-xlmr-large) | 2026-12-23 | text-recognition | candidate | — |
+| [Phillo26/ocr-checkpoints-xlmr-base-legacy](https://huggingface.co/Phillo26/ocr-checkpoints-xlmr-base-legacy) | 2026-12-23 | text-recognition | candidate | — |
+| [Phillo26/ocr-checkpoints-xlmr-base](https://huggingface.co/Phillo26/ocr-checkpoints-xlmr-base) | 2026-12-23 | text-recognition | candidate | — |
+| [Phillo26/ocr-checkpoints-deberta](https://huggingface.co/Phillo26/ocr-checkpoints-deberta) | 2026-12-23 | text-recognition | candidate | — |
 | [perennialtech/hayai-ocr-v2.7-supernova-zh](https://huggingface.co/perennialtech/hayai-ocr-v2.7-supernova-zh) | 2026-12-23 | text-recognition | candidate | — |
+| [ntdat8324/ViSceT5-d350d49-viocrvqa-noimage-cf-twoviews-p35-ocrboth0.05-ramp-bs16x1](https://huggingface.co/ntdat8324/ViSceT5-d350d49-viocrvqa-noimage-cf-twoviews-p35-ocrboth0.05-ramp-bs16x1) | 2026-12-23 | text-recognition | candidate | — |
 | [ntdat8324/ViSceT5-9aafc6b-vitextvqa-noimage-base-ocr4-bs16x1-lr5e-5](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-vitextvqa-noimage-base-ocr4-bs16x1-lr5e-5) | 2026-12-23 | document-vqa, text-recognition | candidate | — |
+| [ntdat8324/ViSceT5-9aafc6b-viocrvqa-noimage-base-ocr4-bs16x1-lr1e-4](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-viocrvqa-noimage-base-ocr4-bs16x1-lr1e-4) | 2026-12-23 | text-recognition | candidate | — |
 | [ntdat8324/ViSceT5-9aafc6b-openvivqa-noimage-base-ocr4-bs16x1-lr1e-4](https://huggingface.co/ntdat8324/ViSceT5-9aafc6b-openvivqa-noimage-base-ocr4-bs16x1-lr1e-4) | 2026-12-23 | text-recognition | candidate | — |
 | [mradermacher/handwriting-ocr-2b-GGUF](https://huggingface.co/mradermacher/handwriting-ocr-2b-GGUF) | 2026-12-23 | handwriting-recognition, text-recognition | candidate | — |
 | [kong-nike/khmer-handwritten-ocr-models](https://huggingface.co/kong-nike/khmer-handwritten-ocr-models) | 2026-12-23 | handwriting-recognition, text-recognition | candidate | — |
@@ -19,6 +31,12 @@
 | [karthikeyan-ranasthala/DeepSeek-OCR-2-LiteRT-LM](https://huggingface.co/karthikeyan-ranasthala/DeepSeek-OCR-2-LiteRT-LM) | 2026-12-22 | text-recognition | candidate | — |
 | [alaatiger989/arabic-ocr-service](https://huggingface.co/alaatiger989/arabic-ocr-service) | 2026-12-22 | text-recognition | candidate | — |
 | [ntun1203/moncrnn128-ocr](https://huggingface.co/ntun1203/moncrnn128-ocr) | 2026-12-21 | text-recognition | candidate | — |
+| [billingsmoore/trocr-small-tibetan-ocr-khyentsewangpo-karmapa8](https://huggingface.co/billingsmoore/trocr-small-tibetan-ocr-khyentsewangpo-karmapa8) | 2026-12-21 | text-recognition | candidate | — |
+| [billingsmoore/trocr-small-tibetan-ocr-drutsa-betsug](https://huggingface.co/billingsmoore/trocr-small-tibetan-ocr-drutsa-betsug) | 2026-12-21 | text-recognition | candidate | — |
+| [billingsmoore/trocr-small-tibetan-ocr-all4](https://huggingface.co/billingsmoore/trocr-small-tibetan-ocr-all4) | 2026-12-21 | text-recognition | candidate | — |
+| [billingsmoore/trocr-base-tibetan-ocr-khyentsewangpo-karmapa8](https://huggingface.co/billingsmoore/trocr-base-tibetan-ocr-khyentsewangpo-karmapa8) | 2026-12-21 | text-recognition | candidate | — |
+| [billingsmoore/trocr-base-tibetan-ocr-drutsa-betsug](https://huggingface.co/billingsmoore/trocr-base-tibetan-ocr-drutsa-betsug) | 2026-12-21 | text-recognition | candidate | — |
+| [billingsmoore/trocr-base-tibetan-ocr-all4](https://huggingface.co/billingsmoore/trocr-base-tibetan-ocr-all4) | 2026-12-21 | text-recognition | candidate | — |
 | [billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-trocr-small](https://huggingface.co/billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-trocr-small) | 2026-12-21 | text-recognition | candidate | — |
 | [billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-trocr-base](https://huggingface.co/billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-trocr-base) | 2026-12-21 | text-recognition | candidate | — |
 | [billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-easter2](https://huggingface.co/billingsmoore/tibetan-ocr-khyentsewangpo-karmapa8-easter2) | 2026-12-21 | text-recognition | candidate | — |
@@ -32,7 +50,13 @@
 | [billingsmoore/tibetan-ocr-all4-trocr-base](https://huggingface.co/billingsmoore/tibetan-ocr-all4-trocr-base) | 2026-12-21 | text-recognition | candidate | — |
 | [billingsmoore/tibetan-ocr-all4-easter2](https://huggingface.co/billingsmoore/tibetan-ocr-all4-easter2) | 2026-12-21 | text-recognition | candidate | — |
 | [billingsmoore/tibetan-ocr-all4-crnn](https://huggingface.co/billingsmoore/tibetan-ocr-all4-crnn) | 2026-12-21 | text-recognition | candidate | — |
+| [billingsmoore/qwen3-vl-2b-qlora-tibetan-ocr-betsug](https://huggingface.co/billingsmoore/qwen3-vl-2b-qlora-tibetan-ocr-betsug) | 2026-12-21 | text-recognition | candidate | — |
+| [billingsmoore/easter2-tibetan-ocr-khyentsewangpo-karmapa8](https://huggingface.co/billingsmoore/easter2-tibetan-ocr-khyentsewangpo-karmapa8) | 2026-12-21 | text-recognition | candidate | — |
+| [billingsmoore/easter2-tibetan-ocr-drutsa-betsug](https://huggingface.co/billingsmoore/easter2-tibetan-ocr-drutsa-betsug) | 2026-12-21 | text-recognition | candidate | — |
+| [billingsmoore/easter2-tibetan-ocr-all4](https://huggingface.co/billingsmoore/easter2-tibetan-ocr-all4) | 2026-12-21 | text-recognition | candidate | — |
+| [billingsmoore/crnn-tibetan-ocr-khyentsewangpo-karmapa8](https://huggingface.co/billingsmoore/crnn-tibetan-ocr-khyentsewangpo-karmapa8) | 2026-12-21 | text-recognition | candidate | — |
 | [Xylolabs/Unlimited-OCR-2-QC](https://huggingface.co/Xylolabs/Unlimited-OCR-2-QC) | 2026-12-20 | text-recognition | candidate | — |
+| [NikitHamal/glyph-ocr](https://huggingface.co/NikitHamal/glyph-ocr) | 2026-12-20 | handwriting-recognition, text-recognition | candidate | — |
 | [buddhist-nlp/mitra-sanskrit-ocr-htr](https://huggingface.co/buddhist-nlp/mitra-sanskrit-ocr-htr) | 2026-12-20 | text-recognition | candidate | — |
 | [vamskrish/shamverse-native-vision-ocr](https://huggingface.co/vamskrish/shamverse-native-vision-ocr) | 2026-12-19 | text-recognition | candidate | — |
 | [todo1111/drawing-ocr-reader-z29a](https://huggingface.co/todo1111/drawing-ocr-reader-z29a) | 2026-12-17 | text-recognition | candidate | — |

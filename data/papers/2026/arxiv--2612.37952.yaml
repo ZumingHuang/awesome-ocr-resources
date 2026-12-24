@@ -1,0 +1,52 @@
+schema_version: 1
+id: paper:arxiv:2612.37952
+kind: paper
+name: 'A Parsing Benchmark''s Scorer Is a Measuring Instrument: OmniParseBench'
+released_at:
+  value: '2026-12-22'
+  precision: day
+added_at: '2026-12-24'
+last_verified_at: '2026-12-24'
+summary: 'Public document-parsing benchmarks disagree: two of them order a pair of parsers the same way
+  58% of the time on average, and they differ in how they score outputs. Edit distance can charge more
+  for rewriting a correct table from HTML to Markdown than for a wrong price, model judges change between
+  versions, and reference answers contain errors as large as the gaps between systems. We treat the scorer
+  as a measuring instrument whose behavior should be specified and tested. OmniParseBench (OPB v1.1) grades
+  parsers with 57,697 pass/fail tests on 4,532 pages in 100 languages, across text, tables and layout;
+  each test checks one claim under a declared matching rule and records where its answer came from. The
+  scorer contains no model: content that renders alike reads alike, and numbers are never edited. Metamorphic
+  relations, checked on generated inputs and on a sample of the released tests, cover rewrites the scorer
+  must ignore and errors it must catch. Among the 54 systems with a headline score, 13 of 53 gaps between
+  adjacent systems are statistically resolved (Holm-corrected).'
+tasks:
+- other
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.37952
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.37952
+  discovered_via: arxiv
+  discovered_at: '2026-12-24'
+  source_id: '2612.37952'
+  source_metadata:
+    arxiv_id: '2612.37952'
+    doi: null
+    query: all:"document parsing"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Hunter Heidenreich
+- Vikas Paruchuri
+- Paul Scemama
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.37952'
