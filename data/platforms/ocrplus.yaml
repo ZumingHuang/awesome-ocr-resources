@@ -1,0 +1,48 @@
+schema_version: 1
+id: platform:ocrplus:ocrplus
+kind: platform
+name: OCRPlus
+released_at:
+  value: unknown
+  precision: unknown
+added_at: 2026-12-24
+last_verified_at: 2026-12-24
+summary: >-
+  Browser-based OCR workbench for vertical right-to-left Traditional Chinese woodblock reprints,
+  local gazetteers, multi-deck Republican-era newspapers, pre-war Japanese publications (Kyujitai
+  kanji and kana), and modern scanned PDFs up to 500MB. Requires no training or installation,
+  preserves original character forms under Keep Original mode, offers toggleable automatic
+  punctuation and paragraph restoration, optional Chinese reference translation, and exports
+  formatted A4 DOCX and page-anchored UTF-8 TXT. Freemium pay-as-you-go with 4 free guest credits
+  (+10 on free sign-up) and non-expiring credit packs from US$0.99; failed pages are never billed.
+tasks:
+  - document-parsing
+  - document-layout-analysis
+  - text-recognition
+modalities:
+  - scanned-document
+languages:
+  - zh
+  - ja
+  - ko
+  - en
+links:
+  canonical: https://www.ocrplus.online/en/
+  homepage: https://www.ocrplus.online/en/
+  documentation: https://www.ocrplus.online/en/cjk-ocr/
+license:
+  name: NOASSERTION
+provenance:
+  canonical_source: https://www.ocrplus.online/en/
+  discovered_via: project-authorized-self-submission
+  discovered_at: 2026-12-24
+  source_metadata:
+    evidence: https://www.ocrplus.online/en/transkribus-alternative/
+    disclosure: Submitted by the OCRPlus maintainer (AI-assisted formatting, reviewed before submission).
+curation:
+  status: candidate
+provider: OCRPlus
+regions:
+  - Global
+delivery_modes:
+  - saas
