@@ -4,6 +4,66 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [tirjac/comparing-ocranon](https://huggingface.co/datasets/tirjac/comparing-ocranon) | 2026-12-23 | text-recognition | candidate | — |
+| [gtm08/khmer-ocr-results](https://huggingface.co/datasets/gtm08/khmer-ocr-results) | 2026-12-23 | text-recognition | candidate | 
+	
+		
+	
+	
+		Khmer OCR leaderboard results
+	
+
+Scores behind the Khmer OCR leaderboard Space: one JSON file per tool in results/. Each file holds the
+settings used (config) and the scores (results). Rows with config.row_kind == "variant" are tuned
+settings or combinations of tools; the leaderboard shows them in an unranked tab.
+
+	
+		
+	
+	
+		What is measured
+	
+
+Every tool gets a whole picture and must return lines of text with their boxes, the way someone would use
+it. Pictures come from KHOB… See the full description on the dataset page: https://huggingface.co/datasets/gtm08/khmer-ocr-results. |
+| [voidash/ocr-lake](https://huggingface.co/datasets/voidash/ocr-lake) | 2026-12-22 | text-recognition | candidate | 
+	
+		
+	
+	
+		voidash/ocr-lake
+	
+
+The Nepal & Himalayan OCR and Document-Understanding Data Lake — a massive, diverse, rigorously structured, continuously growing Parquet (zstd, HF Image-compatible WebP bytes) lakehouse for Nepali and Himalayan scripts & documents.
+Public, manually gated (gated="manual"). Access is restricted to approved researchers and team members.
+
+	
+		
+	
+	
+		Design Principles
+	
+
+
+Compact WebP Images + Pixel-Aligned Layout Annotations — Zero Raw PDF Bloat: Every PDF is… See the full description on the dataset page: https://huggingface.co/datasets/voidash/ocr-lake. |
+| [Sameer0313/uqab-11-synthetic-ocr-ks-arab](https://huggingface.co/datasets/Sameer0313/uqab-11-synthetic-ocr-ks-arab) | 2026-12-22 | text-recognition | candidate | 
+	
+		
+	
+	
+		Uqab 1.1 Synthetic Perso-Arabic Kashmiri OCR (ks-Arab)
+	
+
+250 synthetic RTL line images + ground-truth manifest.jsonl generated from strictly pure Perso-Arabic Kashmiri (ks-Arab) sentences (Sameer0313/uqab-11-kashmiri-perso-arabic, 0 Devanagari and 0 Sharada characters) using Pillow with Raqm / HarfBuzz / FriBidi shaping.
+
+	
+		
+	
+	
+		Important Font Note
+	
+
+This CPU-generated starter pack uses system Arabic-capable Naskh-style fonts (FreeSerif.ttf, FreeSerifBold.ttf… See the full description on the dataset page: https://huggingface.co/datasets/Sameer0313/uqab-11-synthetic-ocr-ks-arab. |
 | [yuserabv/az-ocr-latin-scans](https://huggingface.co/datasets/yuserabv/az-ocr-latin-scans) | 2026-12-21 | formula-recognition, text-recognition | candidate | 
 	
 		

@@ -321,6 +321,10 @@ Qian Chen, Xianyin Zhang, Lifan Guo, Chi Zhang
 Krishna Rani, Jennifer D'Souza
 \[text-recognition\]
 
+**HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation**
+Ahmed Sheikh, Hima Umayya, Ahmed El-Naggar, Zain Ul Abideen Tariq, Farhan Chak, Mowafahouseh
+\[document-parsing\]
+
 **Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA**
 Wenxin Zhao, Jiachuan Wang, Xinyi Zhu, Jiake Ge, Haoyang Li, Yongqi Zhang, Shuangyin Li, Lei Chen
 \[document-vqa\]\[formula-recognition\]

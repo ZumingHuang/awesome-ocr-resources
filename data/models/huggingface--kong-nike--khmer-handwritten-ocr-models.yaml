@@ -1,0 +1,39 @@
+schema_version: 1
+id: model:huggingface:kong-nike/khmer-handwritten-ocr-models
+kind: model
+name: kong-nike/khmer-handwritten-ocr-models
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-23'
+last_verified_at: '2026-12-23'
+summary: ''
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/kong-nike/khmer-handwritten-ocr-models
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/kong-nike/khmer-handwritten-ocr-models
+  discovered_via: huggingface
+  discovered_at: '2026-12-23'
+  source_id: kong-nike/khmer-handwritten-ocr-models
+  source_metadata:
+    repository_id: kong-nike/khmer-handwritten-ocr-models
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: kong-nike
+repository_id: kong-nike/khmer-handwritten-ocr-models
+deployment: []
