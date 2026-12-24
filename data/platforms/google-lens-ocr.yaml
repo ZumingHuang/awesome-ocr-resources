@@ -1,0 +1,38 @@
+schema_version: 1
+id: platform:getascraper:google-lens-ocr
+kind: platform
+name: Google Lens OCR
+released_at:
+  value: unknown
+  precision: unknown
+added_at: 2026-12-23
+last_verified_at: 2026-12-23
+summary: >-
+  Hosted OCR Actor on Apify that reads text from images and scanned PDFs through Google Lens. It returns one row
+  per image or PDF page with the text, detected language, and word, line and paragraph boxes, and can translate
+  the text. Input is an image link, an uploaded file, a PDF link, or the dataset of another Actor. It runs as a
+  batch job or as a live REST endpoint (Standby). Pay-per-event; the Apify free plan comes with monthly credit
+  that covers trial runs.
+tasks:
+  - text-recognition
+modalities: []
+languages: []
+links:
+  canonical: https://apify.com/getascraper/google-lens-ocr
+  homepage: https://apify.com/getascraper/google-lens-ocr
+license:
+  name: NOASSERTION
+provenance:
+  canonical_source: https://apify.com/getascraper/google-lens-ocr
+  discovered_via: project-authorized-self-submission
+  discovered_at: 2026-12-23
+  source_metadata:
+    evidence: https://apify.com/getascraper/google-lens-ocr
+    disclosure: Submitted by the person who built and runs this Actor; no third-party API calls were made.
+curation:
+  status: candidate
+provider: GetAScraper
+regions:
+  - Global
+delivery_modes:
+  - api
