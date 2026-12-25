@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:sree1577/synthetic-lab-report-ocr-sample
+kind: dataset
+name: sree1577/synthetic-lab-report-ocr-sample
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-25'
+last_verified_at: '2026-12-25'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tGritWorks Diagnostics Lab Documents: synthetic document sample\n\t\n\
+  \n\nFull sample pack free at GritWorks: this repo is a small preview. Get the complete Diagnostics lab\
+  \ reports pack (10 PDFs with expected values and boxes).\n\nA free preview of the Diagnostics Lab Documents\
+  \ sample pack from GritWorks: a fictional diagnostics case from patient registration and lab requisition\
+  \ through physician authorization, specimen query and final lab report.\nEach document comes as a clean\
+  \ PDF and a… See the full description on the dataset page: https://huggingface.co/datasets/sree1577/synthetic-lab-report-ocr-sample."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/sree1577/synthetic-lab-report-ocr-sample
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/sree1577/synthetic-lab-report-ocr-sample
+  discovered_via: huggingface
+  discovered_at: '2026-12-25'
+  source_id: sree1577/synthetic-lab-report-ocr-sample
+  source_metadata:
+    repository_id: sree1577/synthetic-lab-report-ocr-sample
+    downloads: 57
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: sree1577
+repository_id: sree1577/synthetic-lab-report-ocr-sample
+usage: []
+annotations: []
+access: unknown

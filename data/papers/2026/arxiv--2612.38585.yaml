@@ -1,0 +1,62 @@
+schema_version: 1
+id: paper:arxiv:2612.38585
+kind: paper
+name: 'The Augsburger Zechzettel Dataset: Evaluating Handwritten Text Recognition Beyond Error Rates'
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-25'
+last_verified_at: '2026-12-25'
+summary: 'Purpose. Handwritten text recognition (HTR) enables large-scale access to historical manuscripts,
+  but recognition performance can deteriorate when models encounter handwriting styles and linguistic
+  patterns that differ from those seen during training. Aggregate error rates quantify recognition performance
+  but provide limited insight into how errors vary across such characteristics or whether model confidence
+  reliably reflects these differences. Methods. We introduce the Augsburger Zechzettel ("drinking slips")
+  Dataset, comprising 471 manually reviewed sixteenth-century document images and 3,259 aligned text lines.
+  Constructed through a human-in-the-loop workflow, the dataset combines expert transcriptions with a
+  taxonomy of handwriting styles and linguistic characteristics. Using our new resource, we test TrOCR,
+  a transformer-based HTR model, fine-tuned on existing transcribed historical German manuscripts, performing
+  an in-depth evaluation of character error rate (CER) and model confidence. Results. Our new heterogeneous
+  dataset is highly challenging: corpus-level CER increases from 0.0669 on the in-domain reference test
+  set to 0.2711 on the Zechzettel data. Line-level confidence shows relatively close aggregate agreement
+  with observed character accuracy, yet CER and confidence vary across characteristics captured in the
+  dataset''s metadata. Lines described as difficult to read exhibit higher error and lower confidence,
+  whereas nonstandard linguistic forms and spans associated with person and location names show lower
+  confidence despite similar or lower observed mean error. Conclusion. These findings show that confidence
+  scores extracted from TrOCR do not uniformly reflect recognition difficulty and highlight the importance
+  of considering historically meaningful characteristics such as writing practices and linguistic variation
+  when interpreting HTR confidence scores.'
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.38585
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.38585
+  discovered_via: arxiv
+  discovered_at: '2026-12-25'
+  source_id: '2612.38585'
+  source_metadata:
+    arxiv_id: '2612.38585'
+    doi: null
+    query: all:"handwritten text recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Fabio Mariani
+- Helmut Graser
+- B. Ann Tlusty
+- Annemarie Friedrich
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.38585'

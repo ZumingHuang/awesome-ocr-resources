@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:sharonjunjun/Lingee-OCR-v1.1
+kind: model
+name: sharonjunjun/Lingee-OCR-v1.1
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-25'
+last_verified_at: '2026-12-25'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/sharonjunjun/Lingee-OCR-v1.1
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/sharonjunjun/Lingee-OCR-v1.1
+  discovered_via: huggingface
+  discovered_at: '2026-12-25'
+  source_id: sharonjunjun/Lingee-OCR-v1.1
+  source_metadata:
+    repository_id: sharonjunjun/Lingee-OCR-v1.1
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: sharonjunjun
+repository_id: sharonjunjun/Lingee-OCR-v1.1
+deployment: []

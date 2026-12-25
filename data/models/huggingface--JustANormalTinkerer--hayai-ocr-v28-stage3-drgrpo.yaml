@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:JustANormalTinkerer/hayai-ocr-v28-stage3-drgrpo
+kind: model
+name: JustANormalTinkerer/hayai-ocr-v28-stage3-drgrpo
+released_at:
+  value: '2026-12-25'
+  precision: day
+added_at: '2026-12-25'
+last_verified_at: '2026-12-25'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/JustANormalTinkerer/hayai-ocr-v28-stage3-drgrpo
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/JustANormalTinkerer/hayai-ocr-v28-stage3-drgrpo
+  discovered_via: huggingface
+  discovered_at: '2026-12-25'
+  source_id: JustANormalTinkerer/hayai-ocr-v28-stage3-drgrpo
+  source_metadata:
+    repository_id: JustANormalTinkerer/hayai-ocr-v28-stage3-drgrpo
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: JustANormalTinkerer
+repository_id: JustANormalTinkerer/hayai-ocr-v28-stage3-drgrpo
+deployment: []

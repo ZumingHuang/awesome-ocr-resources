@@ -1,0 +1,60 @@
+schema_version: 1
+id: paper:arxiv:2612.39255
+kind: paper
+name: From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-25'
+last_verified_at: '2026-12-25'
+summary: Visual document retrieval aims to efficiently identify fine-grained query-relevant evidence from
+  long and visually rich documents. Multi-vector retrieval models are effective at localizing such evidence
+  through fine-grained late interaction, but storing and matching hundreds of vectors per page incurs
+  substantial memory and computation costs. Existing compression methods reduce this overhead through
+  pruning or merging, yet the resulting page representations are typically fixed during offline indexing
+  and reused for all future queries. This creates a fundamental mismatch between query-agnostic compression
+  and query-dependent retrieval, since different queries may rely on different semantic aspects of the
+  same page. We propose \textbf{Query-Conditioned Reconstruction (QCR)}, a training-free framework that
+  preserves compact reconstructable variation during indexing and instantiates query-specific page representations
+  at retrieval time. QCR augments static compressed representatives with low-rank residual memory, selectively
+  activates groups with high query-relevant reconstruction potential, and reconstructs query-conditioned
+  vectors without accessing the original full multi-vector representation. A budgeted MaxSim-coverage
+  objective further selects a compact set of complementary vectors for late interaction. Experiments across
+  multiple retrieval encoders and benchmarks show that QCR better preserves Full-Index retrieval quality
+  under aggressive compression, while improving evidence retrieval and downstream long-document question
+  answering. Our code can be obtained from https://github.com/CquptZA/QCR
+tasks:
+- document-vqa
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.39255
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.39255
+  discovered_via: arxiv
+  discovered_at: '2026-12-25'
+  source_id: '2612.39255'
+  source_metadata:
+    arxiv_id: '2612.39255'
+    doi: null
+    query: all:"document question answering"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Ao Zhou
+- Zechen Sun
+- Zhiwei Jiang
+- Zifeng Cheng
+- Haoru Chen
+- Qing Gu
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.39255'

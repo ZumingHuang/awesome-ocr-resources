@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:billingsmoore/tibetan-ocr-eval-outputs
+kind: dataset
+name: billingsmoore/tibetan-ocr-eval-outputs
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-25'
+last_verified_at: '2026-12-25'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tTibetan OCR Evaluation Outputs\n\t\n\nRecognizer outputs and reference\
+  \ transcriptions for the test sets of Moore and Lauren\n(2026), arXiv:2611.21303. Checkpoints: Tibetan\
+  \ OCR collection.\n\n\t\n\t\t\n\t\n\t\n\t\tSplits and checkpoints\n\t\n\nEach split is one training\
+  \ condition; its test set is 10% of the source pages, drawn with seed 42. Outputs are\nfrom the seed-42\
+  \ checkpoints linked here.\n\n\t\n\t\t\nSplit\nTraining data\nTest lines\nCRNN\nEaster2.0\nTrOCR-small\n\
+  TrOCR-base\nQwen3-VL-2B\n\n\n\t\t\nkhyentsewangpo… See the full description on the dataset page: https://huggingface.co/datasets/billingsmoore/tibetan-ocr-eval-outputs."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/billingsmoore/tibetan-ocr-eval-outputs
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/billingsmoore/tibetan-ocr-eval-outputs
+  discovered_via: huggingface
+  discovered_at: '2026-12-25'
+  source_id: billingsmoore/tibetan-ocr-eval-outputs
+  source_metadata:
+    repository_id: billingsmoore/tibetan-ocr-eval-outputs
+    downloads: 67
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: billingsmoore
+repository_id: billingsmoore/tibetan-ocr-eval-outputs
+usage: []
+annotations: []
+access: unknown

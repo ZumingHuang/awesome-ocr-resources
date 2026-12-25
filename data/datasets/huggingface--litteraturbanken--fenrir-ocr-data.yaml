@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:litteraturbanken/fenrir-ocr-data
+kind: dataset
+name: litteraturbanken/fenrir-ocr-data
+released_at:
+  value: '2026-12-24'
+  precision: day
+added_at: '2026-12-25'
+last_verified_at: '2026-12-25'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tFenrir OCR data\n\t\n\nScanned pages of Swedish print from 1611 to 1945\
+  \ with transcriptions, from Litteraturbanken, Umeå University Library and Språkbanken Text. This is\
+  \ everything Fenrir OCR was trained on. The training guide explains how to repeat the training.\n\n\t\
+  \n\t\t\n\nPages\nWorks\nType\n\n\n\t\t\ntraining\n1,546\n97\n1,449 fraktur, 97 roman\n\n\nvalidation\n\
+  89\n8\n54 fraktur, 35 roman\n\n\nbenchmark\n75\n26\n25 fraktur, 50 roman\n\n\n\t\n\nNo work or named\
+  \ author occurs in more than one part. The validation… See the full description on the dataset page:\
+  \ https://huggingface.co/datasets/litteraturbanken/fenrir-ocr-data."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/litteraturbanken/fenrir-ocr-data
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/litteraturbanken/fenrir-ocr-data
+  discovered_via: huggingface
+  discovered_at: '2026-12-25'
+  source_id: litteraturbanken/fenrir-ocr-data
+  source_metadata:
+    repository_id: litteraturbanken/fenrir-ocr-data
+    downloads: 25
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: litteraturbanken
+repository_id: litteraturbanken/fenrir-ocr-data
+usage: []
+annotations: []
+access: unknown

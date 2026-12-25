@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:Sameer0313/uqab-11-clean-ocr-260k-ks-arab
+kind: dataset
+name: Sameer0313/uqab-11-clean-ocr-260k-ks-arab
+released_at:
+  value: '2026-12-24'
+  precision: day
+added_at: '2026-12-25'
+last_verified_at: '2026-12-25'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tClean 260K Kashmiri (ks-Arab) OCR Line Dataset\n\t\n\nA strictly quality-controlled,\
+  \ zero-defect line-level OCR dataset for Perso-Arabic Kashmiri (ks-Arab), built specifically to eliminate\
+  \ the defects found in existing open Kashmiri synthetic OCR datasets (empty/corrupt RGBA shadow masks,\
+  \ clipped text/diacritics, tofu boxes, missing ؠ U+0620, Arabic ي/ك contamination, and duplicate splits).\n\
+  \n\t\n\t\t\n\t\n\t\n\t\tVerified Quality Metrics (qc_report.json)\n\t\n\n\n\t\n\t\t\nMetric\nValue\n\
+  \n\n\t\t\nTotal rows\n260… See the full description on the dataset page: https://huggingface.co/datasets/Sameer0313/uqab-11-clean-ocr-260k-ks-arab."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Sameer0313/uqab-11-clean-ocr-260k-ks-arab
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Sameer0313/uqab-11-clean-ocr-260k-ks-arab
+  discovered_via: huggingface
+  discovered_at: '2026-12-25'
+  source_id: Sameer0313/uqab-11-clean-ocr-260k-ks-arab
+  source_metadata:
+    repository_id: Sameer0313/uqab-11-clean-ocr-260k-ks-arab
+    downloads: 33
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: Sameer0313
+repository_id: Sameer0313/uqab-11-clean-ocr-260k-ks-arab
+usage: []
+annotations: []
+access: unknown

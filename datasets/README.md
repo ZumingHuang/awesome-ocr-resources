@@ -4,7 +4,235 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [obuntu-os/obuntu-ui-ocr-v1](https://huggingface.co/datasets/obuntu-os/obuntu-ui-ocr-v1) | 2026-12-25 | text-recognition | candidate | 
+	
+		
+	
+	
+		Obuntu UI OCR v1 (obuntu-os/obuntu-ui-ocr-v1)
+	
+
+8,100 clean, height-32 desktop UI text recognition crops extracted exclusively from throwaway headless Ubuntu GNOME VM screenshots and used alongside synthetic font rendering to train obuntu-os/obuntu-screen-vision-v2 (obuntu-ocr-rec-v2, 3.19 MB 7-bit QDQ INT8 CPU CRNN).
+
+	
+		
+	
+	
+		Schema
+	
+
+
+image (Image): Grayscale PNG crop (height 32 px, variable width) embedded directly in Parquet (1.3 MB total).
+text (string): Ground-truth UI… See the full description on the dataset page: https://huggingface.co/datasets/obuntu-os/obuntu-ui-ocr-v1. |
+| [kdeng03/mol-rep-ocr-v2](https://huggingface.co/datasets/kdeng03/mol-rep-ocr-v2) | 2026-12-25 | text-recognition | candidate | — |
+| [ybeach/hi-ocr-dataset](https://huggingface.co/datasets/ybeach/hi-ocr-dataset) | 2026-12-24 | handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		HI-OCR 日本史史料の文字・花押・印章・行画像
+	
+
+手書き日本史史料の文字認識と、花押・印章の識別を研究するための学習用画像集です。
+東京大学史料編纂所のデータベースと公開史料画像をもとに、ybeach が画像を加工し、データセットを作成・公開しました。
+This collection contains 561,745 training crops from Japanese historical manuscripts.
+Select one of the four configurations below. All examples are in the training split.
+The line images are automatically aligned fragments. They do not represent complete page transcriptions.
+The dataset provides no independent test split.
+
+	
+		
+構成
+収録内容
+件数
+tar数
+text… See the full description on the dataset page: https://huggingface.co/datasets/ybeach/hi-ocr-dataset. |
+| [seegee3/unlimited-ocr-olmocr-bench-eval](https://huggingface.co/datasets/seegee3/unlimited-ocr-olmocr-bench-eval) | 2026-12-24 | text-recognition | candidate | — |
+| [Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab](https://huggingface.co/datasets/Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		Kashmiri (ks-Arab) OCR Stage-2 Dataset
+	
+
+Companion dataset to Sameer0313/uqab-11-clean-ocr-260k-ks-arab, bringing the full Kashmiri OCR suite to 300,000 verified samples (894.1 MB, 21 ZSTD-compressed Parquet shards in Stage-2).
+
+	
+		
+	
+	
+		Configs & Verified Quality Metrics (qc_report_stage2.json)
+	
+
+
+	
+		
+Config
+Total Rows
+Splits (train / val / test)
+Size
+Key Verified Checks
+
+
+		
+pages
+10,000 (82,668 lines)
+9,000 / 500 / 500
+640.3 MB
+880 checked: 0 decode err, 0 low contrast, 0… See the full description on the dataset page: https://huggingface.co/datasets/Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab. |
+| [Sameer0313/uqab-11-clean-ocr-260k-ks-arab](https://huggingface.co/datasets/Sameer0313/uqab-11-clean-ocr-260k-ks-arab) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		Clean 260K Kashmiri (ks-Arab) OCR Line Dataset
+	
+
+A strictly quality-controlled, zero-defect line-level OCR dataset for Perso-Arabic Kashmiri (ks-Arab), built specifically to eliminate the defects found in existing open Kashmiri synthetic OCR datasets (empty/corrupt RGBA shadow masks, clipped text/diacritics, tofu boxes, missing ؠ U+0620, Arabic ي/ك contamination, and duplicate splits).
+
+	
+		
+	
+	
+		Verified Quality Metrics (qc_report.json)
+	
+
+
+	
+		
+Metric
+Value
+
+
+		
+Total rows
+260… See the full description on the dataset page: https://huggingface.co/datasets/Sameer0313/uqab-11-clean-ocr-260k-ks-arab. |
+| [litteraturbanken/fenrir-ocr-data](https://huggingface.co/datasets/litteraturbanken/fenrir-ocr-data) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		Fenrir OCR data
+	
+
+Scanned pages of Swedish print from 1611 to 1945 with transcriptions, from Litteraturbanken, Umeå University Library and Språkbanken Text. This is everything Fenrir OCR was trained on. The training guide explains how to repeat the training.
+
+	
+		
+
+Pages
+Works
+Type
+
+
+		
+training
+1,546
+97
+1,449 fraktur, 97 roman
+
+
+validation
+89
+8
+54 fraktur, 35 roman
+
+
+benchmark
+75
+26
+25 fraktur, 50 roman
+
+
+	
+
+No work or named author occurs in more than one part. The validation… See the full description on the dataset page: https://huggingface.co/datasets/litteraturbanken/fenrir-ocr-data. |
+| [GiangLuu/historical-vietnamese-newspaper-ocr](https://huggingface.co/datasets/GiangLuu/historical-vietnamese-newspaper-ocr) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		Historical Vietnamese Newspaper OCR
+	
+
+This collection pairs 50 historical Vietnamese newspaper page images with manually corrected Quốc Ngữ transcriptions. It supports page-level OCR evaluation and research on reading order, Vietnamese diacritics and historical spelling. Each row represents one selected page or one side of a scanned spread.
+
+	
+		
+	
+	
+		Sources and selection
+	
+
+The project records identify two source collections. The links point to collection indexes. The issue… See the full description on the dataset page: https://huggingface.co/datasets/GiangLuu/historical-vietnamese-newspaper-ocr. |
+| [Faadred/OCRSA-Models](https://huggingface.co/datasets/Faadred/OCRSA-Models) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		OCRSA Models Hub (Faadred/OCRSA-Models)
+	
+
+Central GGUF model mirror for OCRSA — local, open-source Arabic, bilingual & multilingual document OCR for laptops, workstations, and AI agents.
+OCRSA automatically checks datasets/Faadred/OCRSA-Models/models/<id>/ first and falls back to each model's upstream Hugging Face repo if a file is not mirrored here yet. Set OCRSA_MODELS_REPO=off to download exclusively from upstream repos.
+
+	
+		
+	
+	
+		Directory Layout
+	
+
+
+	
+		
+Folder
+Model
+Size… See the full description on the dataset page: https://huggingface.co/datasets/Faadred/OCRSA-Models. |
+| [beibeifeng/openchina-archival-tables-ocr](https://huggingface.co/datasets/beibeifeng/openchina-archival-tables-ocr) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		OpenChina-Archival-Tables-OCR (v3 — Precision-Refined)
+	
+
+OpenChina-Archival-Tables-OCR (v3) is an open-access, public-domain archival data-table OCR & arithmetic verification dataset digitizing 1,007 upright, lossless full-resolution Chinese & bilingual Chinese-English official statistical table scans (1,075 structured tables, 31,570 rows, 115,366 numeric cells) from 3 landmark 1915–1930 Republic of China official statistical yearbooks that previously existed online only as… See the full description on the dataset page: https://huggingface.co/datasets/beibeifeng/openchina-archival-tables-ocr. |
 | [tirjac/comparing-ocranon](https://huggingface.co/datasets/tirjac/comparing-ocranon) | 2026-12-23 | text-recognition | candidate | — |
+| [sree1577/synthetic-lab-report-ocr-sample](https://huggingface.co/datasets/sree1577/synthetic-lab-report-ocr-sample) | 2026-12-23 | text-recognition | candidate | 
+	
+		
+	
+	
+		GritWorks Diagnostics Lab Documents: synthetic document sample
+	
+
+
+Full sample pack free at GritWorks: this repo is a small preview. Get the complete Diagnostics lab reports pack (10 PDFs with expected values and boxes).
+
+A free preview of the Diagnostics Lab Documents sample pack from GritWorks: a fictional diagnostics case from patient registration and lab requisition through physician authorization, specimen query and final lab report.
+Each document comes as a clean PDF and a… See the full description on the dataset page: https://huggingface.co/datasets/sree1577/synthetic-lab-report-ocr-sample. |
+| [Phillo26/ocr](https://huggingface.co/datasets/Phillo26/ocr) | 2026-12-23 | text-recognition | candidate | — |
+| [ling99/OCRBench_v2_2](https://huggingface.co/datasets/ling99/OCRBench_v2_2) | 2026-12-23 | text-recognition | candidate | — |
+| [habasm/amh-tig-typography-ocr](https://huggingface.co/datasets/habasm/amh-tig-typography-ocr) | 2026-12-23 | document-layout-analysis, text-recognition | candidate | 
+	
+		
+	
+	
+		Amharic and Tigrinya Typography OCR
+	
+
+This synthetic dataset supports full-page OCR, layout analysis, text-line recognition, and typography prediction for Ethiopic-script documents. It focuses on Amharic and Tigrinya and includes a smaller Ge’ez manuscript-style subset. Page templates include magazine features, multi-column articles, sidebars, old-book chapters, and tables of contents.
+
+	
+		
+	
+	
+		Release size and corpus
+	
+
+The completed run validated 15,000 logical pages, 30,000… See the full description on the dataset page: https://huggingface.co/datasets/habasm/amh-tig-typography-ocr. |
 | [gtm08/khmer-ocr-results](https://huggingface.co/datasets/gtm08/khmer-ocr-results) | 2026-12-23 | text-recognition | candidate | 
 	
 		
@@ -26,6 +254,75 @@ settings or combinations of tools; the leaderboard shows them in an unranked tab
 
 Every tool gets a whole picture and must return lines of text with their boxes, the way someone would use
 it. Pictures come from KHOB… See the full description on the dataset page: https://huggingface.co/datasets/gtm08/khmer-ocr-results. |
+| [dronefreak/SmartDoc2015-OCR](https://huggingface.co/datasets/dronefreak/SmartDoc2015-OCR) | 2026-12-23 | text-recognition | candidate | SmartDoc 2015: Mobile OCR
+
+
+
+
+
+
+
+
+
+
+
+
+
+Unofficial mirror of Challenge 2 of the ICDAR 2015 SmartDoc competition: 50 printed pages, each photographed 242 times with phones under varying conditions, with the exact text of every page.
+
+
+	
+		
+	
+	
+		Disclaimer
+	
+
+This repository is not an official release. The dataset was made by Jean-Christophe Burie and nine co-authors for the ICDAR 2015 SmartDoc competition and published on Zenodo under CC BY 4.0. This repository does not claim ownership of it.… See the full description on the dataset page: https://huggingface.co/datasets/dronefreak/SmartDoc2015-OCR. |
+| [billingsmoore/tibetan-ocr-eval-outputs](https://huggingface.co/datasets/billingsmoore/tibetan-ocr-eval-outputs) | 2026-12-23 | text-recognition | candidate | 
+	
+		
+	
+	
+		Tibetan OCR Evaluation Outputs
+	
+
+Recognizer outputs and reference transcriptions for the test sets of Moore and Lauren
+(2026), arXiv:2611.21303. Checkpoints: Tibetan OCR collection.
+
+	
+		
+	
+	
+		Splits and checkpoints
+	
+
+Each split is one training condition; its test set is 10% of the source pages, drawn with seed 42. Outputs are
+from the seed-42 checkpoints linked here.
+
+	
+		
+Split
+Training data
+Test lines
+CRNN
+Easter2.0
+TrOCR-small
+TrOCR-base
+Qwen3-VL-2B
+
+
+		
+khyentsewangpo… See the full description on the dataset page: https://huggingface.co/datasets/billingsmoore/tibetan-ocr-eval-outputs. |
+| [beibeifeng/openguji-rare-gazetteers-ocr](https://huggingface.co/datasets/beibeifeng/openguji-rare-gazetteers-ocr) | 2026-12-23 | text-recognition | candidate | 
+	
+		
+	
+	
+		OpenGuji-Rare-Gazetteers-OCR (v3)
+	
+
+OpenGuji-Rare-Gazetteers-OCR (v3) is an open-access, public-domain archival digitization dataset rescuing 9 complete, un-digitized Ming & Qing rare Chinese local gazetteer manuscripts across 6 Chinese provinces (30 complete volumes, 5,176 lossless full-resolution half-page PNG scans, 824,082 Classical Chinese characters, plus 48 Ming woodblock & ink-wash cartographic/architectural map half-pages [24 complete double-page maps] including the… See the full description on the dataset page: https://huggingface.co/datasets/beibeifeng/openguji-rare-gazetteers-ocr. |
 | [voidash/ocr-lake](https://huggingface.co/datasets/voidash/ocr-lake) | 2026-12-22 | text-recognition | candidate | 
 	
 		
@@ -64,6 +361,49 @@ Compact WebP Images + Pixel-Aligned Layout Annotations — Zero Raw PDF Bloat: E
 	
 
 This CPU-generated starter pack uses system Arabic-capable Naskh-style fonts (FreeSerif.ttf, FreeSerifBold.ttf… See the full description on the dataset page: https://huggingface.co/datasets/Sameer0313/uqab-11-synthetic-ocr-ks-arab. |
+| [moshe-kraft/historical-hebrew-print-ocr](https://huggingface.co/datasets/moshe-kraft/historical-hebrew-print-ocr) | 2026-12-22 | text-recognition | candidate | 
+	
+		
+	
+	
+		Historical Hebrew Print OCR Benchmark
+	
+
+31 scanned pages from 16 rabbinic books printed between 1794 and 1935, with proofread ground truth and the output of 29 vision-language and OCR models. 16 pages are in Rashi script and 15 in square script; 16 have two columns.
+Leaderboard | Code
+
+	
+		
+	
+	
+		Results
+	
+
+
+	
+		
+#
+Model
+Type
+CER
+CER, column-aligned
+CER, Rashi script
+CER, square script
+Cost / 1K pages
+
+
+		
+1
+Claude Opus 5.6 (low)
+Commercial
+0.14%
+0.14%
+0.13%
+0.16%
+$68.63
+
+
+2… See the full description on the dataset page: https://huggingface.co/datasets/moshe-kraft/historical-hebrew-print-ocr. |
 | [yuserabv/az-ocr-latin-scans](https://huggingface.co/datasets/yuserabv/az-ocr-latin-scans) | 2026-12-21 | formula-recognition, text-recognition | candidate | 
 	
 		
