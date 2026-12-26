@@ -1,0 +1,18 @@
+schema_version: 1
+id: platform:neulume:neulume-ocr
+kind: platform
+name: NeuLume OCR
+released_at: {value: unknown, precision: unknown}
+added_at: 2026-12-26
+last_verified_at: 2026-12-26
+summary: "OCR API (Batch OCR API v1) for video hard-subtitle extraction with SRT/WebVTT export and timestamp text search, plus batch image/screenshot OCR for up to 1,000 files with JSONL/XLSX export. Ships a public local stdio MCP server (neulume-ocr-mcp, 11 tools) and 7 Agent Skills. Pay-as-you-go credit packs from $4.99 with no subscription; free trial of 300 credits / 5 files without login."
+tasks: [text-recognition]
+modalities: []
+languages: []
+links: {canonical: "https://ocr.neulume.ai/en/developers/", homepage: "https://ocr.neulume.ai/en/", documentation: "https://ocr.neulume.ai/en/developers/", code: "https://github.com/neulume/neulume-ocr-mcp"}
+license: {name: NOASSERTION}
+provenance: {canonical_source: "https://ocr.neulume.ai/en/developers/", discovered_via: project-authorized-self-submission, discovered_at: 2026-12-26, source_metadata: {evidence: "https://ocr.neulume.ai/en/video/", disclosure: "Submitted by a member of the NeuLume team."}}
+curation: {status: candidate}
+provider: NeuLume
+regions: [Global]
+delivery_modes: [api, saas]
