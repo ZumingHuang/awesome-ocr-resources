@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Phillo26/ocr-checkpoints-deberta
+kind: model
+name: Phillo26/ocr-checkpoints-deberta
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-24'
+last_verified_at: '2026-12-24'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Phillo26/ocr-checkpoints-deberta
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Phillo26/ocr-checkpoints-deberta
+  discovered_via: huggingface
+  discovered_at: '2026-12-24'
+  source_id: Phillo26/ocr-checkpoints-deberta
+  source_metadata:
+    repository_id: Phillo26/ocr-checkpoints-deberta
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: Phillo26
+repository_id: Phillo26/ocr-checkpoints-deberta
+deployment: []

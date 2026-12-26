@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:ybeach/hi-ocr-dataset
+kind: dataset
+name: ybeach/hi-ocr-dataset
+released_at:
+  value: '2026-12-24'
+  precision: day
+added_at: '2026-12-24'
+last_verified_at: '2026-12-24'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tHI-OCR 日本史料の文字・花押・印章・行画像\n\t\n\n手書き日本史料の文字認識と、花押・印章の識別を研究するための学習用画像集です。\n\
+  東京大学史料編纂所のデータベースと公開史料画像をもとに、ybeach が画像を加工し、データセットを作成・公開しました。\nThis collection contains 561,745 training\
+  \ crops from Japanese historical manuscripts.\nSelect one of the four configurations below. All examples\
+  \ are in the training split.\nThe line images are automatically aligned fragments. They do not represent\
+  \ complete page transcriptions.\nThe dataset provides no independent test split.\n\n\t\n\t\t\n構成\n収録内容\n\
+  件数\ntar数\ntext… See the full description on the dataset page: https://huggingface.co/datasets/ybeach/hi-ocr-dataset."
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/ybeach/hi-ocr-dataset
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/ybeach/hi-ocr-dataset
+  discovered_via: huggingface
+  discovered_at: '2026-12-24'
+  source_id: ybeach/hi-ocr-dataset
+  source_metadata:
+    repository_id: ybeach/hi-ocr-dataset
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: ybeach
+repository_id: ybeach/hi-ocr-dataset
+usage: []
+annotations: []
+access: unknown

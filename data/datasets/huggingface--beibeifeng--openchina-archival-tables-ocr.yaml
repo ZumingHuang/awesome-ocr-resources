@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:beibeifeng/openchina-archival-tables-ocr
+kind: dataset
+name: beibeifeng/openchina-archival-tables-ocr
+released_at:
+  value: '2026-12-24'
+  precision: day
+added_at: '2026-12-24'
+last_verified_at: '2026-12-24'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tOpenChina-Archival-Tables-OCR (v1)\n\t\n\nOpenChina-Archival-Tables-OCR\
+  \ (v1) is an open-access, public-domain archival data-table OCR & arithmetic verification dataset digitizing\
+  \ 347 upright, lossless full-resolution Chinese & bilingual Chinese-English official statistical table\
+  \ scans (375 structured tables, 10,450 rows, 38,194 numeric cells) from 3 landmark 1915–1930 Republic\
+  \ of China official statistical yearbooks that previously existed online only as unsearchable scan PDFs.\n\
+  Unlike… See the full description on the dataset page: https://huggingface.co/datasets/beibeifeng/openchina-archival-tables-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/beibeifeng/openchina-archival-tables-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/beibeifeng/openchina-archival-tables-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-24'
+  source_id: beibeifeng/openchina-archival-tables-ocr
+  source_metadata:
+    repository_id: beibeifeng/openchina-archival-tables-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: beibeifeng
+repository_id: beibeifeng/openchina-archival-tables-ocr
+usage: []
+annotations: []
+access: unknown

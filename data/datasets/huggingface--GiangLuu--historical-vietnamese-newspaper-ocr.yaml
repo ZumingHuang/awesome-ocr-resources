@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:GiangLuu/historical-vietnamese-newspaper-ocr
+kind: dataset
+name: GiangLuu/historical-vietnamese-newspaper-ocr
+released_at:
+  value: '2026-12-24'
+  precision: day
+added_at: '2026-12-24'
+last_verified_at: '2026-12-24'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tHistorical Vietnamese Newspaper OCR\n\t\n\nThis collection pairs 50\
+  \ historical Vietnamese newspaper page images with manually corrected Quốc Ngữ transcriptions. It supports\
+  \ page-level OCR evaluation and research on reading order, Vietnamese diacritics and historical spelling.\
+  \ Each row represents one selected page or one side of a scanned spread.\n\n\t\n\t\t\n\t\n\t\n\t\tSources\
+  \ and selection\n\t\n\nThe project records identify two source collections. The links point to collection\
+  \ indexes. The issue… See the full description on the dataset page: https://huggingface.co/datasets/GiangLuu/historical-vietnamese-newspaper-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/GiangLuu/historical-vietnamese-newspaper-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/GiangLuu/historical-vietnamese-newspaper-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-24'
+  source_id: GiangLuu/historical-vietnamese-newspaper-ocr
+  source_metadata:
+    repository_id: GiangLuu/historical-vietnamese-newspaper-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: GiangLuu
+repository_id: GiangLuu/historical-vietnamese-newspaper-ocr
+usage: []
+annotations: []
+access: unknown
