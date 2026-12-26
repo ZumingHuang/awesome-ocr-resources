@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:saturngod/surya-mon-ocr-gguf
+kind: model
+name: saturngod/surya-mon-ocr-gguf
+released_at:
+  value: '2026-12-25'
+  precision: day
+added_at: '2026-12-26'
+last_verified_at: '2026-12-26'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/saturngod/surya-mon-ocr-gguf
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/saturngod/surya-mon-ocr-gguf
+  discovered_via: huggingface
+  discovered_at: '2026-12-26'
+  source_id: saturngod/surya-mon-ocr-gguf
+  source_metadata:
+    repository_id: saturngod/surya-mon-ocr-gguf
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: saturngod
+repository_id: saturngod/surya-mon-ocr-gguf
+deployment: []

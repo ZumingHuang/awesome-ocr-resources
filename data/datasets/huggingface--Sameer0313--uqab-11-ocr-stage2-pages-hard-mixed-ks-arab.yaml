@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab
+kind: dataset
+name: Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab
+released_at:
+  value: '2026-12-24'
+  precision: day
+added_at: '2026-12-26'
+last_verified_at: '2026-12-26'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tKashmiri (ks-Arab) OCR Stage-2 Dataset\n\t\n\nCompanion dataset to Sameer0313/uqab-11-clean-ocr-260k-ks-arab,\
+  \ bringing the full Kashmiri OCR suite to 300,000 verified samples (894.1 MB, 21 ZSTD-compressed Parquet\
+  \ shards in Stage-2).\n\n\t\n\t\t\n\t\n\t\n\t\tConfigs & Verified Quality Metrics (qc_report_stage2.json)\n\
+  \t\n\n\n\t\n\t\t\nConfig\nTotal Rows\nSplits (train / val / test)\nSize\nKey Verified Checks\n\n\n\t\
+  \t\npages\n10,000 (82,668 lines)\n9,000 / 500 / 500\n640.3 MB\n880 checked: 0 decode err, 0 low contrast,\
+  \ 0… See the full description on the dataset page: https://huggingface.co/datasets/Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab
+  discovered_via: huggingface
+  discovered_at: '2026-12-26'
+  source_id: Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab
+  source_metadata:
+    repository_id: Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab
+    downloads: 48
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: Sameer0313
+repository_id: Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab
+usage: []
+annotations: []
+access: unknown

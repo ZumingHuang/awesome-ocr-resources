@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:zahidazam714/khowar-ocr-merged-dataset
+kind: dataset
+name: zahidazam714/khowar-ocr-merged-dataset
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-26'
+last_verified_at: '2026-12-26'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tKhowar OCR Dataset\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tOverview\n\t\n\nThis\
+  \ is a Khowar OCR dataset for image-to-text recognition. It contains line-level\nand page-crop images\
+  \ paired with Khowar transcriptions, together with the source\nJSONL manifests, charset, and dataset\
+  \ metadata. The dataset is intended for OCR\nmodel training, validation, and evaluation. The repository\
+  \ is private.\n\n\t\n\t\t\n\t\n\t\n\t\tDataset contents\n\t\n\nThe original dataset contains 6,840 files\
+  \ totaling 187,724,722 bytes:\n\n6,830 images under… See the full description on the dataset page: https://huggingface.co/datasets/zahidazam714/khowar-ocr-merged-dataset."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/zahidazam714/khowar-ocr-merged-dataset
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/zahidazam714/khowar-ocr-merged-dataset
+  discovered_via: huggingface
+  discovered_at: '2026-12-26'
+  source_id: zahidazam714/khowar-ocr-merged-dataset
+  source_metadata:
+    repository_id: zahidazam714/khowar-ocr-merged-dataset
+    downloads: 3
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: zahidazam714
+repository_id: zahidazam714/khowar-ocr-merged-dataset
+usage: []
+annotations: []
+access: unknown
