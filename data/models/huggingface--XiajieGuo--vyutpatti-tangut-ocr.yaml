@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:XiajieGuo/vyutpatti-tangut-ocr
+kind: model
+name: XiajieGuo/vyutpatti-tangut-ocr
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-26'
+last_verified_at: '2026-12-26'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/XiajieGuo/vyutpatti-tangut-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/XiajieGuo/vyutpatti-tangut-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-26'
+  source_id: XiajieGuo/vyutpatti-tangut-ocr
+  source_metadata:
+    repository_id: XiajieGuo/vyutpatti-tangut-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: XiajieGuo
+repository_id: XiajieGuo/vyutpatti-tangut-ocr
+deployment: []

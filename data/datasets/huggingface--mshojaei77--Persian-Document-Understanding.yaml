@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:mshojaei77/Persian-Document-Understanding
+kind: dataset
+name: mshojaei77/Persian-Document-Understanding
+released_at:
+  value: '2026-12-25'
+  precision: day
+added_at: '2026-12-26'
+last_verified_at: '2026-12-26'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tPersian Document Understanding\n\t\n\nAn open, provenance-first collection\
+  \ and benchmark foundation for Persian (Farsi) OCR and document understanding.\n\n\t\n\t\t\n\t\n\t\n\
+  \t\tCurrent release contents\n\t\n\n\n1,100 first-party synthetic structured examples across two JSONL\
+  \ releases:\ndata/synthetic/financial_forms_pilot_v1.jsonl (100 examples)\ndata/synthetic/financial_forms_v1/part-*.jsonl\
+  \ (1,000 examples in 10 shards)\n\n\nReproducible generator and generation config.\nCanonical schema,\
+  \ source registry… See the full description on the dataset page: https://huggingface.co/datasets/mshojaei77/Persian-Document-Understanding."
+tasks:
+- document-parsing
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/mshojaei77/Persian-Document-Understanding
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/mshojaei77/Persian-Document-Understanding
+  discovered_via: huggingface
+  discovered_at: '2026-12-26'
+  source_id: mshojaei77/Persian-Document-Understanding
+  source_metadata:
+    repository_id: mshojaei77/Persian-Document-Understanding
+    downloads: 48
+    likes: 0
+    query: document understanding
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: mshojaei77
+repository_id: mshojaei77/Persian-Document-Understanding
+usage: []
+annotations: []
+access: unknown

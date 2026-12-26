@@ -1,0 +1,39 @@
+schema_version: 1
+id: model:huggingface:Mengeang/khmer-handwriting-ocr
+kind: model
+name: Mengeang/khmer-handwriting-ocr
+released_at:
+  value: '2026-12-25'
+  precision: day
+added_at: '2026-12-26'
+last_verified_at: '2026-12-26'
+summary: ''
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Mengeang/khmer-handwriting-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Mengeang/khmer-handwriting-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-26'
+  source_id: Mengeang/khmer-handwriting-ocr
+  source_metadata:
+    repository_id: Mengeang/khmer-handwriting-ocr
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: Mengeang
+repository_id: Mengeang/khmer-handwriting-ocr
+deployment: []

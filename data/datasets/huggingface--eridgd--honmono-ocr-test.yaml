@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:eridgd/honmono-ocr-test
+kind: dataset
+name: eridgd/honmono-ocr-test
+released_at:
+  value: '2026-12-25'
+  precision: day
+added_at: '2026-12-26'
+last_verified_at: '2026-12-26'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\thonmono-ocr test set\n\t\n\nReal Japanese text lines, each a cropped\
+  \ line image with its transcription. These are the lines behind the published\nscores of the honmono-ocr\
+  \ v1 recognition models, and they work for testing any Japanese line recognizer.\nModels: small and\
+  \ tiny. The code and a script\nthat scores them on these lines are on GitHub.\n\n\t\n\t\t\nconfig\n\
+  lines\nwhat it is\n\n\n\t\t\nbooks (default)\n14,819\n14,328 lines from 380 scanned books (National\
+  \ Diet Library) and 491 crops from street… See the full description on the dataset page: https://huggingface.co/datasets/eridgd/honmono-ocr-test."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/eridgd/honmono-ocr-test
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/eridgd/honmono-ocr-test
+  discovered_via: huggingface
+  discovered_at: '2026-12-26'
+  source_id: eridgd/honmono-ocr-test
+  source_metadata:
+    repository_id: eridgd/honmono-ocr-test
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: eridgd
+repository_id: eridgd/honmono-ocr-test
+usage: []
+annotations: []
+access: unknown
