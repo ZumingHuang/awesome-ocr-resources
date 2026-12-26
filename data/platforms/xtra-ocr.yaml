@@ -5,7 +5,7 @@ name: xtra-ocr
 released_at: {value: 2026-12, precision: month}
 added_at: 2026-12-20
 last_verified_at: 2026-12-20
-summary: "Hosted API that converts PDFs, scans and images to Markdown, with text and word positions, for LLM and RAG pipelines. Self-serve API key, free tier of 200 pages per month, then 1 USD per 1,000 pages. Documents are not stored after processing."
+summary: "Hosted API that converts PDFs, scans and images to Markdown, with text and word positions, for LLM and RAG pipelines. Self-serve API key, free tier of 1,000 pages per month, then 1 USD per 1,000 pages. Documents are not stored after processing."
 tasks: [document-parsing, text-recognition]
 modalities: []
 languages: []
