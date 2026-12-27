@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:le-dhuy/xep-lich-ocr
+kind: model
+name: le-dhuy/xep-lich-ocr
+released_at:
+  value: '2026-12-21'
+  precision: day
+added_at: '2026-12-27'
+last_verified_at: '2026-12-27'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/le-dhuy/xep-lich-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/le-dhuy/xep-lich-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-27'
+  source_id: le-dhuy/xep-lich-ocr
+  source_metadata:
+    repository_id: le-dhuy/xep-lich-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: le-dhuy
+repository_id: le-dhuy/xep-lich-ocr
+deployment: []

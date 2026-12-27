@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:mshojaei77/Persian-Document-Understanding
+kind: dataset
+name: mshojaei77/Persian-Document-Understanding
+released_at:
+  value: '2026-12-25'
+  precision: day
+added_at: '2026-12-27'
+last_verified_at: '2026-12-27'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tPersian Document Understanding\n\t\n\nA provenance-first collection\
+  \ for Persian OCR and multimodal document understanding. The repository combines the complete pinned\
+  \ Garshasp-70C source with a smaller first-party synthetic v2.1 release. Each configuration has one\
+  \ explicit training objective. Source-specific licenses and the Persian-OCR-230k image-rights uncertainty\
+  \ remain separate.\n\n\t\n\t\t\n\t\n\t\n\t\tConfigurations and counts\n\t\n\n\n\t\n\t\t\nConfiguration\n\
+  Train\nValidation\nTest\nObjective… See the full description on the dataset page: https://huggingface.co/datasets/mshojaei77/Persian-Document-Understanding."
+tasks:
+- document-parsing
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/mshojaei77/Persian-Document-Understanding
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/mshojaei77/Persian-Document-Understanding
+  discovered_via: huggingface
+  discovered_at: '2026-12-27'
+  source_id: mshojaei77/Persian-Document-Understanding
+  source_metadata:
+    repository_id: mshojaei77/Persian-Document-Understanding
+    downloads: 117
+    likes: 1
+    query: document understanding
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: mshojaei77
+repository_id: mshojaei77/Persian-Document-Understanding
+usage: []
+annotations: []
+access: unknown

@@ -4,6 +4,88 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [NealCaren/tx-ok-newspapers-ocr](https://huggingface.co/datasets/NealCaren/tx-ok-newspapers-ocr) | 2026-12-26 | text-recognition | candidate | — |
+| [ashishshroti14/ocr-visual-double-bind-bench](https://huggingface.co/datasets/ashishshroti14/ocr-visual-double-bind-bench) | 2026-12-26 | text-recognition | candidate | 
+	
+		
+	
+	
+		Intra-Visual OCR Double-Bind Benchmark (ocr-visual-double-bind-bench)
+	
+
+300 programmatic 448×448 visual-geometry scenes (Day-1 120 + Stage-2 180 with exact normalized OCR badge bounding boxes) and complete lossless FP16 telemetry across Qwen2.5-VL-3B-Instruct, Qwen3-VL-4B-Instruct, and SmolVLM2-2.2B-Instruct accompanying ashishshroti14/ocr-visual-double-bind.
+ |
+| [OdiaGenAIOCR/odia-ocr-chatml-wordlevel](https://huggingface.co/datasets/OdiaGenAIOCR/odia-ocr-chatml-wordlevel) | 2026-12-25 | text-recognition | candidate | — |
+| [obuntu-os/obuntu-ui-ocr-v1](https://huggingface.co/datasets/obuntu-os/obuntu-ui-ocr-v1) | 2026-12-25 | text-recognition | candidate | 
+	
+		
+	
+	
+		Obuntu UI OCR v1 (obuntu-os/obuntu-ui-ocr-v1)
+	
+
+8,100 clean, height-32 desktop UI text recognition crops extracted exclusively from throwaway headless Ubuntu GNOME VM screenshots and used alongside synthetic font rendering to train obuntu-os/obuntu-screen-vision-v2 (obuntu-ocr-rec-v2, 3.19 MB 7-bit QDQ INT8 CPU CRNN).
+
+	
+		
+	
+	
+		Schema
+	
+
+
+image (Image): Grayscale PNG crop (height 32 px, variable width) embedded directly in Parquet (1.3 MB total).
+text (string): Ground-truth UI… See the full description on the dataset page: https://huggingface.co/datasets/obuntu-os/obuntu-ui-ocr-v1. |
+| [mshojaei77/Persian-Document-Understanding](https://huggingface.co/datasets/mshojaei77/Persian-Document-Understanding) | 2026-12-25 | document-parsing, text-recognition | candidate | 
+	
+		
+	
+	
+		Persian Document Understanding
+	
+
+A provenance-first collection for Persian OCR and multimodal document understanding. The repository combines the complete pinned Garshasp-70C source with a smaller first-party synthetic v2.1 release. Each configuration has one explicit training objective. Source-specific licenses and the Persian-OCR-230k image-rights uncertainty remain separate.
+
+	
+		
+	
+	
+		Configurations and counts
+	
+
+
+	
+		
+Configuration
+Train
+Validation
+Test
+Objective… See the full description on the dataset page: https://huggingface.co/datasets/mshojaei77/Persian-Document-Understanding. |
+| [kdeng03/mol-rep-ocr-v2](https://huggingface.co/datasets/kdeng03/mol-rep-ocr-v2) | 2026-12-25 | text-recognition | candidate | — |
+| [eridgd/honmono-ocr-test](https://huggingface.co/datasets/eridgd/honmono-ocr-test) | 2026-12-25 | text-recognition | candidate | 
+	
+		
+	
+	
+		honmono-ocr test set
+	
+
+Real Japanese text lines, each a cropped line image with its transcription. These are the lines behind the published
+scores of the honmono-ocr v1 recognition models, and they work for testing any Japanese line recognizer.
+Models: small and tiny. The code and a script
+that scores them on these lines are on GitHub. The blog post
+explains how the models were trained and compares them with other Japanese OCR.
+
+	
+		
+config
+lines
+what it is
+
+
+		
+books (default)
+14… See the full description on the dataset page: https://huggingface.co/datasets/eridgd/honmono-ocr-test. |
 | [ybeach/hi-ocr-dataset](https://huggingface.co/datasets/ybeach/hi-ocr-dataset) | 2026-12-24 | handwriting-recognition, text-recognition | candidate | 
 	
 		
@@ -26,6 +108,67 @@ The dataset provides no independent test split.
 件数
 tar数
 text… See the full description on the dataset page: https://huggingface.co/datasets/ybeach/hi-ocr-dataset. |
+| [seegee3/unlimited-ocr-olmocr-bench-eval](https://huggingface.co/datasets/seegee3/unlimited-ocr-olmocr-bench-eval) | 2026-12-24 | text-recognition | candidate | — |
+| [Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab](https://huggingface.co/datasets/Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		Kashmiri (ks-Arab) OCR Stage-2 Dataset
+	
+
+Companion dataset to Sameer0313/uqab-11-clean-ocr-260k-ks-arab, bringing the full Kashmiri OCR suite to 300,000 verified samples (894.1 MB, 21 ZSTD-compressed Parquet shards in Stage-2).
+
+	
+		
+	
+	
+		Configs & Verified Quality Metrics (qc_report_stage2.json)
+	
+
+
+	
+		
+Config
+Total Rows
+Splits (train / val / test)
+Size
+Key Verified Checks
+
+
+		
+pages
+10,000 (82,668 lines)
+9,000 / 500 / 500
+640.3 MB
+880 checked: 0 decode err, 0 low contrast, 0… See the full description on the dataset page: https://huggingface.co/datasets/Sameer0313/uqab-11-ocr-stage2-pages-hard-mixed-ks-arab. |
+| [Sameer0313/uqab-11-clean-ocr-260k-ks-arab](https://huggingface.co/datasets/Sameer0313/uqab-11-clean-ocr-260k-ks-arab) | 2026-12-24 | text-recognition | candidate | 
+	
+		
+	
+	
+		Clean 260K Kashmiri (ks-Arab) OCR Line Dataset
+	
+
+A strictly quality-controlled, zero-defect line-level OCR dataset for Perso-Arabic Kashmiri (ks-Arab), built specifically to eliminate the defects found in existing open Kashmiri synthetic OCR datasets (empty/corrupt RGBA shadow masks, clipped text/diacritics, tofu boxes, missing ؠ U+0620, Arabic ي/ك contamination, and duplicate splits).
+
+	
+		
+	
+	
+		Verified Quality Metrics (qc_report.json)
+	
+
+
+	
+		
+Metric
+Value
+
+
+		
+Total rows
+260… See the full description on the dataset page: https://huggingface.co/datasets/Sameer0313/uqab-11-clean-ocr-260k-ks-arab. |
 | [litteraturbanken/fenrir-ocr-data](https://huggingface.co/datasets/litteraturbanken/fenrir-ocr-data) | 2026-12-24 | text-recognition | candidate | 
 	
 		
@@ -122,6 +265,37 @@ Size… See the full description on the dataset page: https://huggingface.co/dat
 
 OpenChina-Archival-Tables-OCR (v1) is an open-access, public-domain archival data-table OCR & arithmetic verification dataset digitizing 347 upright, lossless full-resolution Chinese & bilingual Chinese-English official statistical table scans (375 structured tables, 10,450 rows, 38,194 numeric cells) from 3 landmark 1915–1930 Republic of China official statistical yearbooks that previously existed online only as unsearchable scan PDFs.
 Unlike… See the full description on the dataset page: https://huggingface.co/datasets/beibeifeng/openchina-archival-tables-ocr. |
+| [zahidazam714/khowar-ocr-merged-dataset](https://huggingface.co/datasets/zahidazam714/khowar-ocr-merged-dataset) | 2026-12-23 | text-recognition | candidate | 
+	
+		
+	
+	
+		Khowar OCR Dataset
+	
+
+
+	
+		
+	
+	
+		Overview
+	
+
+This is a Khowar OCR dataset for image-to-text recognition. It contains line-level
+and page-crop images paired with Khowar transcriptions, together with the source
+JSONL manifests, charset, and dataset metadata. The dataset is intended for OCR
+model training, validation, and evaluation. The repository is private.
+
+	
+		
+	
+	
+		Dataset contents
+	
+
+The original dataset contains 6,840 files totaling 187,724,722 bytes:
+
+6,830 images under… See the full description on the dataset page: https://huggingface.co/datasets/zahidazam714/khowar-ocr-merged-dataset. |
 | [tirjac/comparing-ocranon](https://huggingface.co/datasets/tirjac/comparing-ocranon) | 2026-12-23 | text-recognition | candidate | — |
 | [sree1577/synthetic-lab-report-ocr-sample](https://huggingface.co/datasets/sree1577/synthetic-lab-report-ocr-sample) | 2026-12-23 | text-recognition | candidate | 
 	
