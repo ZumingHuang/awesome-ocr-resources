@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:Mine-FNL/qstocks-filing-tool
+kind: code
+name: Mine-FNL/qstocks-filing-tool
+released_at:
+  value: '2026-06-03'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: Python tool that turns a PDF financial report into filing JSON, checking balance-sheet
+  math identities before the result is saved.
+tasks:
+- document-parsing
+- key-information-extraction
+modalities:
+- born-digital-document
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Mine-FNL/qstocks-filing-tool
+license:
+  name: MIT
+  url: https://github.com/Mine-FNL/qstocks-filing-tool/blob/main/LICENSE
+relations: []
+provenance:
+  canonical_source: https://github.com/Mine-FNL/qstocks-filing-tool
+  discovered_via: pull-request
+  discovered_at: '2026-12-28'
+  source_id: R_kgDOSwI5rA
+  source_metadata:
+    repository: Mine-FNL/qstocks-filing-tool
+    stars: 0
+    language: Python
+    archived: false
+  legacy_duplicates: []
+curation:
+  status: candidate
+repository: Mine-FNL/qstocks-filing-tool
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active
