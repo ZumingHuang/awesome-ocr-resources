@@ -300,3 +300,4 @@
 | [490720818/qq-pet-copilot](https://github.com/490720818/qq-pet-copilot) | 2026-07-31 | text-recognition | candidate | 基于 uiautomator2 控件定位 + RapidOCR 文字识别的 QQ 宠物自动托管工具 |
 | [RoyJHQin/OnmyojiClicker-Releases](https://github.com/RoyJHQin/OnmyojiClicker-Releases) | 2026-07-30 | text-recognition | candidate | A lightweight configurable Onmyoji game click utility for macOS. 阴阳师自动战斗助手：OCR识别、界面和图形识别、点击配置、悬浮窗实时监控。 |
 | [LinkisLethe/xhs-clipper](https://github.com/LinkisLethe/xhs-clipper) | 2026-07-28 | text-recognition | candidate | Export Xiaohongshu posts and optional image OCR as plain-text Markdown. |
+| [Mine-FNL/qstocks-filing-tool](https://github.com/Mine-FNL/qstocks-filing-tool) | 2026-06-03 | document-parsing, key-information-extraction | candidate | Python tool that turns a PDF financial report into filing JSON, checking balance-sheet math identities before the result is saved. |
