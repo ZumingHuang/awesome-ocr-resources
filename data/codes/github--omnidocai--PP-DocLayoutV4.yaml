@@ -1,0 +1,51 @@
+schema_version: 1
+id: code:github:omnidocai/PP-DocLayoutV4
+kind: code
+name: omnidocai/PP-DocLayoutV4
+released_at:
+  value: '2026-11-28'
+  precision: day
+added_at: '2026-12-27'
+last_verified_at: '2026-12-27'
+summary: >-
+  PP-DocLayoutV4 document layout analysis (25 layout classes, four-point boxes, reading order)
+  running on ONNX Runtime, OpenVINO (CPU/GPU/NPU), PaddlePaddle, and Rust with FP32 box-level
+  parity against official Paddle inference. Includes PyPI (pp-doclayoutv4), crates.io
+  (pp-doclayoutv4), Hugging Face ONNX weights, and technical paper.
+tasks:
+  - layout-analysis
+modalities:
+  - document-image
+  - pdf
+languages:
+  - multilingual
+links:
+  canonical: https://github.com/omnidocai/PP-DocLayoutV4
+  homepage: https://omnidoc.top/
+  paper: https://github.com/omnidocai/PP-DocLayoutV4/blob/main/paper/PP-DocLayoutV4-ONNX.pdf
+  code: https://github.com/omnidocai/PP-DocLayoutV4
+  model: https://huggingface.co/omnidoc/PP-DocLayoutV4
+license:
+  name: Apache-2.0
+  url: https://github.com/omnidocai/PP-DocLayoutV4/blob/main/LICENSE
+relations: []
+provenance:
+  canonical_source: https://github.com/omnidocai/PP-DocLayoutV4
+  discovered_via: maintainer-submission
+  discovered_at: '2026-12-27'
+  source_id: R_kgDOV_I4Jw
+  source_metadata:
+    repository: omnidocai/PP-DocLayoutV4
+    stars: 2
+    language: Python
+    archived: false
+  legacy_duplicates: []
+curation:
+  status: candidate
+repository: omnidocai/PP-DocLayoutV4
+official: true
+landmark: false
+programming_languages:
+  - Python
+  - Rust
+maintenance_status: active
