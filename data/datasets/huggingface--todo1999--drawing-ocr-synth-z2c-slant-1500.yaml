@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:todo1999/drawing-ocr-synth-z2c-slant-1500
+kind: dataset
+name: todo1999/drawing-ocr-synth-z2c-slant-1500
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tdrawing-ocr-synth-z2c-slant-1500 — 合成の機械図面 1,500 枚（部品は Zero-To-CAD だけ、斜めの字有り）\n\
+  \t\n\n機械図面の項目の検出と読みを学ぶための、合成の図面です。plain と同じ図面に、斜め（±10〜80°）の項目を 1 枚に 2〜8 個足しました。\n項目 56,925 個、うち斜め 8,080\
+  \ 個（寸法公差 2,730・面取り 1,670・表面粗さ 1,172・データム 688・寸法 627・幾何公差 411・ほか）。\n\n斜めの寸法は寸法線に沿わせ、半径・面取り・角度・直径は斜めの引出線に沿わせる。表面粗さ・データム・幾何公差・面取りは、斜めの外形線と一緒に回して描く\n\
+  公差付きの面取り（C1±0.2 など）の種類は chamfer\n\n\n\t\n\t\t\n\t\n\t\n\t\t中身\n\t\n\nimages.tar          図面の画像 1,500\
+  \ 枚（images/<束>/<id>.jpg）。展開して使う\ndet_train.jsonl     検出の学習 1,450 枚。1 行 1 枚: image, W, H… See the full\
+  \ description on the dataset page: https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-slant-1500."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-slant-1500
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-slant-1500
+  discovered_via: huggingface
+  discovered_at: '2026-12-28'
+  source_id: todo1999/drawing-ocr-synth-z2c-slant-1500
+  source_metadata:
+    repository_id: todo1999/drawing-ocr-synth-z2c-slant-1500
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: todo1999
+repository_id: todo1999/drawing-ocr-synth-z2c-slant-1500
+usage: []
+annotations: []
+access: unknown

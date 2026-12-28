@@ -1,0 +1,39 @@
+schema_version: 1
+id: skill:github:Feplus2/Books_Converter:skill-md
+kind: skill
+name: Feplus2/Books_Converter / SKILL.md
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: OCR or document workflow declared in SKILL.md.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Feplus2/Books_Converter/blob/f6b7fc5817413835f9cdbe2d7448e6d481504a17/SKILL.md
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Feplus2/Books_Converter/blob/f6b7fc5817413835f9cdbe2d7448e6d481504a17/SKILL.md
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: Feplus2/Books_Converter:SKILL.md
+  source_metadata:
+    repository: Feplus2/Books_Converter
+    manifest_path: SKILL.md
+    ecosystem: agent-skills
+    query: OCR filename:SKILL.md
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+ecosystem: agent-skills
+repository: Feplus2/Books_Converter
+manifest_path: SKILL.md
+capabilities: {}

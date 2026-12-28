@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:XxGosRaderxX/ilovepdf-prem-balerin
+kind: code
+name: XxGosRaderxX/ilovepdf-prem-balerin
+released_at:
+  value: '2026-12-25'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: Merge, split, and reorder PDF pages locally without uploading documents.
+tasks:
+- other
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/XxGosRaderxX/ilovepdf-prem-balerin
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/XxGosRaderxX/ilovepdf-prem-balerin
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: R_kgDOWhgUGQ
+  source_metadata:
+    repository: XxGosRaderxX/ilovepdf-prem-balerin
+    stars: 132
+    language: HTML
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: XxGosRaderxX/ilovepdf-prem-balerin
+landmark: false
+programming_languages:
+- HTML
+maintenance_status: active

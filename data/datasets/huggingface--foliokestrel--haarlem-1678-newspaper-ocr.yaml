@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:foliokestrel/haarlem-1678-newspaper-ocr
+kind: dataset
+name: foliokestrel/haarlem-1678-newspaper-ocr
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tHaarlem newspapers, 1678\n\t\n\nSearch 26,850 lines printed on 156 pages\
+  \ of the Oprechte Haerlemsche courant. The KB open archive lists 78 issues for 1678. Each has two pages.\
+  \ It includes 76 issues from January through June and individual issues for 13 September and 8 November.\
+  \ The first 76 issues are held at The National Archives in Kew. The two later issues are held by the\
+  \ Russian State Archive of Ancient Acts in Moscow. Calendar with original pages\nDownload the offline\
+  \ word search.… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1678-newspaper-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/foliokestrel/haarlem-1678-newspaper-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/foliokestrel/haarlem-1678-newspaper-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-28'
+  source_id: foliokestrel/haarlem-1678-newspaper-ocr
+  source_metadata:
+    repository_id: foliokestrel/haarlem-1678-newspaper-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: foliokestrel
+repository_id: foliokestrel/haarlem-1678-newspaper-ocr
+usage: []
+annotations: []
+access: unknown

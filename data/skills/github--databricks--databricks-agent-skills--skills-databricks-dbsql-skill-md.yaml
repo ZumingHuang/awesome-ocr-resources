@@ -1,0 +1,39 @@
+schema_version: 1
+id: skill:github:databricks/databricks-agent-skills:skills-databricks-dbsql-skill-md
+kind: skill
+name: databricks/databricks-agent-skills / skills/databricks-dbsql/SKILL.md
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: OCR or document workflow declared in SKILL.md.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/databricks/databricks-agent-skills/blob/dc5054971d6629e6617a69f5b9451c7907b131e4/skills/databricks-dbsql/SKILL.md
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/databricks/databricks-agent-skills/blob/dc5054971d6629e6617a69f5b9451c7907b131e4/skills/databricks-dbsql/SKILL.md
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: databricks/databricks-agent-skills:skills/databricks-dbsql/SKILL.md
+  source_metadata:
+    repository: databricks/databricks-agent-skills
+    manifest_path: skills/databricks-dbsql/SKILL.md
+    ecosystem: agent-skills
+    query: '"document parsing" filename:SKILL.md'
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+ecosystem: agent-skills
+repository: databricks/databricks-agent-skills
+manifest_path: skills/databricks-dbsql/SKILL.md
+capabilities: {}

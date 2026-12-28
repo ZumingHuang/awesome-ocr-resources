@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Ahanmhata/OCRia-nano
+kind: model
+name: Ahanmhata/OCRia-nano
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Ahanmhata/OCRia-nano
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Ahanmhata/OCRia-nano
+  discovered_via: huggingface
+  discovered_at: '2026-12-28'
+  source_id: Ahanmhata/OCRia-nano
+  source_metadata:
+    repository_id: Ahanmhata/OCRia-nano
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: Ahanmhata
+repository_id: Ahanmhata/OCRia-nano
+deployment: []

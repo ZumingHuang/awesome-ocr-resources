@@ -1,0 +1,43 @@
+schema_version: 1
+id: code:github:bladewood723/sparx-maths-solver
+kind: code
+name: bladewood723/sparx-maths-solver
+released_at:
+  value: '2026-12-24'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: Sparx Maths Solver is a homework-assistance utility that uses OCR, AI step-by-step reasoning,
+  or browser automation to parse and solve problems on the Sparx Maths learning platform. Students and
+  parents use it to verify answers, review worked solutions, and work through assigned math tasks faster.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/bladewood723/sparx-maths-solver
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/bladewood723/sparx-maths-solver
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: R_kgDOWgf5wA
+  source_metadata:
+    repository: bladewood723/sparx-maths-solver
+    stars: 44
+    language: Go
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: bladewood723/sparx-maths-solver
+landmark: false
+programming_languages:
+- Go
+maintenance_status: active

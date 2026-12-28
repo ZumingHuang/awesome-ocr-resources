@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:rmcf1/costco-adjust
+kind: code
+name: rmcf1/costco-adjust
+released_at:
+  value: '2026-12-22'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: A free, local-first, self-hosted Costco 30-day price adjustment tracker.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/rmcf1/costco-adjust
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/rmcf1/costco-adjust
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: R_kgDOWctu1g
+  source_metadata:
+    repository: rmcf1/costco-adjust
+    stars: 40
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: rmcf1/costco-adjust
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active

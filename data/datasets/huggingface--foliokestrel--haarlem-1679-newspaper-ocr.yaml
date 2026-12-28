@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:foliokestrel/haarlem-1679-newspaper-ocr
+kind: dataset
+name: foliokestrel/haarlem-1679-newspaper-ocr
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tHaarlem newspapers, 1679\n\t\n\nSearch 4,317 lines from all 13 issues\
+  \ of the Oprechte Haerlemsche courant listed for 1679 in the KB open newspaper archive. The collection\
+  \ covers 26 pages, with seven issues in January, four in February, one in April and one in September.\
+  \ The calendar gives the holding institution and original pages for each issue. Open the calendar\n\
+  Search both OCR readings for all 13 issues and the library transcript where available. Each date includes\
+  \ a printed line… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1679-newspaper-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/foliokestrel/haarlem-1679-newspaper-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/foliokestrel/haarlem-1679-newspaper-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-28'
+  source_id: foliokestrel/haarlem-1679-newspaper-ocr
+  source_metadata:
+    repository_id: foliokestrel/haarlem-1679-newspaper-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: foliokestrel
+repository_id: foliokestrel/haarlem-1679-newspaper-ocr
+usage: []
+annotations: []
+access: unknown

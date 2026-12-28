@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:Songalberto/simpleocr-pro
+kind: code
+name: Songalberto/simpleocr-pro
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: Simpleocr Pro; batch OCR and document capture tool for Windows desktop; PDF and image text extraction,
+  searchable output, multi-page scanning.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/Songalberto/simpleocr-pro
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/Songalberto/simpleocr-pro
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: R_kgDOWjFk4w
+  source_metadata:
+    repository: Songalberto/simpleocr-pro
+    stars: 19
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: Songalberto/simpleocr-pro
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

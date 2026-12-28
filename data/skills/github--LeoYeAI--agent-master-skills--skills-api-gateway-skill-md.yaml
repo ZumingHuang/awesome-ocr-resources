@@ -1,0 +1,39 @@
+schema_version: 1
+id: skill:github:LeoYeAI/agent-master-skills:skills-api-gateway-skill-md
+kind: skill
+name: LeoYeAI/agent-master-skills / skills/api-gateway/SKILL.md
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: OCR or document workflow declared in SKILL.md.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/LeoYeAI/agent-master-skills/blob/e055ac65b5f2705ace75f9843070c96f6fd06d36/skills/api-gateway/SKILL.md
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/LeoYeAI/agent-master-skills/blob/e055ac65b5f2705ace75f9843070c96f6fd06d36/skills/api-gateway/SKILL.md
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: LeoYeAI/agent-master-skills:skills/api-gateway/SKILL.md
+  source_metadata:
+    repository: LeoYeAI/agent-master-skills
+    manifest_path: skills/api-gateway/SKILL.md
+    ecosystem: agent-skills
+    query: '"document parsing" filename:SKILL.md'
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+ecosystem: agent-skills
+repository: LeoYeAI/agent-master-skills
+manifest_path: skills/api-gateway/SKILL.md
+capabilities: {}

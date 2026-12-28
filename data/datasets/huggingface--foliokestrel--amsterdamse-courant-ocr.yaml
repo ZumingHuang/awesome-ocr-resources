@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:foliokestrel/amsterdamse-courant-ocr
+kind: dataset
+name: foliokestrel/amsterdamse-courant-ocr
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tAmsterdamse courant OCR, 1674–1676\n\t\n\nCompare archive OCR with a\
+  \ second machine reading on 57,569 printed lines from 179 issues of the Amsterdamse courant. Each line\
+  \ has both readings, an original page link and the archive rectangle when available. Coverage follows\
+  \ the exact title in the KB open newspaper archive.\n\n\t\n\t\t\nPaired OCR configuration\nYears\nIssues\n\
+  Pages\nLines\n\n\n\t\t\nyear_1674\n1674\n164\n328\n52,745\n\n\ndefault\n1675–1676\n15\n30\n4,824\n\n\
+  \n\t\n\nThe archive lists issues in every month of… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/amsterdamse-courant-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/foliokestrel/amsterdamse-courant-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/foliokestrel/amsterdamse-courant-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-28'
+  source_id: foliokestrel/amsterdamse-courant-ocr
+  source_metadata:
+    repository_id: foliokestrel/amsterdamse-courant-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: foliokestrel
+repository_id: foliokestrel/amsterdamse-courant-ocr
+usage: []
+annotations: []
+access: unknown

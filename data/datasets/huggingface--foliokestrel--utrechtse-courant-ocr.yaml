@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:foliokestrel/utrechtse-courant-ocr
+kind: dataset
+name: foliokestrel/utrechtse-courant-ocr
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tUtrechtse courant, 1675–1698\n\t\n\nSearch 7,274 printed lines on 72\
+  \ pages of Utrechtse courant. Each line pairs the original archive OCR with a fresh machine reading\
+  \ of the same rectangle and links to the original page. Download the offline word search · Browse the\
+  \ issue calendar\nOpen the downloaded HTML in a browser. Select 1676-07-31, enter Parijs, and search.\
+  \ Open page 4 and compare the print “maer van Parijs” with the readings. The exported hit includes the\
+  \ accession, page, line… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/utrechtse-courant-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/foliokestrel/utrechtse-courant-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/foliokestrel/utrechtse-courant-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-28'
+  source_id: foliokestrel/utrechtse-courant-ocr
+  source_metadata:
+    repository_id: foliokestrel/utrechtse-courant-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: foliokestrel
+repository_id: foliokestrel/utrechtse-courant-ocr
+usage: []
+annotations: []
+access: unknown

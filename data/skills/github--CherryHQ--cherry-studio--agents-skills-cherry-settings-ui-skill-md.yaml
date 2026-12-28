@@ -1,0 +1,39 @@
+schema_version: 1
+id: skill:github:CherryHQ/cherry-studio:agents-skills-cherry-settings-ui-skill-md
+kind: skill
+name: CherryHQ/cherry-studio / .agents/skills/cherry-settings-ui/SKILL.md
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: OCR or document workflow declared in SKILL.md.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/CherryHQ/cherry-studio/blob/e5ab0b679ba7e7a778b218d4e4a8d3166c47f522/.agents/skills/cherry-settings-ui/SKILL.md
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/CherryHQ/cherry-studio/blob/e5ab0b679ba7e7a778b218d4e4a8d3166c47f522/.agents/skills/cherry-settings-ui/SKILL.md
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: CherryHQ/cherry-studio:.agents/skills/cherry-settings-ui/SKILL.md
+  source_metadata:
+    repository: CherryHQ/cherry-studio
+    manifest_path: .agents/skills/cherry-settings-ui/SKILL.md
+    ecosystem: agent-skills
+    query: '"document parsing" filename:SKILL.md'
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+ecosystem: agent-skills
+repository: CherryHQ/cherry-studio
+manifest_path: .agents/skills/cherry-settings-ui/SKILL.md
+capabilities: {}
