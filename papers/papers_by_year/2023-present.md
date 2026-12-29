@@ -109,6 +109,10 @@ Faias Satter, Noor Masrur, Sk. Md. Masudul Ahsan
 Mustafa Sertaç Türkel, Fatma Nur Korkmaz, Ahmet Tuğrul Bayrak
 \[document-vqa\]
 
+**Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering**
+Yuwei Cheng, Qiyuan Liu
+\[document-vqa\]
+
 **Cross-Domain Few-Shot Writer Adaptation for Real-World Handwritten Mathematical Expression Recognition**
 Paulo Grane Gabriel Silva, Lorenz Bernard Marqueses, Joel Ilao
 \[formula-recognition\]\[handwriting-recognition\]
@@ -437,6 +441,10 @@ Chutong Meng, Alec J. Bateman, Antonios Anastasopoulos
 Guy Gisfan, Eli O. David, Nathan S. Netanyahu
 \[text-recognition\]
 
+**MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing**
+Furkan Yilmaz, Habibe Aleyna Tasdemir, Muhammed Faruk Gozay
+\[formula-recognition\]\[document-parsing\]\[handwriting-recognition\]\[text-recognition\]
+
 **MUDDLE: Measuring Understanding of Documents under Distractor and Length Effects**
 Jason Luo, Saibilila Abudukelimu, Judy Song, Andrew Feng, Shivank Garg, Vasu Sharma, Kevin Zhu
 \[document-vqa\]
@@ -628,6 +636,10 @@ Zhongheng Zhou, Yi Sun, Huiguo He, Yuyi Zhang, Peirong Zhang, Yulin Fang, Dezhi 
 **Toryx Stratum: Evidence Selection for Local Multi-Document QA**
 Luis M. Sánchez, Kosrow Dehnad, Marcelo Siero
 \[document-vqa\]
+
+**Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia**
+Lighton Phiri, Peter Daka, Lloyd Hangoma, Harris Shikapande, David Tembo
+\[text-recognition\]
 
 **UniLipi: A Unified Multi-Script OCR for Historical Indic Manuscripts**
 Tathagata Ghosh, Sai Madhusudan Gunda, Simran Singh Sandral, Ravi Kiran Sarvadevabhatla

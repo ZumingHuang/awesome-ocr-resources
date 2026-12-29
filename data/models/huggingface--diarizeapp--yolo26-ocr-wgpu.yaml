@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:diarizeapp/yolo26-ocr-wgpu
+kind: model
+name: diarizeapp/yolo26-ocr-wgpu
+released_at:
+  value: '2026-12-29'
+  precision: day
+added_at: '2026-12-29'
+last_verified_at: '2026-12-29'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/diarizeapp/yolo26-ocr-wgpu
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/diarizeapp/yolo26-ocr-wgpu
+  discovered_via: huggingface
+  discovered_at: '2026-12-29'
+  source_id: diarizeapp/yolo26-ocr-wgpu
+  source_metadata:
+    repository_id: diarizeapp/yolo26-ocr-wgpu
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: diarizeapp
+repository_id: diarizeapp/yolo26-ocr-wgpu
+deployment: []

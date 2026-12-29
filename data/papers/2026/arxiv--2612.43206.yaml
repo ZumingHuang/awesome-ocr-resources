@@ -1,0 +1,60 @@
+schema_version: 1
+id: paper:arxiv:2612.43206
+kind: paper
+name: 'Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from
+  Consumer Dashcam Video in Zambia'
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-29'
+last_verified_at: '2026-12-29'
+summary: 'Road agencies in the so-called Global South typically find potholes by driving and looking.
+  In Zambia, the national road agency surveys about 67,671 km with two instrumented vehicles whose images
+  are analysed after each survey, while the capital''s council records weekly inspections on paper. This
+  paper presents a low-cost alternative in which footage from a consumer dashcam is turned into a geolocated
+  pothole inventory on a commodity computer and published on a web map. Requirements were derived from
+  interviews with the two authorities responsible for the roads of Lusaka. The artificial intelligence
+  contributions are threefold: recovery of the vehicle''s position from the text burned into dashcam video,
+  using optical character recognition, an error-correcting parser and consistency filters; association
+  of repeated detections into unique potholes; and an evaluation of how publicly available pothole detectors
+  transfer to Zambian roads. Against 294 hand-transcribed overlays, the parser recovered 94 to 98% of
+  speeds, coordinates, dates and times, against 47 to 96% for raw optical character recognition. On 1,124
+  adjudicated test frames, released openly, the best public detector reached a mean average precision
+  of 0.024 (intersection over union 0.5); models fine-tuned on public road-damage images reached 0.013
+  to 0.015, and 0.021 to 0.025 with 596 local frames added. On seven annotated stretches, merging detections
+  within 15 m of the vehicle''s position joined neighbouring potholes: even perfect detection would have
+  reported 64 potholes for 191. The pipeline processed footage about 1.4 times faster than real time.'
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.43206
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.43206
+  discovered_via: arxiv
+  discovered_at: '2026-12-29'
+  source_id: '2612.43206'
+  source_metadata:
+    arxiv_id: '2612.43206'
+    doi: null
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Lighton Phiri
+- Peter Daka
+- Lloyd Hangoma
+- Harris Shikapande
+- David Tembo
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.43206'
