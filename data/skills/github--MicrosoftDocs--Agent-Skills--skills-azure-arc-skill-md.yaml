@@ -1,0 +1,39 @@
+schema_version: 1
+id: skill:github:MicrosoftDocs/Agent-Skills:skills-azure-arc-skill-md
+kind: skill
+name: MicrosoftDocs/Agent-Skills / skills/azure-arc/SKILL.md
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: OCR or document workflow declared in SKILL.md.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/MicrosoftDocs/Agent-Skills/blob/245898aba94172cac5b2853283b207299ad8dd01/skills/azure-arc/SKILL.md
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/MicrosoftDocs/Agent-Skills/blob/245898aba94172cac5b2853283b207299ad8dd01/skills/azure-arc/SKILL.md
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: MicrosoftDocs/Agent-Skills:skills/azure-arc/SKILL.md
+  source_metadata:
+    repository: MicrosoftDocs/Agent-Skills
+    manifest_path: skills/azure-arc/SKILL.md
+    ecosystem: agent-skills
+    query: '"document parsing" filename:SKILL.md'
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+ecosystem: agent-skills
+repository: MicrosoftDocs/Agent-Skills
+manifest_path: skills/azure-arc/SKILL.md
+capabilities: {}

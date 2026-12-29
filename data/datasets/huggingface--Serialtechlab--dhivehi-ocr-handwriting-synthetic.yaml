@@ -1,0 +1,46 @@
+schema_version: 1
+id: dataset:huggingface:Serialtechlab/dhivehi-ocr-handwriting-synthetic
+kind: dataset
+name: Serialtechlab/dhivehi-ocr-handwriting-synthetic
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tDhivehi handwriting lines (generated)\n\t\n\nGenerated lines of handwritten\
+  \ Dhivehi with their exact text.\nLetters were cut from a small set of real handwritten pages, checked\
+  \ one by one by a recognition model, and joined into new lines, with changes of pen width, slant and\
+  \ shape, on plain and ruled paper. Rare letters are drawn with handwriting-style fonts. No real page\
+  \ or real sentence of a writer is included.\n100,000 lines to train on, 1,000 kept apart as a test.\n\
+  Everything here is… See the full description on the dataset page: https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-handwriting-synthetic."
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-handwriting-synthetic
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Serialtechlab/dhivehi-ocr-handwriting-synthetic
+  discovered_via: huggingface
+  discovered_at: '2026-12-28'
+  source_id: Serialtechlab/dhivehi-ocr-handwriting-synthetic
+  source_metadata:
+    repository_id: Serialtechlab/dhivehi-ocr-handwriting-synthetic
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: Serialtechlab
+repository_id: Serialtechlab/dhivehi-ocr-handwriting-synthetic
+usage: []
+annotations: []
+access: unknown

@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:works-stone/abbyy-flexicapture-12-standalone
+kind: code
+name: works-stone/abbyy-flexicapture-12-standalone
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: ABBYY FlexiCapture 12 is document capture software that extracts data from scanned paper and
+  PDFs into structured formats for downstream systems.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/works-stone/abbyy-flexicapture-12-standalone
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/works-stone/abbyy-flexicapture-12-standalone
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: R_kgDOWjFwfA
+  source_metadata:
+    repository: works-stone/abbyy-flexicapture-12-standalone
+    stars: 15
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: works-stone/abbyy-flexicapture-12-standalone
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

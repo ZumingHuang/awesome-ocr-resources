@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:montalesdennis877-cmd/wonder-share-full
+kind: code
+name: montalesdennis877-cmd/wonder-share-full
+released_at:
+  value: '2026-12-25'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: Edit PDF text, images, and layouts while preserving surrounding content in Wonder Share Full.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/montalesdennis877-cmd/wonder-share-full
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/montalesdennis877-cmd/wonder-share-full
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: R_kgDOWhgjSw
+  source_metadata:
+    repository: montalesdennis877-cmd/wonder-share-full
+    stars: 133
+    language: HTML
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: montalesdennis877-cmd/wonder-share-full
+landmark: false
+programming_languages:
+- HTML
+maintenance_status: active

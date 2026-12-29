@@ -1,0 +1,42 @@
+schema_version: 1
+id: dataset:huggingface:phonsobon/uui-ocr-captcha
+kind: dataset
+name: phonsobon/uui-ocr-captcha
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tUUI-OCR CAPTCHA\n\t\n\nComputer-generated CAPTCHA images with their\
+  \ text, for training OCR models.\n\nid: image number\nimage: 160x60 grayscale PNG\ntext: the 6 characters\
+  \ in the image (A-Z without I, O, Q; digits without 1)\n\n"
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/phonsobon/uui-ocr-captcha
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/phonsobon/uui-ocr-captcha
+  discovered_via: huggingface
+  discovered_at: '2026-12-28'
+  source_id: phonsobon/uui-ocr-captcha
+  source_metadata:
+    repository_id: phonsobon/uui-ocr-captcha
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: phonsobon
+repository_id: phonsobon/uui-ocr-captcha
+usage: []
+annotations: []
+access: unknown

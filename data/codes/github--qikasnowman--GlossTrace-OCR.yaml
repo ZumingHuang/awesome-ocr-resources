@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:qikasnowman/GlossTrace-OCR
+kind: code
+name: qikasnowman/GlossTrace-OCR
+released_at:
+  value: '2026-12-24'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: Consumer-GPU & Cross-Platform 0.96B Ancient Chinese Vertical OCR (Win/Mac/Linux, ~2GB VRAM, Native
+  Transformers)
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/qikasnowman/GlossTrace-OCR
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/qikasnowman/GlossTrace-OCR
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: R_kgDOWfpByA
+  source_metadata:
+    repository: qikasnowman/GlossTrace-OCR
+    stars: 43
+    language: Python
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: qikasnowman/GlossTrace-OCR
+landmark: false
+programming_languages:
+- Python
+maintenance_status: active

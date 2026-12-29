@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:snaidu696/kofax-power-pdf-standard-5
+kind: code
+name: snaidu696/kofax-power-pdf-standard-5
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: Kofax Power PDF Standard 5 is a PDF editor and converter for Windows. Supports PDF editing, form
+  filling and document conversion.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/snaidu696/kofax-power-pdf-standard-5
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/snaidu696/kofax-power-pdf-standard-5
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: R_kgDOWjFkaw
+  source_metadata:
+    repository: snaidu696/kofax-power-pdf-standard-5
+    stars: 14
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: snaidu696/kofax-power-pdf-standard-5
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

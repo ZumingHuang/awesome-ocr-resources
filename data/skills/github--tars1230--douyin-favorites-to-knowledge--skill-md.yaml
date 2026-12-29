@@ -1,0 +1,39 @@
+schema_version: 1
+id: skill:github:tars1230/douyin-favorites-to-knowledge:skill-md
+kind: skill
+name: tars1230/douyin-favorites-to-knowledge / SKILL.md
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: OCR or document workflow declared in SKILL.md.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/tars1230/douyin-favorites-to-knowledge/blob/788b49e807c99704cccff565008b21175bf91c3c/SKILL.md
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/tars1230/douyin-favorites-to-knowledge/blob/788b49e807c99704cccff565008b21175bf91c3c/SKILL.md
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: tars1230/douyin-favorites-to-knowledge:SKILL.md
+  source_metadata:
+    repository: tars1230/douyin-favorites-to-knowledge
+    manifest_path: SKILL.md
+    ecosystem: agent-skills
+    query: OCR filename:SKILL.md
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+ecosystem: agent-skills
+repository: tars1230/douyin-favorites-to-knowledge
+manifest_path: SKILL.md
+capabilities: {}

@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:MangaTranslate/manga-ocr-bench
+kind: dataset
+name: MangaTranslate/manga-ocr-bench
+released_at:
+  value: '2026-12-27'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for Manga-OCR-Bench (v3.1)\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\
+  \tDataset Summary\n\t\n\nManga-OCR-Bench is a compact, copyright-free multilingual single-page evaluation\
+  \ dataset for manga, manhwa, manhua, and comic OCR pipelines, curated by MangaTranslate.com (mangatranslate.com)\
+  \ / Ficory LLC.\n\nDual License: The 24 benchmark images and manually verified annotations (dataset/)\
+  \ are dedicated to the Public Domain under CC0-1.0; the accompanying evaluator CLI and benchmark scripts\
+  \ are released under… See the full description on the dataset page: https://huggingface.co/datasets/MangaTranslate/manga-ocr-bench."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/MangaTranslate/manga-ocr-bench
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/MangaTranslate/manga-ocr-bench
+  discovered_via: huggingface
+  discovered_at: '2026-12-28'
+  source_id: MangaTranslate/manga-ocr-bench
+  source_metadata:
+    repository_id: MangaTranslate/manga-ocr-bench
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: MangaTranslate
+repository_id: MangaTranslate/manga-ocr-bench
+usage: []
+annotations: []
+access: unknown

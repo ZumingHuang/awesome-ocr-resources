@@ -1,0 +1,42 @@
+schema_version: 1
+id: code:github:yiguoyi1/SpanPaw
+kind: code
+name: yiguoyi1/SpanPaw
+released_at:
+  value: '2026-12-23'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: Local file I/O for AI agents · Rust CLI + MCP server. Search PDFs, spreadsheets and logs within
+  a token budget. Copy exact bytes and preview edits. 智能体本地文件工具。精确定位到页、单元格和行，改 ZIP 里的 Excel 前先预览。流水线可复用原文片段，一次调用完成筛选、导出和逐字节核验。
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/yiguoyi1/SpanPaw
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/yiguoyi1/SpanPaw
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: R_kgDOWeUZPA
+  source_metadata:
+    repository: yiguoyi1/SpanPaw
+    stars: 27
+    language: Rust
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: yiguoyi1/SpanPaw
+landmark: false
+programming_languages:
+- Rust
+maintenance_status: active

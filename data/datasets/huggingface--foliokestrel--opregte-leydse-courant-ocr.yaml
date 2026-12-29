@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:foliokestrel/opregte-leydse-courant-ocr
+kind: dataset
+name: foliokestrel/opregte-leydse-courant-ocr
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tOpregte Leydse courant, 1698\n\t\n\nSearch 4,483 lines across the 26\
+  \ pages of the 13 surviving issues listed under this title in the KB open archive. Every row pairs the\
+  \ archive OCR with a fresh machine reading of the same line rectangle. The issues run from 10 January\
+  \ to 11 August, with gaps. Download the offline word search · Issue calendar\nOpen the downloaded HTML\
+  \ and enter Amsterdam with All dates selected. Exact whole-word search returns 26 lines in the archive\
+  \ reading, 55 in the… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/opregte-leydse-courant-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/foliokestrel/opregte-leydse-courant-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/foliokestrel/opregte-leydse-courant-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-28'
+  source_id: foliokestrel/opregte-leydse-courant-ocr
+  source_metadata:
+    repository_id: foliokestrel/opregte-leydse-courant-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: foliokestrel
+repository_id: foliokestrel/opregte-leydse-courant-ocr
+usage: []
+annotations: []
+access: unknown

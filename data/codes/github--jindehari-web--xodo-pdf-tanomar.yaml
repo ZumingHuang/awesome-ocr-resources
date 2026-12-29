@@ -1,0 +1,41 @@
+schema_version: 1
+id: code:github:jindehari-web/xodo-pdf-tanomar
+kind: code
+name: jindehari-web/xodo-pdf-tanomar
+released_at:
+  value: '2026-12-25'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: Apply OCR to scanned PDFs and permanently redact sensitive passages before sharing.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://github.com/jindehari-web/xodo-pdf-tanomar
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://github.com/jindehari-web/xodo-pdf-tanomar
+  discovered_via: github
+  discovered_at: '2026-12-28'
+  source_id: R_kgDOWhhXBw
+  source_metadata:
+    repository: jindehari-web/xodo-pdf-tanomar
+    stars: 133
+    language: HTML
+    archived: false
+    query: OCR in:name,description,readme
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+repository: jindehari-web/xodo-pdf-tanomar
+landmark: false
+programming_languages:
+- HTML
+maintenance_status: active

@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:emgena/doc_ingest_scanned_ocr_empty_check_teaser
+kind: dataset
+name: emgena/doc_ingest_scanned_ocr_empty_check_teaser
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-28'
+last_verified_at: '2026-12-28'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tDocument Ingestion Empty/Scanned-PDF Check Guard MCP (Open-Core Community\
+  \ Teaser)\n\t\n\n\nDual-Licensing Notice: This free Hugging Face teaser (server_free.py, max 5 scans,\
+  \ & 50-sample train.parquet) is licensed under CC-BY-NC-4.0 (non-commercial research & local evaluation\
+  \ only).\nCommercial use, CI/CD SARIF integration (--scan --sarif --fail-on-critical), and the full\
+  \ 500-sample AST-mutated corpus + 30-incident knowledge_base.json require a commercial license (Stripe\
+  \ Checkout or B2B… See the full description on the dataset page: https://huggingface.co/datasets/emgena/doc_ingest_scanned_ocr_empty_check_teaser."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/emgena/doc_ingest_scanned_ocr_empty_check_teaser
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/emgena/doc_ingest_scanned_ocr_empty_check_teaser
+  discovered_via: huggingface
+  discovered_at: '2026-12-28'
+  source_id: emgena/doc_ingest_scanned_ocr_empty_check_teaser
+  source_metadata:
+    repository_id: emgena/doc_ingest_scanned_ocr_empty_check_teaser
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: emgena
+repository_id: emgena/doc_ingest_scanned_ocr_empty_check_teaser
+usage: []
+annotations: []
+access: unknown
