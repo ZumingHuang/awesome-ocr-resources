@@ -4,6 +4,51 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [todo1999/drawing-ocr-synth-z2c-v39s-1500](https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-v39s-1500) | 2026-12-29 | text-recognition | candidate | 
+	
+		
+	
+	
+		drawing-ocr-synth-z2c-v39s-1500 — 合成の機械図面 1,500 枚（複雑な形・大きな用紙・斜めの字、部品は Zero-To-CAD だけ）
+	
+
+機械図面の項目（寸法・公差・幾何公差・粗さ・面取り・データム・注記・表など）の検出と読みを学ぶための、合成の図面です。実在の図面は一切含みません。
+
+生成器 v39（部品を 2〜5 個つないで穴の並び・ポケット・長穴・切り欠き・段を足した複雑な形）に、斜め（±10〜80°）の項目を 1 枚に 3〜8 個足したもの
+compose 1,000 枚（seed 26200、普通の用紙、1 枚 約 61 項目）＋ big 500 枚（seed 26300、大きな用紙に断面・詳細図・書き込みをぎっしり、1 枚 約 190 項目）
+項目 156,935 個、うち斜め 7,714 個
+部品: Zero-To-CAD-100k の train から 3,000 個（Apache-2.0）。フォントは OFL・DejaVu
+
+
+	
+		
+	
+	
+		中身
+	
+
+images.tar… See the full description on the dataset page: https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-v39s-1500. |
+| [foliokestrel/amsterdamse-courant-1684-line-ocr](https://huggingface.co/datasets/foliokestrel/amsterdamse-courant-1684-line-ocr) | 2026-12-29 | text-recognition | candidate | 
+	
+		
+	
+	
+		Read 1,850 newspaper lines from Amsterdam, 1684
+	
+
+Run a line recognizer on the supplied PNG crops and compare its output with the library transcription. The test set covers 16 scanned pages from all four 1684 Amsterdamse courant accessions in the source catalogue. Each row has a stable ID, the original line image, its reference text and two baseline readings.
+Inspect the 2 August dateline. The city name is visible in the crop, and the neural model reads Umsterdaw. In the 8 March… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/amsterdamse-courant-1684-line-ocr. |
+| [davidxu123689/synthetic-medical-ocr-samples](https://huggingface.co/datasets/davidxu123689/synthetic-medical-ocr-samples) | 2026-12-29 | handwriting-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		Synthetic medical OCR samples: 12 pages with answer keys
+	
+
+12 synthetic medical pages for testing OCR and document extraction: lab reports, checkbox forms, handwritten notes and faxes. Each page comes as a PNG, a PDF with no text layer, and a JSON answer key for every field and table cell.
+Every patient, clinic, date and value is invented, and each page says so in a banner across the top.
+Previews and single-file downloads: https://extract.automedical.net/medical-ocr-dataset/… See the full description on the dataset page: https://huggingface.co/datasets/davidxu123689/synthetic-medical-ocr-samples. |
 | [todo1999/drawing-ocr-synth-z2c-slant-1500](https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-slant-1500) | 2026-12-28 | text-recognition | candidate | 
 	
 		
@@ -50,6 +95,17 @@ images.tar          図面の画像 1,500 枚（images/<束>/<id>.jpg）。展�
 det_train.jsonl     検出の学習 1,450 枚。1 行 1 枚: image, W, H, boxes（[x0, y0, x1, y1, cls]、画素、cls 0 = 項目・1 = 表）、obbs（boxes と同じ並び。この束は全部、軸の枠の 4 隅・angle 0）
 det_val.jsonl       検出の確かめ 50 枚（同じ形）
 read_train.jsonl    読みの学習。1 行 1 切り出し: images, crops（[x0, y0… See the full description on the dataset page: https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-plain-1500. |
+| [pedrolenonn/aquarela-pii-ocr-pt-br](https://huggingface.co/datasets/pedrolenonn/aquarela-pii-ocr-pt-br) | 2026-12-28 | text-recognition | candidate | 
+	
+		
+	
+	
+		Aquarela PII + OCR
+	
+
+104.860 pedidos · 91.331 textos distintos · 119.397 anotações · 12 categorias
+O Aquarela reúne exemplos de treino em português brasileiro para localizar dados pessoais e sensíveis. As categorias fixas são nome de pessoa e endereço. Para as outras dez, o pedido descreve o que extrair. O identificador serve para relacionar a resposta à pergunta. O original pode conter datas como contexto. Datas ficam fora dos alvos e das consultas de treino.
+Esta edição… See the full description on the dataset page: https://huggingface.co/datasets/pedrolenonn/aquarela-pii-ocr-pt-br. |
 | [OdiaGenAIOCR/odia-ocr-chatml-newspaper](https://huggingface.co/datasets/OdiaGenAIOCR/odia-ocr-chatml-newspaper) | 2026-12-28 | text-recognition | candidate | — |
 | [Meddies/meddies-ocr-preview](https://huggingface.co/datasets/Meddies/meddies-ocr-preview) | 2026-12-28 | text-recognition | candidate | 
 	
@@ -128,6 +184,16 @@ Search both OCR readings for all 13 issues and the library transcript where avai
 
 Search 26,850 lines printed on 156 pages of the Oprechte Haerlemsche courant. The KB open archive lists 78 issues for 1678. Each has two pages. It includes 76 issues from January through June and individual issues for 13 September and 8 November. The first 76 issues are held at The National Archives in Kew. The two later issues are held by the Russian State Archive of Ancient Acts in Moscow. Calendar with original pages
 Download the offline word search.… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1678-newspaper-ocr. |
+| [foliokestrel/haarlem-1677-newspaper-ocr](https://huggingface.co/datasets/foliokestrel/haarlem-1677-newspaper-ocr) | 2026-12-28 | text-recognition | candidate | 
+	
+		
+	
+	
+		Haarlem newspaper OCR, 1677
+	
+
+Search 41,363 lines from all 120 issues of the Oprechte Haerlemsche courant listed for 1677 in the KB open newspaper archive. The 240 pages span 119 dates from 1677-01-02 to 1677-12-30. Each row records the archive OCR and a fresh reading of the same boxed line.
+Download the offline word search. Try Amsterdam with all dates selected and exact-word matching. It occurs on 91 lines in the fresh OCR and 0 lines in the archive OCR. Toggle the fresh reading… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1677-newspaper-ocr. |
 | [emgena/doc_ingest_scanned_ocr_empty_check_teaser](https://huggingface.co/datasets/emgena/doc_ingest_scanned_ocr_empty_check_teaser) | 2026-12-28 | text-recognition | candidate | 
 	
 		

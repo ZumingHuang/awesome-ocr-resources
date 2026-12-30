@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:pedrolenonn/aquarela-pii-ocr-pt-br
+kind: dataset
+name: pedrolenonn/aquarela-pii-ocr-pt-br
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-29'
+last_verified_at: '2026-12-29'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tAquarela PII + OCR\n\t\n\n104.860 pedidos · 91.331 textos distintos\
+  \ · 119.397 anotações · 12 categorias\nO Aquarela reúne exemplos de treino em português brasileiro para\
+  \ localizar dados pessoais e sensíveis. As categorias fixas são nome de pessoa e endereço. Para as outras\
+  \ dez, o pedido descreve o que extrair. O identificador serve para relacionar a resposta à pergunta.\
+  \ O original pode conter datas como contexto. Datas ficam fora dos alvos e das consultas de treino.\n\
+  Esta edição… See the full description on the dataset page: https://huggingface.co/datasets/pedrolenonn/aquarela-pii-ocr-pt-br."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/pedrolenonn/aquarela-pii-ocr-pt-br
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/pedrolenonn/aquarela-pii-ocr-pt-br
+  discovered_via: huggingface
+  discovered_at: '2026-12-29'
+  source_id: pedrolenonn/aquarela-pii-ocr-pt-br
+  source_metadata:
+    repository_id: pedrolenonn/aquarela-pii-ocr-pt-br
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: pedrolenonn
+repository_id: pedrolenonn/aquarela-pii-ocr-pt-br
+usage: []
+annotations: []
+access: unknown

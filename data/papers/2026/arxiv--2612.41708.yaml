@@ -1,0 +1,58 @@
+schema_version: 1
+id: paper:arxiv:2612.41708
+kind: paper
+name: 'MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish
+  Document Parsing'
+released_at:
+  value: '2026-12-25'
+  precision: day
+added_at: '2026-12-29'
+last_verified_at: '2026-12-29'
+summary: Open OCR models are trained mostly on English and Chinese documents, and the small ones make
+  many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average
+  these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points.
+  In our data, about 41 percent of the errors on Turkish characters turn one valid word into another,
+  which a spell checker does not catch. We present a model and a benchmark for Turkish document OCR. MoganOCR-TR
+  is a 2B-parameter vision-language model that converts a page image into Markdown with HTML tables and
+  LaTeX formulas. It was obtained by fine-tuning all weights of Qwen3.5-2B on 357,763 samples, 77 percent
+  of them Turkish. TurkishOCR-Bench contains 488 difficult pages from 368 documents in 10 categories,
+  with transcriptions checked word by word by three annotators. The benchmark score is the mean of a text,
+  a table and a formula component. The text component combines the pass rate of automatic unit tests with
+  an estimate of how much correction a page needs. We evaluate 18 models. GPT-6.1 Sol has the highest
+  score (96.2). MoganOCR-TR scores 89.9, compared with 51.0 for its base model, and ranks fourth overall
+  and second on text. Model weights, page images, unit tests and all model outputs are publicly available.
+tasks:
+- formula-recognition
+- document-parsing
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.41708
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.41708
+  discovered_via: arxiv
+  discovered_at: '2026-12-29'
+  source_id: '2612.41708'
+  source_metadata:
+    arxiv_id: '2612.41708'
+    doi: null
+    query: all:"document parsing"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Furkan Yilmaz
+- Habibe Aleyna Tasdemir
+- Muhammed Faruk Gozay
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.41708'

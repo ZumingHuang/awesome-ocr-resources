@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:foliokestrel/haarlem-1677-newspaper-ocr
+kind: dataset
+name: foliokestrel/haarlem-1677-newspaper-ocr
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-29'
+last_verified_at: '2026-12-29'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tHaarlem newspaper OCR, 1677\n\t\n\nSearch 41,363 lines from all 120\
+  \ issues of the Oprechte Haerlemsche courant listed for 1677 in the KB open newspaper archive. The 240\
+  \ pages span 119 dates from 1677-01-02 to 1677-12-30. Each row records the archive OCR and a fresh reading\
+  \ of the same boxed line.\nDownload the offline word search. Try Amsterdam with all dates selected and\
+  \ exact-word matching. It occurs on 91 lines in the fresh OCR and 0 lines in the archive OCR. Toggle\
+  \ the fresh reading… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/haarlem-1677-newspaper-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/foliokestrel/haarlem-1677-newspaper-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/foliokestrel/haarlem-1677-newspaper-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-29'
+  source_id: foliokestrel/haarlem-1677-newspaper-ocr
+  source_metadata:
+    repository_id: foliokestrel/haarlem-1677-newspaper-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: foliokestrel
+repository_id: foliokestrel/haarlem-1677-newspaper-ocr
+usage: []
+annotations: []
+access: unknown

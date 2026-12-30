@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:todo1999/drawing-ocr-synth-z2c-v39s-1500
+kind: dataset
+name: todo1999/drawing-ocr-synth-z2c-v39s-1500
+released_at:
+  value: '2026-12-29'
+  precision: day
+added_at: '2026-12-29'
+last_verified_at: '2026-12-29'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tdrawing-ocr-synth-z2c-v39s-1500 — 合成の機械図面 1,500 枚（複雑な形・大きな用紙・斜めの字、部品は\
+  \ Zero-To-CAD だけ）\n\t\n\n機械図面の項目（寸法・公差・幾何公差・粗さ・面取り・データム・注記・表など）の検出と読みを学ぶための、合成の図面です。実在の図面は一切含みません。\n\
+  \n生成器 v39（部品を 2〜5 個つないで穴の並び・ポケット・長穴・切り欠き・段を足した複雑な形）に、斜め（±10〜80°）の項目を 1 枚に 3〜8 個足したもの\ncompose 1,000\
+  \ 枚（seed 26200、普通の用紙、1 枚 約 61 項目）＋ big 500 枚（seed 26300、大きな用紙に断面・詳細図・書き込みをぎっしり、1 枚 約 190 項目）\n項目 156,935\
+  \ 個、うち斜め 7,714 個\n部品: Zero-To-CAD-100k の train から 3,000 個（Apache-2.0）。フォントは OFL・DejaVu\n\n\n\t\n\t\t\
+  \n\t\n\t\n\t\t中身\n\t\n\nimages.tar… See the full description on the dataset page: https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-v39s-1500."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-v39s-1500
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-v39s-1500
+  discovered_via: huggingface
+  discovered_at: '2026-12-29'
+  source_id: todo1999/drawing-ocr-synth-z2c-v39s-1500
+  source_metadata:
+    repository_id: todo1999/drawing-ocr-synth-z2c-v39s-1500
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: todo1999
+repository_id: todo1999/drawing-ocr-synth-z2c-v39s-1500
+usage: []
+annotations: []
+access: unknown

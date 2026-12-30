@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:meotian/adyge-nano-ocr
+kind: model
+name: meotian/adyge-nano-ocr
+released_at:
+  value: '2026-12-28'
+  precision: day
+added_at: '2026-12-29'
+last_verified_at: '2026-12-29'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/meotian/adyge-nano-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/meotian/adyge-nano-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-29'
+  source_id: meotian/adyge-nano-ocr
+  source_metadata:
+    repository_id: meotian/adyge-nano-ocr
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: meotian
+repository_id: meotian/adyge-nano-ocr
+deployment: []
