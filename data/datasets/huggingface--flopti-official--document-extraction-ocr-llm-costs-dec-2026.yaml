@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:flopti-official/document-extraction-ocr-llm-costs-dec-2026
+kind: dataset
+name: flopti-official/document-extraction-ocr-llm-costs-dec-2026
+released_at:
+  value: '2026-12-30'
+  precision: day
+added_at: '2026-12-30'
+last_verified_at: '2026-12-30'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tPDF, Invoice and Contract Extraction LLM Costs (December 2026)\n\t\n\
+  \nSynthetic monthly cost-planning dataset for high-volume PDF, invoice, and contract extraction. This\
+  \ is a calculated cost comparison, not a measured accuracy or latency benchmark.\n\n\t\n\t\t\n\t\n\t\
+  \n\t\tFiles\n\t\n\n\nmonthly_costs.csv: calculated monthly LLM costs by model and volume (main data\
+  \ file).\nextraction_routing.json: illustrative configuration or schema template.\ninvoice_extraction.schema.json:\
+  \ illustrative configuration or… See the full description on the dataset page: https://huggingface.co/datasets/flopti-official/document-extraction-ocr-llm-costs-dec-2026."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/flopti-official/document-extraction-ocr-llm-costs-dec-2026
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/flopti-official/document-extraction-ocr-llm-costs-dec-2026
+  discovered_via: huggingface
+  discovered_at: '2026-12-30'
+  source_id: flopti-official/document-extraction-ocr-llm-costs-dec-2026
+  source_metadata:
+    repository_id: flopti-official/document-extraction-ocr-llm-costs-dec-2026
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: flopti-official
+repository_id: flopti-official/document-extraction-ocr-llm-costs-dec-2026
+usage: []
+annotations: []
+access: unknown

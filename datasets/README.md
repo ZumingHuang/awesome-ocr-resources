@@ -4,6 +4,41 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [minchau/OCRSynth-evaluation-artifacts](https://huggingface.co/datasets/minchau/OCRSynth-evaluation-artifacts) | 2026-12-30 | text-recognition | candidate | 
+	
+		
+	
+	
+		OCRSynth: evaluation artifacts
+	
+
+Evaluation data for the manuscript Synthetic Error Modeling and Severity Calibration for Vietnamese OCR Text Correction by Hoang Thien Thanh Nguyen, Chau M. Truong and Thanh Binh Nguyen. The repository type "dataset" is used only for hosting: this is not a text corpus, and it contains no OCR input, ground truth or model output.
+The saved predictions of the 94 training runs contain text of third-party corpora, so they are withheld. This package… See the full description on the dataset page: https://huggingface.co/datasets/minchau/OCRSynth-evaluation-artifacts. |
+| [flopti-official/document-extraction-ocr-llm-costs-dec-2026](https://huggingface.co/datasets/flopti-official/document-extraction-ocr-llm-costs-dec-2026) | 2026-12-30 | text-recognition | candidate | 
+	
+		
+	
+	
+		PDF, Invoice and Contract Extraction LLM Costs (December 2026)
+	
+
+Synthetic monthly cost-planning dataset for high-volume PDF, invoice, and contract extraction. This is a calculated cost comparison, not a measured accuracy or latency benchmark.
+
+	
+		
+	
+	
+		Files
+	
+
+
+monthly_costs.csv: calculated monthly LLM costs by model and volume (main data file).
+extraction_routing.json: illustrative configuration or schema template.
+invoice_extraction.schema.json: illustrative configuration or… See the full description on the dataset page: https://huggingface.co/datasets/flopti-official/document-extraction-ocr-llm-costs-dec-2026. |
+| [Asmadiya100/ai-surya-ocr-sft](https://huggingface.co/datasets/Asmadiya100/ai-surya-ocr-sft) | 2026-12-30 | text-recognition | candidate | — |
+| [Asmadiya100/ai-surya-ocr-rlhf](https://huggingface.co/datasets/Asmadiya100/ai-surya-ocr-rlhf) | 2026-12-30 | text-recognition | candidate | — |
+| [Asmadiya100/ai-surya-ocr-2-sft](https://huggingface.co/datasets/Asmadiya100/ai-surya-ocr-2-sft) | 2026-12-30 | text-recognition | candidate | — |
+| [Asmadiya100/ai-surya-ocr-2-rlhf](https://huggingface.co/datasets/Asmadiya100/ai-surya-ocr-2-rlhf) | 2026-12-30 | text-recognition | candidate | — |
 | [todo1999/drawing-ocr-synth-z2c-v39s-1500](https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-v39s-1500) | 2026-12-29 | text-recognition | candidate | 
 	
 		
@@ -28,6 +63,103 @@ compose 1,000 枚（seed 26200、普通の用紙、1 枚 約 61 項目）＋ big
 	
 
 images.tar… See the full description on the dataset page: https://huggingface.co/datasets/todo1999/drawing-ocr-synth-z2c-v39s-1500. |
+| [phonsobon/khmer-plate-ocr-test](https://huggingface.co/datasets/phonsobon/khmer-plate-ocr-test) | 2026-12-29 | text-recognition | candidate | 
+	
+		
+	
+	
+		Khmer license plate OCR
+	
+
+Synthetic pictures of Cambodian license plates with their exact text. The numbers are random and the pictures are drawn by a program, not taken of real vehicles.
+
+	
+		
+Column
+Meaning
+
+
+		
+image_full, text_full
+the full plate and all its text
+
+
+image_khmer, text_khmer
+only the Khmer text
+
+
+image_number, text_number
+only the number
+
+
+image_english, text_english
+only the English text
+
+
+image_other, text_other
+the code of plates without Khmer, such as OI… See the full description on the dataset page: https://huggingface.co/datasets/phonsobon/khmer-plate-ocr-test. |
+| [phonsobon/khmer-plate-ocr](https://huggingface.co/datasets/phonsobon/khmer-plate-ocr) | 2026-12-29 | text-recognition | candidate | 
+	
+		
+	
+	
+		Khmer license plate OCR
+	
+
+Synthetic pictures of Cambodian license plates with their exact text. The numbers are random and the pictures are drawn by a program, not taken of real vehicles.
+
+	
+		
+Column
+Meaning
+
+
+		
+image_full, text_full
+the full plate and all its text
+
+
+image_khmer, text_khmer
+only the Khmer text
+
+
+image_number, text_number
+only the number
+
+
+image_english, text_english
+only the English text
+
+
+image_other, text_other
+the code of plates without Khmer, such as OI… See the full description on the dataset page: https://huggingface.co/datasets/phonsobon/khmer-plate-ocr. |
+| [pappu001/texsprint-latex-ocr-158k](https://huggingface.co/datasets/pappu001/texsprint-latex-ocr-158k) | 2026-12-29 | text-recognition | candidate | — |
+| [Meddies/meddies-ocr-filling](https://huggingface.co/datasets/Meddies/meddies-ocr-filling) | 2026-12-29 | text-recognition | candidate | — |
+| [loay/bhl-impact-gt-pg-ocr-v2](https://huggingface.co/datasets/loay/bhl-impact-gt-pg-ocr-v2) | 2026-12-29 | text-recognition | candidate | 
+	
+		
+	
+	
+		finebooks/bhl-impact-gt — PG-OCR Multilingual v1 (v2.1.0) Results
+	
+
+
+Unofficial preview run (local pure-CPU inference across all 2,165 pages of finebooks/bhl-impact-gt, scored with the frozen finebooks/bhl-ocr-eval scorer: norm=2026-11-30a, scorer=3.0, jiwer==4.0.0, fair default strip_furniture=False). Not an official Hugging Face Jobs submission to the leaderboard. Previous v2.0.0 results (CER 0.0313) remain archived at Git tag v2.0.0.
+
+Full-page pure-CPU ONNX OCR transcriptions… See the full description on the dataset page: https://huggingface.co/datasets/loay/bhl-impact-gt-pg-ocr-v2. |
+| [frohrweck/bavarian-peasant-revolt-1705-ocr](https://huggingface.co/datasets/frohrweck/bavarian-peasant-revolt-1705-ocr) | 2026-12-29 | text-recognition | candidate | 
+	
+		
+	
+	
+		Bavarian Peasant Revolt 1705/06 Complete 3-Part Acts OCR & Bilingual Edition (Riezler & Wallmenich, 1912–1915) (v1.0)
+	
+
+Complete 3-part historical source edition OCR, bilingual EN+DE translations, and historical actor-place social graph of the 1705/06 Bavarian Peasant Revolt against Habsburg occupation (zero raw images)
+
+Permanent Zenodo DOI: https://doi.org/10.5281/zenodo.25756368
+Hugging Face Dataset: frohrweck/bavarian-peasant-revolt-1705-ocr
+Dataset License: CC-BY-NC-SA-4.0… See the full description on the dataset page: https://huggingface.co/datasets/frohrweck/bavarian-peasant-revolt-1705-ocr. |
 | [foliokestrel/amsterdamse-courant-1684-line-ocr](https://huggingface.co/datasets/foliokestrel/amsterdamse-courant-1684-line-ocr) | 2026-12-29 | text-recognition | candidate | 
 	
 		

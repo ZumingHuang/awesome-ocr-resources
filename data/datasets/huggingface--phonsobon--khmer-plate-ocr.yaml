@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:phonsobon/khmer-plate-ocr
+kind: dataset
+name: phonsobon/khmer-plate-ocr
+released_at:
+  value: '2026-12-29'
+  precision: day
+added_at: '2026-12-30'
+last_verified_at: '2026-12-30'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tKhmer license plate OCR\n\t\n\nSynthetic pictures of Cambodian license\
+  \ plates with their exact text. The numbers are random and the pictures are drawn by a program, not\
+  \ taken of real vehicles.\n\n\t\n\t\t\nColumn\nMeaning\n\n\n\t\t\nimage_full, text_full\nthe full plate\
+  \ and all its text\n\n\nimage_khmer, text_khmer\nonly the Khmer text\n\n\nimage_number, text_number\n\
+  only the number\n\n\nimage_english, text_english\nonly the English text\n\n\nimage_other, text_other\n\
+  the code of plates without Khmer, such as OI… See the full description on the dataset page: https://huggingface.co/datasets/phonsobon/khmer-plate-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/phonsobon/khmer-plate-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/phonsobon/khmer-plate-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-30'
+  source_id: phonsobon/khmer-plate-ocr
+  source_metadata:
+    repository_id: phonsobon/khmer-plate-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: phonsobon
+repository_id: phonsobon/khmer-plate-ocr
+usage: []
+annotations: []
+access: unknown

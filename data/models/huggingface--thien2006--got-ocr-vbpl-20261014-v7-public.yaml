@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:thien2006/got-ocr-vbpl-20261014-v7-public
+kind: model
+name: thien2006/got-ocr-vbpl-20261014-v7-public
+released_at:
+  value: '2026-12-29'
+  precision: day
+added_at: '2026-12-30'
+last_verified_at: '2026-12-30'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/thien2006/got-ocr-vbpl-20261014-v7-public
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/thien2006/got-ocr-vbpl-20261014-v7-public
+  discovered_via: huggingface
+  discovered_at: '2026-12-30'
+  source_id: thien2006/got-ocr-vbpl-20261014-v7-public
+  source_metadata:
+    repository_id: thien2006/got-ocr-vbpl-20261014-v7-public
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: thien2006
+repository_id: thien2006/got-ocr-vbpl-20261014-v7-public
+deployment: []
