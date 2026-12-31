@@ -4,6 +4,53 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [waymark-ai/waymark-bench-hc-ocr-v2](https://huggingface.co/datasets/waymark-ai/waymark-bench-hc-ocr-v2) | 2026-12-31 | text-recognition | candidate | 
+	
+		
+	
+	
+		Waymark Healthcare Scanned Document OCR Benchmark v2
+	
+
+150 real degraded scanned Healthcare RCM & Payer JPEG pages across 10 document types (857 exact critical billing/clinical/regulatory tokens) with deterministic exact-match scorer.py and measured CPU & VLM baselines.
+
+Waymark Suite ID: hc-ocr-documents-v2
+100% Synthetic / Zero Real PHI · 100% Vendor-Neutral · Open Deterministic scorer.py Included
+Download everything (including scorer.py, tools.py, results.json, and raw images):… See the full description on the dataset page: https://huggingface.co/datasets/waymark-ai/waymark-bench-hc-ocr-v2. |
+| [WarpifyRobotics/inspection-robot-hour-meter-ocr](https://huggingface.co/datasets/WarpifyRobotics/inspection-robot-hour-meter-ocr) | 2026-12-31 | text-recognition | candidate | 
+	
+		
+	
+	
+		Which pump hour meter photo should a maintenance planner check?
+	
+
+Check the preceding photo first in case A0830. In this synthetic Warpify Robotics test, an inspection robot first reports the review threshold at minute 54. Rereading that photo cannot settle the timing. The original at minute 36 can.
+The purchasing question is whether a maintenance team can retrieve the evidence it needs before passing a reading to a computerized maintenance management system (CMMS). A plausible… See the full description on the dataset page: https://huggingface.co/datasets/WarpifyRobotics/inspection-robot-hour-meter-ocr. |
+| [kraziocloud/year-boundary-batch-ocr](https://huggingface.co/datasets/kraziocloud/year-boundary-batch-ocr) | 2026-12-31 | text-recognition | candidate | 
+	
+		
+	
+	
+		Can a vision model read a batch code across a year change?
+	
+
+Rahul - Krazio Cloud Pvt. Ltd. • https://kraziocloud.com/
+24 synthetic PNG labels rendered with Pillow and a single computer font. Each condition has three pairs differing only by year. Clean, simulated glare (white translucent strip), tilt (±5°), or ink loss (small erased patches). No real data. AI-assisted code and documentation.
+Run OCR only on the PNGs. Save a CSV with file_name,text columns. Run python score.py… See the full description on the dataset page: https://huggingface.co/datasets/kraziocloud/year-boundary-batch-ocr. |
+| [pg-ocr/pretty-good-ocr-benchmark](https://huggingface.co/datasets/pg-ocr/pretty-good-ocr-benchmark) | 2026-12-30 | formula-recognition, text-recognition | candidate | 
+  
+
+
+
+	
+		
+	
+	
+		Pretty Good OCR Benchmark
+	
+
+Pretty Good OCR Benchmark (pg-ocr/pretty-good-ocr-benchmark) is a multilingual document OCR benchmark of 1,892 real-world, open-license page images spanning 18 writing systems, plus mixed-script pages and blank/plate hallucination traps. Each page includes structured reading-order regions, semantic HTML tables (282 pages), LaTeX formulas (66 pages), born-digital PDFs (565 pages), multi-column layouts (72 pages), vertical CJK tategaki (9 pages)… See the full description on the dataset page: https://huggingface.co/datasets/pg-ocr/pretty-good-ocr-benchmark. |
 | [minchau/OCRSynth-evaluation-artifacts](https://huggingface.co/datasets/minchau/OCRSynth-evaluation-artifacts) | 2026-12-30 | text-recognition | candidate | 
 	
 		
@@ -14,6 +61,17 @@
 
 Evaluation data for the manuscript Synthetic Error Modeling and Severity Calibration for Vietnamese OCR Text Correction by Hoang Thien Thanh Nguyen, Chau M. Truong and Thanh Binh Nguyen. The repository type "dataset" is used only for hosting: this is not a text corpus, and it contains no OCR input, ground truth or model output.
 The saved predictions of the 94 training runs contain text of third-party corpora, so they are withheld. This package… See the full description on the dataset page: https://huggingface.co/datasets/minchau/OCRSynth-evaluation-artifacts. |
+| [foliokestrel/dutch-newspaper-ocr-lines](https://huggingface.co/datasets/foliokestrel/dutch-newspaper-ocr-lines) | 2026-12-30 | text-recognition | candidate | 
+	
+		
+	
+	
+		Dutch newspaper OCR lines with page images
+	
+
+Search 168,170 lines from 482 issues of two seventeenth-century newspapers, compare three readings of each line and crop the printed words from 984 page images. The text tables load independently of the images. Download just the pages you need.
+Search online · Download the offline browser edition (ZIP, 29.3 MB)
+On 9 February 1677 in Haarlem, a search for de Ruyter misses this line in the archive OCR. A second OCR model recovers the name… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/dutch-newspaper-ocr-lines. |
 | [flopti-official/document-extraction-ocr-llm-costs-dec-2026](https://huggingface.co/datasets/flopti-official/document-extraction-ocr-llm-costs-dec-2026) | 2026-12-30 | text-recognition | candidate | 
 	
 		
@@ -35,6 +93,19 @@ Synthetic monthly cost-planning dataset for high-volume PDF, invoice, and contra
 monthly_costs.csv: calculated monthly LLM costs by model and volume (main data file).
 extraction_routing.json: illustrative configuration or schema template.
 invoice_extraction.schema.json: illustrative configuration or… See the full description on the dataset page: https://huggingface.co/datasets/flopti-official/document-extraction-ocr-llm-costs-dec-2026. |
+| [eiru-labs/guarani-synth-ocr-bench](https://huggingface.co/datasets/eiru-labs/guarani-synth-ocr-bench) | 2026-12-30 | formula-recognition, text-recognition | candidate | 
+	
+		
+	
+	
+		Guarani Synth OCR Bench
+	
+
+Synthetic OCR and document-layout benchmark for Paraguayan Guarani and Jopara: 4700 images with exact text, boxes, reading order, tables and forms.
+
+⚠️ Todas las imágenes son sintéticas. Ninguna página es un documento real escaneado o fotografiado: las páginas, los formularios, las tablas, los chats y el desgaste (escaneo, fotocopia, foto) se generaron por programa.
+
+Qué es real: los textos de base, que vienen de Wikipedia, corpus públicos y tuits… See the full description on the dataset page: https://huggingface.co/datasets/eiru-labs/guarani-synth-ocr-bench. |
 | [Asmadiya100/ai-surya-ocr-sft](https://huggingface.co/datasets/Asmadiya100/ai-surya-ocr-sft) | 2026-12-30 | text-recognition | candidate | — |
 | [Asmadiya100/ai-surya-ocr-rlhf](https://huggingface.co/datasets/Asmadiya100/ai-surya-ocr-rlhf) | 2026-12-30 | text-recognition | candidate | — |
 | [Asmadiya100/ai-surya-ocr-2-sft](https://huggingface.co/datasets/Asmadiya100/ai-surya-ocr-2-sft) | 2026-12-30 | text-recognition | candidate | — |

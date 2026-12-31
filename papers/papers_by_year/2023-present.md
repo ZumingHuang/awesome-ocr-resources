@@ -261,6 +261,10 @@ Dang Hoai Nam, Nguyen Duy Hieu, Quang Huu Hieu, Vo Nguyen Le Duy
 Eric Ayllon, Abel Gandia, Jorge Calvo-Zaragoza
 \[handwriting-recognition\]\[text-recognition\]
 
+**FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents**
+Guoliang Xu, Pengyue Lu, Zhuoran Zhao, Yunfei Du, Hang Wang, Yadong Li, Wenkang Huang, Xingzhong Xu, Xiao Xu
+\[document-parsing\]
+
 **FinixDoc: Rethinking Financial Document Parsing Beyond Saturated Benchmarks**
 Hang Wang, Jin Zhang, Guoliang Xu, Pengyue Lu, Yao Li, Zijiao Zhang, Tianyu Huang, Weiqi Xiong, Yulong Wang, Chuqiao Lu, Wenkang Huang, Kai Yang, Yadong Li, Hui Li, Xingzhong Xu, Xiao Xu
 \[document-parsing\]
@@ -472,6 +476,10 @@ Xiubo Liang, Jinxing Han, Hongyi Duan, Qizhen Jiang, Yuke Li, Haoqi Zhu, Yu Zhao
 **OCR in the Foundation Model Era: From Specialist Models to Unified Models**
 Zhiheng Li, Zongyang Ma, Jiaxian Chen, Cheng Cui, Yi Liu, Ziqi Zhang, Chunfeng Yuan, Bing Li, Xiang Bai, Weiming Hu
 \[text-detection\]\[text-recognition\]
+
+**OCR Without Neural Nets**
+Xingsong Ye, Yanglin Huang, Pinxuan Chen, Yuanjie Chen, Zhixian Li, Jinzheng Li, Zhiheng Li, Chenyu Mu, Linnan Zhao, Haojie Zhang, Chenmin Yu, Weiyao Zhang, Yunyan Xiao, Conghan Yue, Shijie Li
+\[text-recognition\]
 
 **OCR-MetaReasoning Benchmark: Evaluating the Meta-Reasoning Ability of MLLMs in Text-Rich Image Understanding**
 Gengxu Li, Yuan Wu, Yi Chang

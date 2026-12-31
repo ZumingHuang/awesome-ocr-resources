@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:WarpifyRobotics/inspection-robot-hour-meter-ocr
+kind: dataset
+name: WarpifyRobotics/inspection-robot-hour-meter-ocr
+released_at:
+  value: '2026-12-31'
+  precision: day
+added_at: '2026-12-31'
+last_verified_at: '2026-12-31'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tWhich pump hour meter photo should a maintenance planner check?\n\t\n\
+  \nCheck the preceding photo first in case A0830. In this synthetic Warpify Robotics test, an inspection\
+  \ robot first reports the review threshold at minute 54. Rereading that photo cannot settle the timing.\
+  \ The original at minute 36 can.\nThe purchasing question is whether a maintenance team can retrieve\
+  \ the evidence it needs before passing a reading to a computerized maintenance management system (CMMS).\
+  \ A plausible… See the full description on the dataset page: https://huggingface.co/datasets/WarpifyRobotics/inspection-robot-hour-meter-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/WarpifyRobotics/inspection-robot-hour-meter-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/WarpifyRobotics/inspection-robot-hour-meter-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-31'
+  source_id: WarpifyRobotics/inspection-robot-hour-meter-ocr
+  source_metadata:
+    repository_id: WarpifyRobotics/inspection-robot-hour-meter-ocr
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: WarpifyRobotics
+repository_id: WarpifyRobotics/inspection-robot-hour-meter-ocr
+usage: []
+annotations: []
+access: unknown

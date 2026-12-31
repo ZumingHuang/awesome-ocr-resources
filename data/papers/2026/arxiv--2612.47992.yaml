@@ -1,0 +1,64 @@
+schema_version: 1
+id: paper:arxiv:2612.47992
+kind: paper
+name: 'FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents'
+released_at:
+  value: '2026-12-30'
+  precision: day
+added_at: '2026-12-31'
+last_verified_at: '2026-12-31'
+summary: Misreading content or mismatching evidence in financial documents---where numbers and clauses
+  carry strict business meanings---can distort analytical conclusions. Effective processing must therefore
+  faithfully preserve the original content and structure while grounding downstream judgments and calculations
+  in traceable source evidence. We propose FinixDoc 2.0, which combines the document parsing model FinixDoc-VL
+  with Agentic FinixDoc, an agent execution framework for complex financial document understanding, balancing
+  reliable parsing with evidence-grounded comprehension. In version 2.0, FinixDoc-VL strengthens post-training
+  and targets repetitive generation in full-page transcription. On FinixDocBench, the 0.8B-parameter FinixDoc-VL
+  achieves an overall score of 86.57 (out of 100), ranking first among the compared models. For inference
+  performance, we apply a speculative decoding strategy for acceleration, achieving a 3.54$\times$ speedup
+  over autoregressive decoding. To enhance hard-case training and speed up model iteration, offline case
+  evaluation and online parser are organized into a recursive self-improvement pipeline that trades tokens
+  for accuracy, enabling co-evolution between online and offline stages. In addition, built upon FinixDoc-VL's
+  transcription outputs, Agentic FinixDoc links every cited passage and numerical value used in calculations
+  to its location in the source document, and verifies citations upon answer submission so that both conclusions
+  and computation steps are auditable and traceable. We release a complex financial document benchmark
+  covering ultra-long insurance policy terms and massive cash-value tables. Compared with other general-purpose
+  agent architectures, Agentic FinixDoc balances answer accuracy and evidence completeness on this benchmark.
+tasks:
+- document-parsing
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.47992
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.47992
+  discovered_via: arxiv
+  discovered_at: '2026-12-31'
+  source_id: '2612.47992'
+  source_metadata:
+    arxiv_id: '2612.47992'
+    doi: null
+    query: all:"document parsing"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Guoliang Xu
+- Pengyue Lu
+- Zhuoran Zhao
+- Yunfei Du
+- Hang Wang
+- Yadong Li
+- Wenkang Huang
+- Xingzhong Xu
+- Xiao Xu
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.47992'

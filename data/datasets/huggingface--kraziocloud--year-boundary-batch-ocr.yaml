@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:kraziocloud/year-boundary-batch-ocr
+kind: dataset
+name: kraziocloud/year-boundary-batch-ocr
+released_at:
+  value: '2026-12-31'
+  precision: day
+added_at: '2026-12-31'
+last_verified_at: '2026-12-31'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tCan a vision model read a batch code across a year change?\n\t\n\nRahul\
+  \ - Krazio Cloud Pvt. Ltd. • https://kraziocloud.com/\n24 synthetic PNG labels rendered with Pillow\
+  \ and a single computer font. Each condition has three pairs differing only by year. Clean, simulated\
+  \ glare (white translucent strip), tilt (±5°), or ink loss (small erased patches). No real data. AI-assisted\
+  \ code and documentation.\nRun OCR only on the PNGs. Save a CSV with file_name,text columns. Run python\
+  \ score.py… See the full description on the dataset page: https://huggingface.co/datasets/kraziocloud/year-boundary-batch-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/kraziocloud/year-boundary-batch-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/kraziocloud/year-boundary-batch-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-31'
+  source_id: kraziocloud/year-boundary-batch-ocr
+  source_metadata:
+    repository_id: kraziocloud/year-boundary-batch-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: kraziocloud
+repository_id: kraziocloud/year-boundary-batch-ocr
+usage: []
+annotations: []
+access: unknown

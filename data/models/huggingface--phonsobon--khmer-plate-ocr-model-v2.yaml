@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:phonsobon/khmer-plate-ocr-model-v2
+kind: model
+name: phonsobon/khmer-plate-ocr-model-v2
+released_at:
+  value: '2026-12-30'
+  precision: day
+added_at: '2026-12-31'
+last_verified_at: '2026-12-31'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/phonsobon/khmer-plate-ocr-model-v2
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/phonsobon/khmer-plate-ocr-model-v2
+  discovered_via: huggingface
+  discovered_at: '2026-12-31'
+  source_id: phonsobon/khmer-plate-ocr-model-v2
+  source_metadata:
+    repository_id: phonsobon/khmer-plate-ocr-model-v2
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: phonsobon
+repository_id: phonsobon/khmer-plate-ocr-model-v2
+deployment: []
