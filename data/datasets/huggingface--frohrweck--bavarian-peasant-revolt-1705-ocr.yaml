@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:frohrweck/bavarian-peasant-revolt-1705-ocr
+kind: dataset
+name: frohrweck/bavarian-peasant-revolt-1705-ocr
+released_at:
+  value: '2026-12-29'
+  precision: day
+added_at: '2026-12-30'
+last_verified_at: '2026-12-30'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tBavarian Peasant Revolt 1705/06 Complete 3-Part Acts OCR & Bilingual\
+  \ Edition (Riezler & Wallmenich, 1912–1915) (v1.0)\n\t\n\nComplete 3-part historical source edition\
+  \ OCR, bilingual EN+DE translations, and historical actor-place social graph of the 1705/06 Bavarian\
+  \ Peasant Revolt against Habsburg occupation (zero raw images)\n\nPermanent Zenodo DOI: https://doi.org/10.5281/zenodo.25756368\n\
+  Hugging Face Dataset: frohrweck/bavarian-peasant-revolt-1705-ocr\nDataset License: CC-BY-NC-SA-4.0…\
+  \ See the full description on the dataset page: https://huggingface.co/datasets/frohrweck/bavarian-peasant-revolt-1705-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/frohrweck/bavarian-peasant-revolt-1705-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/frohrweck/bavarian-peasant-revolt-1705-ocr
+  discovered_via: huggingface
+  discovered_at: '2026-12-30'
+  source_id: frohrweck/bavarian-peasant-revolt-1705-ocr
+  source_metadata:
+    repository_id: frohrweck/bavarian-peasant-revolt-1705-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: frohrweck
+repository_id: frohrweck/bavarian-peasant-revolt-1705-ocr
+usage: []
+annotations: []
+access: unknown

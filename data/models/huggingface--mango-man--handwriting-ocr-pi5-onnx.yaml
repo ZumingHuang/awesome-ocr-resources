@@ -1,0 +1,39 @@
+schema_version: 1
+id: model:huggingface:mango-man/handwriting-ocr-pi5-onnx
+kind: model
+name: mango-man/handwriting-ocr-pi5-onnx
+released_at:
+  value: '2026-12-29'
+  precision: day
+added_at: '2026-12-30'
+last_verified_at: '2026-12-30'
+summary: ''
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/mango-man/handwriting-ocr-pi5-onnx
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/mango-man/handwriting-ocr-pi5-onnx
+  discovered_via: huggingface
+  discovered_at: '2026-12-30'
+  source_id: mango-man/handwriting-ocr-pi5-onnx
+  source_metadata:
+    repository_id: mango-man/handwriting-ocr-pi5-onnx
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: mango-man
+repository_id: mango-man/handwriting-ocr-pi5-onnx
+deployment: []
