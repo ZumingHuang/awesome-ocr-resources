@@ -1,0 +1,62 @@
+schema_version: 1
+id: paper:arxiv:2612.47867
+kind: paper
+name: OCR Without Neural Nets
+released_at:
+  value: '2026-12-30'
+  precision: day
+added_at: '2026-12-31'
+last_verified_at: '2026-12-31'
+summary: Deep learning has transformed optical character recognition (OCR), yet much of the process by
+  which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment
+  in making the entire act of reading open to inspection. We return to classical image processing to explore
+  how far we can take a simple visual intuition. The shapes of characters and the spaces between them
+  provide clues to both what we are reading and where one character ends and the next begins. With fonts
+  as its only training data, our reader outperforms Tesseract on 16 of 35 tasks across three public benchmarks,
+  while Tesseract leads overall. The value of an explicit model extends beyond its accuracy. We can trace
+  a transcription back to the image and test competing explanations for an error. We release the full
+  implementation and a browser demo so that anyone can study how the system works and build on it.
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.47867
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.47867
+  discovered_via: arxiv
+  discovered_at: '2026-12-31'
+  source_id: '2612.47867'
+  source_metadata:
+    arxiv_id: '2612.47867'
+    doi: null
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Xingsong Ye
+- Yanglin Huang
+- Pinxuan Chen
+- Yuanjie Chen
+- Zhixian Li
+- Jinzheng Li
+- Zhiheng Li
+- Chenyu Mu
+- Linnan Zhao
+- Haojie Zhang
+- Chenmin Yu
+- Weiyao Zhang
+- Yunyan Xiao
+- Conghan Yue
+- Shijie Li
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.47867'

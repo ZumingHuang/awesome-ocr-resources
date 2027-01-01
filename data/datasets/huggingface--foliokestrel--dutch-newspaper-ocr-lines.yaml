@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:foliokestrel/dutch-newspaper-ocr-lines
+kind: dataset
+name: foliokestrel/dutch-newspaper-ocr-lines
+released_at:
+  value: '2026-12-30'
+  precision: day
+added_at: '2026-12-31'
+last_verified_at: '2026-12-31'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tDutch newspaper OCR lines with page images\n\t\n\nSearch 168,170 lines\
+  \ from 482 issues of two seventeenth-century newspapers, compare three readings of each line and crop\
+  \ the printed words from 984 page images. The text tables load independently of the images. Download\
+  \ just the pages you need.\nSearch online · Download the offline browser edition (ZIP, 29.3 MB)\nOn\
+  \ 9 February 1677 in Haarlem, a search for de Ruyter misses this line in the archive OCR. A second OCR\
+  \ model recovers the name… See the full description on the dataset page: https://huggingface.co/datasets/foliokestrel/dutch-newspaper-ocr-lines."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/foliokestrel/dutch-newspaper-ocr-lines
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/foliokestrel/dutch-newspaper-ocr-lines
+  discovered_via: huggingface
+  discovered_at: '2026-12-31'
+  source_id: foliokestrel/dutch-newspaper-ocr-lines
+  source_metadata:
+    repository_id: foliokestrel/dutch-newspaper-ocr-lines
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: foliokestrel
+repository_id: foliokestrel/dutch-newspaper-ocr-lines
+usage: []
+annotations: []
+access: unknown

@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:waymark-ai/waymark-bench-hc-ocr-v2
+kind: dataset
+name: waymark-ai/waymark-bench-hc-ocr-v2
+released_at:
+  value: '2026-12-31'
+  precision: day
+added_at: '2026-12-31'
+last_verified_at: '2026-12-31'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tWaymark Healthcare Scanned Document OCR Benchmark v2\n\t\n\n150 real\
+  \ degraded scanned Healthcare RCM & Payer JPEG pages across 10 document types (857 exact critical billing/clinical/regulatory\
+  \ tokens) with deterministic exact-match scorer.py and measured CPU & VLM baselines.\n\nWaymark Suite\
+  \ ID: hc-ocr-documents-v2\n100% Synthetic / Zero Real PHI · 100% Vendor-Neutral · Open Deterministic\
+  \ scorer.py Included\nDownload everything (including scorer.py, tools.py, results.json, and raw images):…\
+  \ See the full description on the dataset page: https://huggingface.co/datasets/waymark-ai/waymark-bench-hc-ocr-v2."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/waymark-ai/waymark-bench-hc-ocr-v2
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/waymark-ai/waymark-bench-hc-ocr-v2
+  discovered_via: huggingface
+  discovered_at: '2026-12-31'
+  source_id: waymark-ai/waymark-bench-hc-ocr-v2
+  source_metadata:
+    repository_id: waymark-ai/waymark-bench-hc-ocr-v2
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: waymark-ai
+repository_id: waymark-ai/waymark-bench-hc-ocr-v2
+usage: []
+annotations: []
+access: unknown
