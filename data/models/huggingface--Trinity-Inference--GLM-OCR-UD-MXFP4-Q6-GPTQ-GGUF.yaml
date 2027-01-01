@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Trinity-Inference/GLM-OCR-UD-MXFP4-Q6-GPTQ-GGUF
+kind: model
+name: Trinity-Inference/GLM-OCR-UD-MXFP4-Q6-GPTQ-GGUF
+released_at:
+  value: '2027-01-01'
+  precision: day
+added_at: '2027-01-01'
+last_verified_at: '2027-01-01'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Trinity-Inference/GLM-OCR-UD-MXFP4-Q6-GPTQ-GGUF
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Trinity-Inference/GLM-OCR-UD-MXFP4-Q6-GPTQ-GGUF
+  discovered_via: huggingface
+  discovered_at: '2027-01-01'
+  source_id: Trinity-Inference/GLM-OCR-UD-MXFP4-Q6-GPTQ-GGUF
+  source_metadata:
+    repository_id: Trinity-Inference/GLM-OCR-UD-MXFP4-Q6-GPTQ-GGUF
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: Trinity-Inference
+repository_id: Trinity-Inference/GLM-OCR-UD-MXFP4-Q6-GPTQ-GGUF
+deployment: []

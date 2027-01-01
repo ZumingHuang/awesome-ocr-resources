@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:luluw/indic-ocr-0.8b-GGUF
+kind: model
+name: luluw/indic-ocr-0.8b-GGUF
+released_at:
+  value: '2026-12-31'
+  precision: day
+added_at: '2027-01-01'
+last_verified_at: '2027-01-01'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/luluw/indic-ocr-0.8b-GGUF
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/luluw/indic-ocr-0.8b-GGUF
+  discovered_via: huggingface
+  discovered_at: '2027-01-01'
+  source_id: luluw/indic-ocr-0.8b-GGUF
+  source_metadata:
+    repository_id: luluw/indic-ocr-0.8b-GGUF
+    downloads: 0
+    likes: 1
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: luluw
+repository_id: luluw/indic-ocr-0.8b-GGUF
+deployment: []

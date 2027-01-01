@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:eiru-labs/guarani-synth-ocr-train-open
+kind: dataset
+name: eiru-labs/guarani-synth-ocr-train-open
+released_at:
+  value: '2026-12-31'
+  precision: day
+added_at: '2027-01-01'
+last_verified_at: '2027-01-01'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tGuarani Synth OCR Train Open\n\t\n\nSynthetic text-block images with\
+  \ exact transcriptions to fine-tune OCR models on Paraguayan Guarani. Source texts come from Wikipedia\
+  \ and Mozilla.\n\n⚠️ Todas las imágenes son sintéticas. Ninguna es un documento real escaneado o fotografiado.\
+  \ Los textos salen de Wikipedia y Mozilla, salvo los marcados como inventado.\n\nBloques de texto recortados,\
+  \ con su transcripción exacta, para ajustar modelos de OCR que leen por bloques, como PaddleOCR-VL.\
+  \ No hay… See the full description on the dataset page: https://huggingface.co/datasets/eiru-labs/guarani-synth-ocr-train-open."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/eiru-labs/guarani-synth-ocr-train-open
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/eiru-labs/guarani-synth-ocr-train-open
+  discovered_via: huggingface
+  discovered_at: '2027-01-01'
+  source_id: eiru-labs/guarani-synth-ocr-train-open
+  source_metadata:
+    repository_id: eiru-labs/guarani-synth-ocr-train-open
+    downloads: 20
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: eiru-labs
+repository_id: eiru-labs/guarani-synth-ocr-train-open
+usage: []
+annotations: []
+access: unknown

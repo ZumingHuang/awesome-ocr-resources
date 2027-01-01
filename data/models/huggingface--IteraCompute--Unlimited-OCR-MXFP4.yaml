@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:IteraCompute/Unlimited-OCR-MXFP4
+kind: model
+name: IteraCompute/Unlimited-OCR-MXFP4
+released_at:
+  value: '2027-01-01'
+  precision: day
+added_at: '2027-01-01'
+last_verified_at: '2027-01-01'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/IteraCompute/Unlimited-OCR-MXFP4
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/IteraCompute/Unlimited-OCR-MXFP4
+  discovered_via: huggingface
+  discovered_at: '2027-01-01'
+  source_id: IteraCompute/Unlimited-OCR-MXFP4
+  source_metadata:
+    repository_id: IteraCompute/Unlimited-OCR-MXFP4
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: IteraCompute
+repository_id: IteraCompute/Unlimited-OCR-MXFP4
+deployment: []

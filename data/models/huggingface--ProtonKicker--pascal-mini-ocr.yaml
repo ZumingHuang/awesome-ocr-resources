@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:ProtonKicker/pascal-mini-ocr
+kind: model
+name: ProtonKicker/pascal-mini-ocr
+released_at:
+  value: '2027-01-01'
+  precision: day
+added_at: '2027-01-01'
+last_verified_at: '2027-01-01'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/ProtonKicker/pascal-mini-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/ProtonKicker/pascal-mini-ocr
+  discovered_via: huggingface
+  discovered_at: '2027-01-01'
+  source_id: ProtonKicker/pascal-mini-ocr
+  source_metadata:
+    repository_id: ProtonKicker/pascal-mini-ocr
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: ProtonKicker
+repository_id: ProtonKicker/pascal-mini-ocr
+deployment: []

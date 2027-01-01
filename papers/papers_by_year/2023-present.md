@@ -489,6 +489,10 @@ Gengxu Li, Yuan Wu, Yi Chang
 Zinuo Guo, Min Zhang, Bo Jiang
 \[formula-recognition\]\[handwriting-recognition\]\[text-recognition\]
 
+**On-the-go Personalization in Low-Vision AR Headsets with AI Agents**
+Hrishikesh Haritas, Meghna Rai
+\[text-recognition\]
+
 **One Patch Is Enough: Reinforcement-Optimized Visual Token Grounding for MLLM-Based Scene Text Spotting**
 Rui Tang, Wentao Yang, Peirong Zhang, Yongxin Shi, Shun Zhang, Huiguo He, Lianwen Jin
 \[formula-recognition\]\[text-spotting\]\[text-recognition\]
@@ -580,6 +584,10 @@ Huang Hui, Zhu Haotian, Velcin Julien
 **Sketch2Sim: an end-to-end modular framework for hand-drawn circuit analysis**
 Mohammad Kawsar, Al Amin Islam Ridoy, Md Rakib Hossain, Farzana Akter, AKM Bahalul Haque, Rejwan Bin Sulaiman, Mohammed Amin Almaiah
 \[handwriting-recognition\]\[text-recognition\]
+
+**SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding**
+Rayane Bencharef, Mohamed Cheriet
+\[document-parsing\]
 
 **Sorry Robot, Happy Human: Vision-Language Models Read Only One of Two Legible Typographic Layers**
 Mert İncidelen, Yamen Kashkash, Asya Berker, Murat Aydoğan

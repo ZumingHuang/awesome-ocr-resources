@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:loay/pg-ocr-omniparsebench-v1.1
+kind: dataset
+name: loay/pg-ocr-omniparsebench-v1.1
+released_at:
+  value: '2026-12-31'
+  precision: day
+added_at: '2027-01-01'
+last_verified_at: '2027-01-01'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tPG-OCR 2.2.1 — Official OmniParseBench v1.1 Evaluation (4,532 Pages)\n\
+  \t\n\nFull unmodified evaluation of PG-OCR on datalab-to/omni_parse_bench (omni-parse-bench==1.14.0,\
+  \ 4,532 pages, 57,697 deterministic unit tests) running purely on CPU using a single unrouted multilingual\
+  \ model:\n\nPackage / Runtime: pg-ocr==2.2.1 (pure ONNX Runtime on CPU, zero GPU / zero PyTorch)\nShared\
+  \ ONNX weights: loay/pg-ocr-shared-v1 (v2.2.0)\nRecognizer: loay/pg-ocr-multilingual-v1 (INT8, 51.5\
+  \ MB — no… See the full description on the dataset page: https://huggingface.co/datasets/loay/pg-ocr-omniparsebench-v1.1."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/loay/pg-ocr-omniparsebench-v1.1
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/loay/pg-ocr-omniparsebench-v1.1
+  discovered_via: huggingface
+  discovered_at: '2027-01-01'
+  source_id: loay/pg-ocr-omniparsebench-v1.1
+  source_metadata:
+    repository_id: loay/pg-ocr-omniparsebench-v1.1
+    downloads: 30
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: loay
+repository_id: loay/pg-ocr-omniparsebench-v1.1
+usage: []
+annotations: []
+access: unknown
