@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:loay/britannica-1st-3rd-ocr-1771-1797-pg-ocr
+kind: dataset
+name: loay/britannica-1st-3rd-ocr-1771-1797-pg-ocr
+released_at:
+  value: '2026-12-31'
+  precision: day
+added_at: '2027-01-01'
+last_verified_at: '2027-01-01'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tEncyclopædia Britannica — 1st (1771) & 3rd (1797) Editions OCR (PG-OCR\
+  \ Pure-CPU)\n\t\n\nFull-text, layout-grounded, pure-CPU OCR of all 18,544 pages of the 1st Edition (1771,\
+  \ 3 volumes, 2,724 pages) and 3rd Edition (1797, 18 volumes, 15,820 pages) of the Encyclopædia Britannica\
+  \ (National Library of Scotland public-domain scans mirrored in biglam/britannica).\nBuilt as a reproducible\
+  \ pure-CPU companion to davanstrien/britannica-1st-3rd-ocr-1771-1797 (PaddleOCR-VL-1.8 on 4× RTX PRO\
+  \ 6000… See the full description on the dataset page: https://huggingface.co/datasets/loay/britannica-1st-3rd-ocr-1771-1797-pg-ocr."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/loay/britannica-1st-3rd-ocr-1771-1797-pg-ocr
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/loay/britannica-1st-3rd-ocr-1771-1797-pg-ocr
+  discovered_via: huggingface
+  discovered_at: '2027-01-01'
+  source_id: loay/britannica-1st-3rd-ocr-1771-1797-pg-ocr
+  source_metadata:
+    repository_id: loay/britannica-1st-3rd-ocr-1771-1797-pg-ocr
+    downloads: 24
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: loay
+repository_id: loay/britannica-1st-3rd-ocr-1771-1797-pg-ocr
+usage: []
+annotations: []
+access: unknown

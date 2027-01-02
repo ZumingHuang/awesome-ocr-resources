@@ -1,0 +1,57 @@
+schema_version: 1
+id: paper:arxiv:2612.51009
+kind: paper
+name: 'SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document
+  Understanding'
+released_at:
+  value: '2026-12-31'
+  precision: day
+added_at: '2027-01-01'
+last_verified_at: '2027-01-01'
+summary: 'Despite the growing capabilities of Vision-Language Models (VLMs) in document understanding,
+  how they internally represent document layout remains poorly understood. We investigate the layer-wise
+  decodability of geometric and logical layout information across all core modules of three VLMs using
+  dense, question-independent linear probing at the individual patch level on DocLayNet and PubLayNet.
+  Our results reveal distinct representational dynamics: geometric components become decodable from early
+  vision encoder layers, whereas most logical components reach peak decodability in intermediate language
+  model layers. Logical components exhibiting consistent visual and spatial patterns constitute notable
+  exceptions to this dichotomy. We further investigate layout signals under visual and spatial perturbations,
+  revealing distinct sensitivities across modules and suggesting different underlying representational
+  cues. As a complementary study, we use sparse autoencoders to investigate whether small sets of latent
+  features can be associated with specific layout signals. Through targeted activation interventions,
+  we identify small sets of latent features whose activations can be modulated to steer layout probe logits
+  toward specific layout classes. Together, these findings provide insights into the internal organization,
+  representational dynamics, and steerability of semantic layout signals in VLMs. They lay the groundwork
+  for further interpretability studies in visual document understanding and could inform the design of
+  more layout-aware architectures and targeted layout-level interventions.'
+tasks:
+- document-parsing
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.51009
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.51009
+  discovered_via: arxiv
+  discovered_at: '2027-01-01'
+  source_id: '2612.51009'
+  source_metadata:
+    arxiv_id: '2612.51009'
+    doi: null
+    query: all:"visual document understanding"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Rayane Bencharef
+- Mohamed Cheriet
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.51009'

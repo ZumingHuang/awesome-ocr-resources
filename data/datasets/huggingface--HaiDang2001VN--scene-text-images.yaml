@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:HaiDang2001VN/scene-text-images
+kind: dataset
+name: HaiDang2001VN/scene-text-images
+released_at:
+  value: '2026-12-31'
+  precision: day
+added_at: '2027-01-01'
+last_verified_at: '2027-01-01'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tTìm chữ trong ảnh · Thi thử buổi 5 (PTNK)\n\t\n\nVới mỗi truy vấn, em\
+  \ chọn 10 ảnh khác nhau và xếp các ảnh đúng lên đầu.\nChẳng hạn, em cần tìm cụm “tiếp theo” với tiếng\
+  \ đầu in đậm (bold1) và tiếng sau in nghiêng (italic2). Trong hai cách viết tiếp theo và tiếp theo,\
+  \ chỉ cách thứ nhất đúng.\nCó 3 ảnh trong tập train thỏa yêu cầu này. Để được trọn điểm, em xếp cả 3\
+  \ lên đầu theo thứ tự bất kỳ rồi chọn thêm 7 ảnh khác.\n\n\t\n\t\t\n\t\n\t\n\t\tBắt đầu làm bài\n\t\n\
+  \nĐọc đề bài PDF hoặc bản Markdown. Trang 1… See the full description on the dataset page: https://huggingface.co/datasets/HaiDang2001VN/scene-text-images."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/HaiDang2001VN/scene-text-images
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/HaiDang2001VN/scene-text-images
+  discovered_via: huggingface
+  discovered_at: '2027-01-01'
+  source_id: HaiDang2001VN/scene-text-images
+  source_metadata:
+    repository_id: HaiDang2001VN/scene-text-images
+    downloads: 56
+    likes: 0
+    query: scene text
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 100
+provider: HaiDang2001VN
+repository_id: HaiDang2001VN/scene-text-images
+usage: []
+annotations: []
+access: unknown

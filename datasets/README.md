@@ -27,6 +27,29 @@ Download everything (including scorer.py, tools.py, results.json, and raw images
 
 Check the preceding photo first in case A0830. In this synthetic Warpify Robotics test, an inspection robot first reports the review threshold at minute 54. Rereading that photo cannot settle the timing. The original at minute 36 can.
 The purchasing question is whether a maintenance team can retrieve the evidence it needs before passing a reading to a computerized maintenance management system (CMMS). A plausible… See the full description on the dataset page: https://huggingface.co/datasets/WarpifyRobotics/inspection-robot-hour-meter-ocr. |
+| [loay/pg-ocr-omniparsebench-v1.1](https://huggingface.co/datasets/loay/pg-ocr-omniparsebench-v1.1) | 2026-12-31 | text-recognition | candidate | 
+	
+		
+	
+	
+		PG-OCR 2.2.1 — Official OmniParseBench v1.1 Evaluation (4,532 Pages)
+	
+
+Full unmodified evaluation of PG-OCR on datalab-to/omni_parse_bench (omni-parse-bench==1.14.0, 4,532 pages, 57,697 deterministic unit tests) running purely on CPU using a single unrouted multilingual model:
+
+Package / Runtime: pg-ocr==2.2.1 (pure ONNX Runtime on CPU, zero GPU / zero PyTorch)
+Shared ONNX weights: loay/pg-ocr-shared-v1 (v2.2.0)
+Recognizer: loay/pg-ocr-multilingual-v1 (INT8, 51.5 MB — no… See the full description on the dataset page: https://huggingface.co/datasets/loay/pg-ocr-omniparsebench-v1.1. |
+| [loay/britannica-1st-3rd-ocr-1771-1797-pg-ocr](https://huggingface.co/datasets/loay/britannica-1st-3rd-ocr-1771-1797-pg-ocr) | 2026-12-31 | text-recognition | candidate | 
+	
+		
+	
+	
+		Encyclopædia Britannica — 1st (1771) & 3rd (1797) Editions OCR (PG-OCR Pure-CPU)
+	
+
+Full-text, layout-grounded, pure-CPU OCR of all 18,544 pages of the 1st Edition (1771, 3 volumes, 2,724 pages) and 3rd Edition (1797, 18 volumes, 15,820 pages) of the Encyclopædia Britannica (National Library of Scotland public-domain scans mirrored in biglam/britannica).
+Built as a reproducible pure-CPU companion to davanstrien/britannica-1st-3rd-ocr-1771-1797 (PaddleOCR-VL-1.8 on 4× RTX PRO 6000… See the full description on the dataset page: https://huggingface.co/datasets/loay/britannica-1st-3rd-ocr-1771-1797-pg-ocr. |
 | [kraziocloud/year-boundary-batch-ocr](https://huggingface.co/datasets/kraziocloud/year-boundary-batch-ocr) | 2026-12-31 | text-recognition | candidate | 
 	
 		
@@ -38,6 +61,89 @@ The purchasing question is whether a maintenance team can retrieve the evidence 
 Rahul - Krazio Cloud Pvt. Ltd. • https://kraziocloud.com/
 24 synthetic PNG labels rendered with Pillow and a single computer font. Each condition has three pairs differing only by year. Clean, simulated glare (white translucent strip), tilt (±5°), or ink loss (small erased patches). No real data. AI-assisted code and documentation.
 Run OCR only on the PNGs. Save a CSV with file_name,text columns. Run python score.py… See the full description on the dataset page: https://huggingface.co/datasets/kraziocloud/year-boundary-batch-ocr. |
+| [HaiDang2001VN/scene-text-images](https://huggingface.co/datasets/HaiDang2001VN/scene-text-images) | 2026-12-31 | text-recognition | candidate | 
+	
+		
+	
+	
+		Tìm chữ trong ảnh · Thi thử buổi 5 (PTNK)
+	
+
+Với mỗi truy vấn, em chọn 10 ảnh khác nhau và xếp các ảnh đúng lên đầu.
+Chẳng hạn, em cần tìm cụm “tiếp theo” với tiếng đầu in đậm (bold1) và tiếng sau in nghiêng (italic2). Trong hai cách viết tiếp theo và tiếp theo, chỉ cách thứ nhất đúng.
+Có 3 ảnh trong tập train thỏa yêu cầu này. Để được trọn điểm, em xếp cả 3 lên đầu theo thứ tự bất kỳ rồi chọn thêm 7 ảnh khác.
+
+	
+		
+	
+	
+		Bắt đầu làm bài
+	
+
+Đọc đề bài PDF hoặc bản Markdown. Trang 1… See the full description on the dataset page: https://huggingface.co/datasets/HaiDang2001VN/scene-text-images. |
+| [eiru-labs/guarani-synth-ocr-train-open](https://huggingface.co/datasets/eiru-labs/guarani-synth-ocr-train-open) | 2026-12-31 | text-recognition | candidate | 
+	
+		
+	
+	
+		Guarani Synth OCR Train Open
+	
+
+Synthetic text-block images with exact transcriptions to fine-tune OCR models on Paraguayan Guarani. Source texts come from Wikipedia and Mozilla.
+
+⚠️ Todas las imágenes son sintéticas. Ninguna es un documento real escaneado o fotografiado. Los textos salen de Wikipedia y Mozilla, salvo los marcados como inventado.
+
+Bloques de texto recortados, con su transcripción exacta, para ajustar modelos de OCR que leen por bloques, como PaddleOCR-VL. No hay… See the full description on the dataset page: https://huggingface.co/datasets/eiru-labs/guarani-synth-ocr-train-open. |
+| [BH-Language-AI/bs-doc-ocr-v01](https://huggingface.co/datasets/BH-Language-AI/bs-doc-ocr-v01) | 2026-12-31 | text-recognition | candidate | 
+	
+		
+	
+	
+		bs-doc-ocr-v01 (draft)
+	
+
+
+	
+		
+	
+	
+		Layout
+	
+
+
+raw/ — original PDFs (downloaded via k.pro)
+images/<split>/<doc_id>/page_0001.png
+records/<split>.jsonl
+meta/sources.csv (url, sha256, date, license/terms)
+meta/splits.json
+
+
+	
+		
+	
+	
+		Record (JSONL)
+	
+
+{"id":"doc-p0001","doc_id":"doc","pdf":"file.pdf","page":1,"image":"images/train/doc/page_0001.png","pdf_text":"...","text_gold":"","lang":"bs","needs_ocr":false,"source_type":"digital|scan|form","layout":"text|table|mixed"… See the full description on the dataset page: https://huggingface.co/datasets/BH-Language-AI/bs-doc-ocr-v01. |
+| [RevolutionCrossroads/Revolution_Crossroads_OCR_Evaluation](https://huggingface.co/datasets/RevolutionCrossroads/Revolution_Crossroads_OCR_Evaluation) | 2026-12-30 | text-recognition | candidate | 
+	
+		
+	
+	
+		Dataset Card for Revolution Crossroads OCR Evaluation
+	
+
+
+	
+		
+	
+	
+		Dataset Summary
+	
+
+This dataset documents the evaluation of Datalab OCR for two Revolution Crossroads collections: NARA Revolutionary War pension files and Library of Congress Chronicling America newspapers. It contains 2,273,788 page-level records of measurements, quality flags, selected human reviews, and decisions about which pages to rerun and which OCR output to retain.
+It is a derivative evaluation dataset… See the full description on the dataset page: https://huggingface.co/datasets/RevolutionCrossroads/Revolution_Crossroads_OCR_Evaluation. |
 | [pg-ocr/pretty-good-ocr-benchmark](https://huggingface.co/datasets/pg-ocr/pretty-good-ocr-benchmark) | 2026-12-30 | formula-recognition, text-recognition | candidate | 
   
 

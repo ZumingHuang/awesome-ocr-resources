@@ -1,0 +1,39 @@
+schema_version: 1
+id: model:huggingface:cstr/muharaf-arabic-ocr-GGUF
+kind: model
+name: cstr/muharaf-arabic-ocr-GGUF
+released_at:
+  value: '2027-01-01'
+  precision: day
+added_at: '2027-01-01'
+last_verified_at: '2027-01-01'
+summary: ''
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/cstr/muharaf-arabic-ocr-GGUF
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/cstr/muharaf-arabic-ocr-GGUF
+  discovered_via: huggingface
+  discovered_at: '2027-01-01'
+  source_id: cstr/muharaf-arabic-ocr-GGUF
+  source_metadata:
+    repository_id: cstr/muharaf-arabic-ocr-GGUF
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: cstr
+repository_id: cstr/muharaf-arabic-ocr-GGUF
+deployment: []

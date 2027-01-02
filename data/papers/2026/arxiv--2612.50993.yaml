@@ -1,0 +1,59 @@
+schema_version: 1
+id: paper:arxiv:2612.50993
+kind: paper
+name: On-the-go Personalization in Low-Vision AR Headsets with AI Agents
+released_at:
+  value: '2026-12-31'
+  precision: day
+added_at: '2027-01-01'
+last_verified_at: '2027-01-01'
+summary: Augmented reality (AR) headsets have emerged as assistive tools for people with low vision (PLV)
+  by rendering visual enhancements on their surroundings. We posit that dynamic personalization is essential
+  to truly harness their effectiveness. A person's assistive needs change across environments, and current
+  systems do not automatically adapt their visual enhancements on the fly, with users resorting to cumbersome
+  manual tuning. Further, the processing power of headsets varies, and the computational budget depends
+  strongly on the user's current needs, the hardware, and the battery level. Existing work does not optimize
+  the enhancement applied across these system constraints. Finally, several excellent situation-specific
+  tools, such as kitchen aids, have been developed, but to benefit from them, users must know that each
+  tool exists, install it as a separate application, and switch to it whenever the situation comes up.
+  To remedy this, we present ModuLens, a framework that uses a large language model (LLM) agent to select
+  and configure enhancements for each environment. The framework uses a fast loop for latency-critical
+  functions such as collision detection and a slow loop for heavier modules such as optical character
+  recognition. Each enhancement is represented as a "module" with metadata describing its parameters,
+  latency, and requirements. Further, situation-specific tools can be implemented as a "module" in this
+  framework, and the agent can invoke them whenever the user faces the corresponding situation. In a simulation
+  with ten patients and everyday first-person video, presets fitted to each patient cut the time that
+  the view was unusable from 49% to 26%, and switching presets with the situation cut it to 23%. These
+  presets were found by trying candidates in the simulator. Plans written directly by a small LLM left
+  42% unusable, more than simple hand-written rules did (36%).
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://arxiv.org/abs/2612.50993
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://arxiv.org/abs/2612.50993
+  discovered_via: arxiv
+  discovered_at: '2027-01-01'
+  source_id: '2612.50993'
+  source_metadata:
+    arxiv_id: '2612.50993'
+    doi: null
+    query: all:"optical character recognition"
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+authors:
+- Hrishikesh Haritas
+- Meghna Rai
+year: 2026
+venue: arXiv
+publication_status: preprint
+arxiv_id: '2612.50993'
