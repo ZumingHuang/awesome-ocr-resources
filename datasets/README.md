@@ -4,6 +4,62 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [MangaTranslate/photo-ocr-vertical-bench](https://huggingface.co/datasets/MangaTranslate/photo-ocr-vertical-bench) | 2027-01-02 | text-recognition | candidate | 
+	
+		
+	
+	
+		PhotoOCR-Vertical-Bench v1.0
+	
+
+
+Authors: Kely Jian, Richard Long, and Ethan Lin (ORCID 0009-0006-2028-2289 · MangaTranslate Research, Ficory LLC · hello@mangatranslate.com)
+Companion GitHub Repository (36 PNG Plates + MIT Scripts): https://github.com/MangaTranslate/photo-ocr-vertical-bench
+Archival DOI (Zenodo): 10.5281/zenodo.25892233 (Record 25892233 · Concept DOI 10.5281/zenodo.25892232)
+Dataset License: Creative Commons Zero v1.0 Universal (CC0-1.0 Public Domain Dedication) —… See the full description on the dataset page: https://huggingface.co/datasets/MangaTranslate/photo-ocr-vertical-bench. |
+| [BilalBill/clinical-ocr-synth](https://huggingface.co/datasets/BilalBill/clinical-ocr-synth) | 2027-01-02 | text-recognition | candidate | — |
+| [gilje/kdoc-ocrbench-v2-papernaru-core-v1.0.0](https://huggingface.co/datasets/gilje/kdoc-ocrbench-v2-papernaru-core-v1.0.0) | 2027-01-01 | text-recognition | candidate | 
+	
+		
+	
+	
+		PaperNaru Core 1.0.0 — KDoc-OCRBench-V2 Official Predictions Archive
+	
+
+Data-only prediction archive and unmodified official scorer reports for PaperNaru Core 1.0.0 on ONTHEIT/KDoc-OCRBench-V2 (849 single-page Korean public-sector PDFs, 56,197 verified unit tests + 849 baseline tests = 57,046 total tests).
+
+Author: Gilje Seong (rp0927@gmail.com)
+Engine: PaperNaru Core 1.0.0 (100% offline local Apple Silicon execution; no cloud API calls)
+Disclosure Scope: Data-only Markdown… See the full description on the dataset page: https://huggingface.co/datasets/gilje/kdoc-ocrbench-v2-papernaru-core-v1.0.0. |
+| [Celarvel/BetterRecall-OCR-2.0-data](https://huggingface.co/datasets/Celarvel/BetterRecall-OCR-2.0-data) | 2027-01-01 | text-recognition | candidate | 
+	
+		
+	
+	
+		BetterRecall OCR 2.0: training and test data
+	
+
+Data of BetterRecall OCR 2.0 and OCR 2.0 Lite: pictures of single text lines in 41 languages.
+Each .tar has the pictures, and the .tsv with the same name has the text. In files with photos from Bharat Scene Text, the column photo names the source photo. Arabic, Persian and Urdu text is stored in visual order, from left to right, as the model returns it.
+
+	
+		
+	
+	
+		Training
+	
+
+
+	
+		
+Files
+What it is
+Licence
+
+
+		
+train/drawn-*
+Lines we… See the full description on the dataset page: https://huggingface.co/datasets/Celarvel/BetterRecall-OCR-2.0-data. |
 | [waymark-ai/waymark-bench-hc-ocr-v2](https://huggingface.co/datasets/waymark-ai/waymark-bench-hc-ocr-v2) | 2026-12-31 | text-recognition | candidate | 
 	
 		

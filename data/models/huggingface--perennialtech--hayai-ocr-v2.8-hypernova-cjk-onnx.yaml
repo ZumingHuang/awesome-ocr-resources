@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:perennialtech/hayai-ocr-v2.8-hypernova-cjk-onnx
+kind: model
+name: perennialtech/hayai-ocr-v2.8-hypernova-cjk-onnx
+released_at:
+  value: '2027-01-02'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/perennialtech/hayai-ocr-v2.8-hypernova-cjk-onnx
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/perennialtech/hayai-ocr-v2.8-hypernova-cjk-onnx
+  discovered_via: huggingface
+  discovered_at: '2027-01-02'
+  source_id: perennialtech/hayai-ocr-v2.8-hypernova-cjk-onnx
+  source_metadata:
+    repository_id: perennialtech/hayai-ocr-v2.8-hypernova-cjk-onnx
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: perennialtech
+repository_id: perennialtech/hayai-ocr-v2.8-hypernova-cjk-onnx
+deployment: []

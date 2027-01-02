@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:MangaTranslate/photo-ocr-vertical-bench
+kind: dataset
+name: MangaTranslate/photo-ocr-vertical-bench
+released_at:
+  value: '2027-01-02'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tPhotoOCR-Vertical-Bench v1.0\n\t\n\n\nAuthors: Kely Jian, Richard Long,\
+  \ and Ethan Lin (ORCID 0009-0006-2028-2289 · MangaTranslate Research, Ficory LLC · hello@mangatranslate.com)\n\
+  Companion GitHub Repository (36 PNG Plates + MIT Scripts): https://github.com/MangaTranslate/photo-ocr-vertical-bench\n\
+  Archival DOI (Zenodo): 10.5281/zenodo.25892233 (Record 25892233 · Concept DOI 10.5281/zenodo.25892232)\n\
+  Dataset License: Creative Commons Zero v1.0 Universal (CC0-1.0 Public Domain Dedication) —… See the\
+  \ full description on the dataset page: https://huggingface.co/datasets/MangaTranslate/photo-ocr-vertical-bench."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/MangaTranslate/photo-ocr-vertical-bench
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/MangaTranslate/photo-ocr-vertical-bench
+  discovered_via: huggingface
+  discovered_at: '2027-01-02'
+  source_id: MangaTranslate/photo-ocr-vertical-bench
+  source_metadata:
+    repository_id: MangaTranslate/photo-ocr-vertical-bench
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: MangaTranslate
+repository_id: MangaTranslate/photo-ocr-vertical-bench
+usage: []
+annotations: []
+access: unknown

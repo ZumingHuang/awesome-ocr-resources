@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:gilje/kdoc-ocrbench-v2-papernaru-core-v1.0.0
+kind: dataset
+name: gilje/kdoc-ocrbench-v2-papernaru-core-v1.0.0
+released_at:
+  value: '2027-01-01'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tPaperNaru Core 1.0.0 — KDoc-OCRBench-V2 Official Predictions Archive\n\
+  \t\n\nData-only prediction archive and unmodified official scorer reports for PaperNaru Core 1.0.0 on\
+  \ ONTHEIT/KDoc-OCRBench-V2 (849 single-page Korean public-sector PDFs, 56,197 verified unit tests +\
+  \ 849 baseline tests = 57,046 total tests).\n\nAuthor: Gilje Seong (rp0927@gmail.com)\nEngine: PaperNaru\
+  \ Core 1.0.0 (100% offline local Apple Silicon execution; no cloud API calls)\nDisclosure Scope: Data-only\
+  \ Markdown… See the full description on the dataset page: https://huggingface.co/datasets/gilje/kdoc-ocrbench-v2-papernaru-core-v1.0.0."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/gilje/kdoc-ocrbench-v2-papernaru-core-v1.0.0
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/gilje/kdoc-ocrbench-v2-papernaru-core-v1.0.0
+  discovered_via: huggingface
+  discovered_at: '2027-01-02'
+  source_id: gilje/kdoc-ocrbench-v2-papernaru-core-v1.0.0
+  source_metadata:
+    repository_id: gilje/kdoc-ocrbench-v2-papernaru-core-v1.0.0
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: gilje
+repository_id: gilje/kdoc-ocrbench-v2-papernaru-core-v1.0.0
+usage: []
+annotations: []
+access: unknown

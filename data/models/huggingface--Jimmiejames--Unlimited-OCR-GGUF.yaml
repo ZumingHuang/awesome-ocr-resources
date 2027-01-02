@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Jimmiejames/Unlimited-OCR-GGUF
+kind: model
+name: Jimmiejames/Unlimited-OCR-GGUF
+released_at:
+  value: '2027-01-01'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Jimmiejames/Unlimited-OCR-GGUF
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Jimmiejames/Unlimited-OCR-GGUF
+  discovered_via: huggingface
+  discovered_at: '2027-01-02'
+  source_id: Jimmiejames/Unlimited-OCR-GGUF
+  source_metadata:
+    repository_id: Jimmiejames/Unlimited-OCR-GGUF
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: Jimmiejames
+repository_id: Jimmiejames/Unlimited-OCR-GGUF
+deployment: []

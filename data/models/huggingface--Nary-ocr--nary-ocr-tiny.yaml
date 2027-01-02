@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:Nary-ocr/nary-ocr-tiny
+kind: model
+name: Nary-ocr/nary-ocr-tiny
+released_at:
+  value: '2027-01-01'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/Nary-ocr/nary-ocr-tiny
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/Nary-ocr/nary-ocr-tiny
+  discovered_via: huggingface
+  discovered_at: '2027-01-02'
+  source_id: Nary-ocr/nary-ocr-tiny
+  source_metadata:
+    repository_id: Nary-ocr/nary-ocr-tiny
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: Nary-ocr
+repository_id: Nary-ocr/nary-ocr-tiny
+deployment: []

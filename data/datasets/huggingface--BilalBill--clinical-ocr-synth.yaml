@@ -1,0 +1,40 @@
+schema_version: 1
+id: dataset:huggingface:BilalBill/clinical-ocr-synth
+kind: dataset
+name: BilalBill/clinical-ocr-synth
+released_at:
+  value: '2027-01-02'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/BilalBill/clinical-ocr-synth
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/BilalBill/clinical-ocr-synth
+  discovered_via: huggingface
+  discovered_at: '2027-01-02'
+  source_id: BilalBill/clinical-ocr-synth
+  source_metadata:
+    repository_id: BilalBill/clinical-ocr-synth
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: BilalBill
+repository_id: BilalBill/clinical-ocr-synth
+usage: []
+annotations: []
+access: unknown

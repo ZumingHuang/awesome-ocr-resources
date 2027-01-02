@@ -1,0 +1,45 @@
+schema_version: 1
+id: dataset:huggingface:Celarvel/BetterRecall-OCR-2.0-data
+kind: dataset
+name: Celarvel/BetterRecall-OCR-2.0-data
+released_at:
+  value: '2027-01-01'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: "\n\t\n\t\t\n\t\n\t\n\t\tBetterRecall OCR 2.0: training and test data\n\t\n\nData of BetterRecall\
+  \ OCR 2.0 and OCR 2.0 Lite: pictures of single text lines in 41 languages.\nEach .tar has the pictures,\
+  \ and the .tsv with the same name has the text. In files with photos from Bharat Scene Text, the column\
+  \ photo names the source photo. Arabic, Persian and Urdu text is stored in visual order, from left to\
+  \ right, as the model returns it.\n\n\t\n\t\t\n\t\n\t\n\t\tTraining\n\t\n\n\n\t\n\t\t\nFiles\nWhat it\
+  \ is\nLicence\n\n\n\t\t\ntrain/drawn-*\nLines we… See the full description on the dataset page: https://huggingface.co/datasets/Celarvel/BetterRecall-OCR-2.0-data."
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/datasets/Celarvel/BetterRecall-OCR-2.0-data
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/datasets/Celarvel/BetterRecall-OCR-2.0-data
+  discovered_via: huggingface
+  discovered_at: '2027-01-02'
+  source_id: Celarvel/BetterRecall-OCR-2.0-data
+  source_metadata:
+    repository_id: Celarvel/BetterRecall-OCR-2.0-data
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 90
+provider: Celarvel
+repository_id: Celarvel/BetterRecall-OCR-2.0-data
+usage: []
+annotations: []
+access: unknown
