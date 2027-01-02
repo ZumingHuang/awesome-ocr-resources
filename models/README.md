@@ -4,10 +4,19 @@
 
 | Resource | Released | Tasks | Status | Description |
 | --- | --- | --- | --- | --- |
+| [perennialtech/hayai-ocr-v2.8-hypernova-cjk-onnx](https://huggingface.co/perennialtech/hayai-ocr-v2.8-hypernova-cjk-onnx) | 2027-01-02 | text-recognition | candidate | — |
+| [perennialtech/hayai-ocr-v2.8-hypernova-cjk](https://huggingface.co/perennialtech/hayai-ocr-v2.8-hypernova-cjk) | 2027-01-02 | text-recognition | candidate | — |
+| [lovetech-ai/lt-ocr-v1-fast](https://huggingface.co/lovetech-ai/lt-ocr-v1-fast) | 2027-01-02 | text-recognition | candidate | — |
+| [lovetech-ai/lt-ocr-v1-b](https://huggingface.co/lovetech-ai/lt-ocr-v1-b) | 2027-01-02 | text-recognition | candidate | — |
+| [lovetech-ai/lt-ocr-v1](https://huggingface.co/lovetech-ai/lt-ocr-v1) | 2027-01-02 | text-recognition | candidate | — |
+| [litert-community/DT-OCR-1.0](https://huggingface.co/litert-community/DT-OCR-1.0) | 2027-01-02 | text-recognition | candidate | — |
 | [Uzhi-AI/Uzhi-OCR-Luma-3.4](https://huggingface.co/Uzhi-AI/Uzhi-OCR-Luma-3.4) | 2027-01-01 | text-recognition | candidate | — |
 | [Trinity-Inference/GLM-OCR-UD-MXFP4-Q6-GPTQ-GGUF](https://huggingface.co/Trinity-Inference/GLM-OCR-UD-MXFP4-Q6-GPTQ-GGUF) | 2027-01-01 | text-recognition | candidate | — |
 | [Trinity-Inference/GLM-OCR-UD-MXFP4-GPTQ](https://huggingface.co/Trinity-Inference/GLM-OCR-UD-MXFP4-GPTQ) | 2027-01-01 | text-recognition | candidate | — |
 | [ProtonKicker/pascal-mini-ocr](https://huggingface.co/ProtonKicker/pascal-mini-ocr) | 2027-01-01 | text-recognition | candidate | — |
+| [Nary-ocr/nary-ocr-tiny](https://huggingface.co/Nary-ocr/nary-ocr-tiny) | 2027-01-01 | text-recognition | candidate | — |
+| [loay/Arabic-OCR-OvisOCR3](https://huggingface.co/loay/Arabic-OCR-OvisOCR3) | 2027-01-01 | handwriting-recognition, text-recognition | candidate | — |
+| [Jimmiejames/Unlimited-OCR-GGUF](https://huggingface.co/Jimmiejames/Unlimited-OCR-GGUF) | 2027-01-01 | text-recognition | candidate | — |
 | [IteraCompute/Unlimited-OCR-NVFP4](https://huggingface.co/IteraCompute/Unlimited-OCR-NVFP4) | 2027-01-01 | text-recognition | candidate | — |
 | [IteraCompute/Unlimited-OCR-MXFP4](https://huggingface.co/IteraCompute/Unlimited-OCR-MXFP4) | 2027-01-01 | text-recognition | candidate | — |
 | [IteraCompute/MiniCPM-OCR-1.0-NVFP4](https://huggingface.co/IteraCompute/MiniCPM-OCR-1.0-NVFP4) | 2027-01-01 | text-recognition | candidate | — |
@@ -16,12 +25,16 @@
 | [IteraCompute/GLM-OCR-MXFP4](https://huggingface.co/IteraCompute/GLM-OCR-MXFP4) | 2027-01-01 | text-recognition | candidate | — |
 | [IteraCompute/DeepSeek-OCR-2-NVFP4](https://huggingface.co/IteraCompute/DeepSeek-OCR-2-NVFP4) | 2027-01-01 | text-recognition | candidate | — |
 | [IteraCompute/DeepSeek-OCR-2-MXFP4](https://huggingface.co/IteraCompute/DeepSeek-OCR-2-MXFP4) | 2027-01-01 | text-recognition | candidate | — |
+| [foliokestrel/folio-french-gazette-ocr](https://huggingface.co/foliokestrel/folio-french-gazette-ocr) | 2027-01-01 | text-recognition | candidate | — |
 | [flyeagle111/DT-OCR-1.0](https://huggingface.co/flyeagle111/DT-OCR-1.0) | 2027-01-01 | formula-recognition, text-recognition | candidate | — |
 | [cstr/muharaf-arabic-ocr-GGUF](https://huggingface.co/cstr/muharaf-arabic-ocr-GGUF) | 2027-01-01 | handwriting-recognition, text-recognition | candidate | — |
+| [AlexeyZagaichuk/tesseract-ocr-tessdata-best-kat-finetuned](https://huggingface.co/AlexeyZagaichuk/tesseract-ocr-tessdata-best-kat-finetuned) | 2027-01-01 | text-recognition | candidate | — |
 | [Abdallah2a/offline-mobile-math-ocr](https://huggingface.co/Abdallah2a/offline-mobile-math-ocr) | 2027-01-01 | formula-recognition, handwriting-recognition, text-recognition | candidate | — |
+| [1bit-MONSTER/DT-OCR-1.0-loom](https://huggingface.co/1bit-MONSTER/DT-OCR-1.0-loom) | 2027-01-01 | text-recognition | candidate | — |
 | [Uzhi-AI/Uzhi-OCR-Luma-3.3](https://huggingface.co/Uzhi-AI/Uzhi-OCR-Luma-3.3) | 2026-12-31 | text-recognition | candidate | — |
 | [prithivMLmods/DT-OCR-1.0-GGUF](https://huggingface.co/prithivMLmods/DT-OCR-1.0-GGUF) | 2026-12-31 | formula-recognition, text-recognition | candidate | — |
 | [pndaza/reclite-burmese-ocr](https://huggingface.co/pndaza/reclite-burmese-ocr) | 2026-12-31 | text-recognition | candidate | — |
+| [phonsobon/khmer-plate-ocr-model-v3](https://huggingface.co/phonsobon/khmer-plate-ocr-model-v3) | 2026-12-31 | text-recognition | candidate | — |
 | [Nguon/Khmer-OCR-Mask-BERT](https://huggingface.co/Nguon/Khmer-OCR-Mask-BERT) | 2026-12-31 | text-recognition | candidate | — |
 | [mradermacher/Uzhi-OCR-Luma-3.3-GGUF](https://huggingface.co/mradermacher/Uzhi-OCR-Luma-3.3-GGUF) | 2026-12-31 | text-recognition | candidate | — |
 | [mradermacher/Siyakat-OCR-8B-Tahrir-GGUF](https://huggingface.co/mradermacher/Siyakat-OCR-8B-Tahrir-GGUF) | 2026-12-31 | text-recognition | candidate | — |

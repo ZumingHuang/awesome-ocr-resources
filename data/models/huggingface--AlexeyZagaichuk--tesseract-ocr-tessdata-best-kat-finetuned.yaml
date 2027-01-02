@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:AlexeyZagaichuk/tesseract-ocr-tessdata-best-kat-finetuned
+kind: model
+name: AlexeyZagaichuk/tesseract-ocr-tessdata-best-kat-finetuned
+released_at:
+  value: '2027-01-01'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/AlexeyZagaichuk/tesseract-ocr-tessdata-best-kat-finetuned
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/AlexeyZagaichuk/tesseract-ocr-tessdata-best-kat-finetuned
+  discovered_via: huggingface
+  discovered_at: '2027-01-02'
+  source_id: AlexeyZagaichuk/tesseract-ocr-tessdata-best-kat-finetuned
+  source_metadata:
+    repository_id: AlexeyZagaichuk/tesseract-ocr-tessdata-best-kat-finetuned
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: AlexeyZagaichuk
+repository_id: AlexeyZagaichuk/tesseract-ocr-tessdata-best-kat-finetuned
+deployment: []

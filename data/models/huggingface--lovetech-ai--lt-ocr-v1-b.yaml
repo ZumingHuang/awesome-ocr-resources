@@ -1,0 +1,38 @@
+schema_version: 1
+id: model:huggingface:lovetech-ai/lt-ocr-v1-b
+kind: model
+name: lovetech-ai/lt-ocr-v1-b
+released_at:
+  value: '2027-01-02'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: ''
+tasks:
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/lovetech-ai/lt-ocr-v1-b
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/lovetech-ai/lt-ocr-v1-b
+  discovered_via: huggingface
+  discovered_at: '2027-01-02'
+  source_id: lovetech-ai/lt-ocr-v1-b
+  source_metadata:
+    repository_id: lovetech-ai/lt-ocr-v1-b
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: lovetech-ai
+repository_id: lovetech-ai/lt-ocr-v1-b
+deployment: []

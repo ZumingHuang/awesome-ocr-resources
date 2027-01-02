@@ -1,0 +1,39 @@
+schema_version: 1
+id: model:huggingface:loay/Arabic-OCR-OvisOCR3
+kind: model
+name: loay/Arabic-OCR-OvisOCR3
+released_at:
+  value: '2027-01-01'
+  precision: day
+added_at: '2027-01-02'
+last_verified_at: '2027-01-02'
+summary: ''
+tasks:
+- handwriting-recognition
+- text-recognition
+modalities:
+- unspecified
+languages:
+- unspecified
+links:
+  canonical: https://huggingface.co/loay/Arabic-OCR-OvisOCR3
+license:
+  name: NOASSERTION
+relations: []
+provenance:
+  canonical_source: https://huggingface.co/loay/Arabic-OCR-OvisOCR3
+  discovered_via: huggingface
+  discovered_at: '2027-01-02'
+  source_id: loay/Arabic-OCR-OvisOCR3
+  source_metadata:
+    repository_id: loay/Arabic-OCR-OvisOCR3
+    downloads: 0
+    likes: 0
+    query: OCR
+  legacy_duplicates: []
+curation:
+  status: candidate
+  relevance_score: 82
+provider: loay
+repository_id: loay/Arabic-OCR-OvisOCR3
+deployment: []
